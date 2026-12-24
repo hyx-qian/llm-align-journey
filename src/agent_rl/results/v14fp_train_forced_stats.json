@@ -1,0 +1,1846 @@
+{
+ "n_rows": 4800,
+ "modes": [
+  "forced"
+ ],
+ "by_mode": {
+  "forced": {
+   "arith_chain": {
+    "n": 1600,
+    "em": 0.4263,
+    "call": 0.5625,
+    "grounded": 0.4556,
+    "bridge": 0.4238
+   },
+   "enum_mod": {
+    "n": 1600,
+    "em": 0.0469,
+    "call": 0.3162,
+    "grounded": 0.0781,
+    "bridge": 0.0469
+   },
+   "lin_sys": {
+    "n": 1600,
+    "em": 0.7244,
+    "call": 0.1506,
+    "grounded": 0.0213,
+    "bridge": 0.695
+   }
+  }
+ },
+ "per_question": {
+  "enum_mod": {
+   "How many integers $n$ with $5198 \\le n \\le 13368$ satisfy both $n \\equiv 9 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2651 \\le n \\le 11844$ satisfy both $n \\equiv 8 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8401 \\le n \\le 12358$ satisfy both $n \\equiv 16 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7933 \\le n \\le 11011$ satisfy both $n \\equiv 4 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5338 \\le n \\le 9153$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8897 \\le n \\le 17708$ satisfy both $n \\equiv 0 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $6738 \\le n \\le 12736$ satisfy both $n \\equiv 11 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6810 \\le n \\le 12166$ satisfy both $n \\equiv 7 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4993 \\le n \\le 13579$ satisfy both $n \\equiv 4 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $5440 \\le n \\le 16924$ satisfy both $n \\equiv 9 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5258 \\le n \\le 8645$ satisfy both $n \\equiv 3 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3099 \\le n \\le 9298$ satisfy both $n \\equiv 8 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4211 \\le n \\le 8414$ satisfy both $n \\equiv 2 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4389 \\le n \\le 11815$ satisfy both $n \\equiv 7 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5716 \\le n \\le 16090$ satisfy both $n \\equiv 15 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4808 \\le n \\le 9759$ satisfy both $n \\equiv 1 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3796 \\le n \\le 11052$ satisfy both $n \\equiv 11 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5806 \\le n \\le 17100$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7621 \\le n \\le 14550$ satisfy both $n \\equiv 4 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1929 \\le n \\le 13334$ satisfy both $n \\equiv 8 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3956 \\le n \\le 10461$ satisfy both $n \\equiv 2 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7791 \\le n \\le 11610$ satisfy both $n \\equiv 5 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2275 \\le n \\le 13135$ satisfy both $n \\equiv 3 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5297 \\le n \\le 10029$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7948 \\le n \\le 16444$ satisfy both $n \\equiv 4 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5903 \\le n \\le 15821$ satisfy both $n \\equiv 5 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4420 \\le n \\le 10103$ satisfy both $n \\equiv 1 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5003 \\le n \\le 8531$ satisfy both $n \\equiv 4 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6701 \\le n \\le 9791$ satisfy both $n \\equiv 3 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $3197 \\le n \\le 14789$ satisfy both $n \\equiv 9 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2959 \\le n \\le 6158$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $8476 \\le n \\le 14569$ satisfy both $n \\equiv 11 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5338 \\le n \\le 8573$ satisfy both $n \\equiv 2 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1752 \\le n \\le 6442$ satisfy both $n \\equiv 5 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8055 \\le n \\le 16643$ satisfy both $n \\equiv 9 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $1725 \\le n \\le 13151$ satisfy both $n \\equiv 3 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $3228 \\le n \\le 14321$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8143 \\le n \\le 13742$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4292 \\le n \\le 14257$ satisfy both $n \\equiv 0 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1768 \\le n \\le 10155$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3670 \\le n \\le 15328$ satisfy both $n \\equiv 3 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $5800 \\le n \\le 9856$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2608 \\le n \\le 6513$ satisfy both $n \\equiv 7 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3782 \\le n \\le 11632$ satisfy both $n \\equiv 4 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5440 \\le n \\le 10412$ satisfy both $n \\equiv 15 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2950 \\le n \\le 14453$ satisfy both $n \\equiv 0 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6287 \\le n \\le 10372$ satisfy both $n \\equiv 4 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $1609 \\le n \\le 6934$ satisfy both $n \\equiv 7 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5044 \\le n \\le 15914$ satisfy both $n \\equiv 1 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8854 \\le n \\le 15994$ satisfy both $n \\equiv 3 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4027 \\le n \\le 15098$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5569 \\le n \\le 11205$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4309 \\le n \\le 12506$ satisfy both $n \\equiv 13 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4096 \\le n \\le 13984$ satisfy both $n \\equiv 14 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5689 \\le n \\le 13625$ satisfy both $n \\equiv 4 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6912 \\le n \\le 17783$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7087 \\le n \\le 13765$ satisfy both $n \\equiv 10 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1519 \\le n \\le 8560$ satisfy both $n \\equiv 6 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $5632 \\le n \\le 16295$ satisfy both $n \\equiv 1 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8006 \\le n \\le 17730$ satisfy both $n \\equiv 10 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3521 \\le n \\le 13935$ satisfy both $n \\equiv 2 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1444 \\le n \\le 6266$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $6154 \\le n \\le 10846$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5802 \\le n \\le 11101$ satisfy both $n \\equiv 5 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7520 \\le n \\le 16625$ satisfy both $n \\equiv 12 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2648 \\le n \\le 8386$ satisfy both $n \\equiv 8 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8414 \\le n \\le 17854$ satisfy both $n \\equiv 4 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6796 \\le n \\le 15011$ satisfy both $n \\equiv 14 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4418 \\le n \\le 9670$ satisfy both $n \\equiv 4 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1326 \\le n \\le 4476$ satisfy both $n \\equiv 1 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6299 \\le n \\le 16183$ satisfy both $n \\equiv 8 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7112 \\le n \\le 10810$ satisfy both $n \\equiv 7 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7642 \\le n \\le 14383$ satisfy both $n \\equiv 12 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6353 \\le n \\le 18147$ satisfy both $n \\equiv 1 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7578 \\le n \\le 17420$ satisfy both $n \\equiv 5 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1995 \\le n \\le 8471$ satisfy both $n \\equiv 10 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7102 \\le n \\le 16221$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $3949 \\le n \\le 9430$ satisfy both $n \\equiv 9 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $3117 \\le n \\le 10295$ satisfy both $n \\equiv 5 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $2097 \\le n \\le 9268$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7182 \\le n \\le 17449$ satisfy both $n \\equiv 9 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $5746 \\le n \\le 17553$ satisfy both $n \\equiv 6 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6084 \\le n \\le 17730$ satisfy both $n \\equiv 9 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1306 \\le n \\le 4315$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5457 \\le n \\le 12544$ satisfy both $n \\equiv 2 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4854 \\le n \\le 11813$ satisfy both $n \\equiv 2 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2658 \\le n \\le 12165$ satisfy both $n \\equiv 2 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5979 \\le n \\le 9670$ satisfy both $n \\equiv 7 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2014 \\le n \\le 12342$ satisfy both $n \\equiv 10 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3192 \\le n \\le 6809$ satisfy both $n \\equiv 8 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3805 \\le n \\le 10723$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3353 \\le n \\le 13246$ satisfy both $n \\equiv 6 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6631 \\le n \\le 14665$ satisfy both $n \\equiv 7 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1892 \\le n \\le 5321$ satisfy both $n \\equiv 1 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5804 \\le n \\le 12832$ satisfy both $n \\equiv 8 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $6266 \\le n \\le 11438$ satisfy both $n \\equiv 11 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4088 \\le n \\le 15313$ satisfy both $n \\equiv 2 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5412 \\le n \\le 13921$ satisfy both $n \\equiv 1 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7832 \\le n \\le 13728$ satisfy both $n \\equiv 4 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5203 \\le n \\le 11756$ satisfy both $n \\equiv 3 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2901 \\le n \\le 14223$ satisfy both $n \\equiv 3 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8350 \\le n \\le 14777$ satisfy both $n \\equiv 10 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8529 \\le n \\le 20443$ satisfy both $n \\equiv 1 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $5587 \\le n \\le 10136$ satisfy both $n \\equiv 0 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1669 \\le n \\le 10053$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5923 \\le n \\le 11301$ satisfy both $n \\equiv 4 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5976 \\le n \\le 14559$ satisfy both $n \\equiv 0 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2061 \\le n \\le 8119$ satisfy both $n \\equiv 0 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6767 \\le n \\le 14906$ satisfy both $n \\equiv 11 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3977 \\le n \\le 7356$ satisfy both $n \\equiv 0 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1034 \\le n \\le 4362$ satisfy both $n \\equiv 9 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1928 \\le n \\le 9037$ satisfy both $n \\equiv 0 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8665 \\le n \\le 20113$ satisfy both $n \\equiv 8 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5700 \\le n \\le 10067$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5952 \\le n \\le 9703$ satisfy both $n \\equiv 7 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1367 \\le n \\le 12369$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7548 \\le n \\le 10682$ satisfy both $n \\equiv 0 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5512 \\le n \\le 12817$ satisfy both $n \\equiv 3 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5432 \\le n \\le 9317$ satisfy both $n \\equiv 6 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2143 \\le n \\le 13833$ satisfy both $n \\equiv 11 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8798 \\le n \\le 20007$ satisfy both $n \\equiv 9 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6386 \\le n \\le 10298$ satisfy both $n \\equiv 13 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6044 \\le n \\le 17400$ satisfy both $n \\equiv 13 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7450 \\le n \\le 13790$ satisfy both $n \\equiv 2 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2853 \\le n \\le 9120$ satisfy both $n \\equiv 9 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4294 \\le n \\le 11906$ satisfy both $n \\equiv 0 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2254 \\le n \\le 6196$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2031 \\le n \\le 9472$ satisfy both $n \\equiv 1 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8650 \\le n \\le 18101$ satisfy both $n \\equiv 3 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5498 \\le n \\le 10679$ satisfy both $n \\equiv 4 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4736 \\le n \\le 9644$ satisfy both $n \\equiv 5 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $3365 \\le n \\le 10346$ satisfy both $n \\equiv 8 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $8487 \\le n \\le 19446$ satisfy both $n \\equiv 7 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2434 \\le n \\le 9375$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $1078 \\le n \\le 11027$ satisfy both $n \\equiv 1 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $6722 \\le n \\le 16096$ satisfy both $n \\equiv 7 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3974 \\le n \\le 15899$ satisfy both $n \\equiv 16 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4246 \\le n \\le 8753$ satisfy both $n \\equiv 12 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2041 \\le n \\le 9745$ satisfy both $n \\equiv 4 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7955 \\le n \\le 17209$ satisfy both $n \\equiv 6 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4205 \\le n \\le 10413$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5358 \\le n \\le 14595$ satisfy both $n \\equiv 15 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7887 \\le n \\le 15090$ satisfy both $n \\equiv 3 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1163 \\le n \\le 8265$ satisfy both $n \\equiv 8 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7071 \\le n \\le 12014$ satisfy both $n \\equiv 10 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7637 \\le n \\le 19562$ satisfy both $n \\equiv 5 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3275 \\le n \\le 7354$ satisfy both $n \\equiv 11 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2617 \\le n \\le 9431$ satisfy both $n \\equiv 4 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6866 \\le n \\le 13795$ satisfy both $n \\equiv 4 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2147 \\le n \\le 9348$ satisfy both $n \\equiv 1 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5962 \\le n \\le 16531$ satisfy both $n \\equiv 0 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2431 \\le n \\le 11939$ satisfy both $n \\equiv 1 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3953 \\le n \\le 10181$ satisfy both $n \\equiv 5 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2484 \\le n \\le 12875$ satisfy both $n \\equiv 4 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3495 \\le n \\le 11693$ satisfy both $n \\equiv 8 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.25
+   },
+   "How many integers $n$ with $8274 \\le n \\le 20067$ satisfy both $n \\equiv 7 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2994 \\le n \\le 12460$ satisfy both $n \\equiv 3 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7972 \\le n \\le 18483$ satisfy both $n \\equiv 1 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1842 \\le n \\le 4982$ satisfy both $n \\equiv 4 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6399 \\le n \\le 16484$ satisfy both $n \\equiv 10 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2419 \\le n \\le 13643$ satisfy both $n \\equiv 8 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3144 \\le n \\le 13897$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5475 \\le n \\le 9690$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3636 \\le n \\le 8474$ satisfy both $n \\equiv 10 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4247 \\le n \\le 16089$ satisfy both $n \\equiv 4 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4107 \\le n \\le 7485$ satisfy both $n \\equiv 2 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2419 \\le n \\le 5994$ satisfy both $n \\equiv 6 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4929 \\le n \\le 8710$ satisfy both $n \\equiv 1 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6751 \\le n \\le 18366$ satisfy both $n \\equiv 2 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4017 \\le n \\le 7581$ satisfy both $n \\equiv 9 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8917 \\le n \\le 14368$ satisfy both $n \\equiv 0 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $7879 \\le n \\le 12930$ satisfy both $n \\equiv 0 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3938 \\le n \\le 11753$ satisfy both $n \\equiv 7 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5778 \\le n \\le 16987$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8669 \\le n \\le 16048$ satisfy both $n \\equiv 1 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3187 \\le n \\le 14236$ satisfy both $n \\equiv 7 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8341 \\le n \\le 12713$ satisfy both $n \\equiv 14 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8581 \\le n \\le 17079$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $6123 \\le n \\le 16336$ satisfy both $n \\equiv 1 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8028 \\le n \\le 12243$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7669 \\le n \\le 16631$ satisfy both $n \\equiv 0 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1249 \\le n \\le 9297$ satisfy both $n \\equiv 10 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8583 \\le n \\le 18125$ satisfy both $n \\equiv 10 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6104 \\le n \\le 13969$ satisfy both $n \\equiv 13 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4855 \\le n \\le 8659$ satisfy both $n \\equiv 15 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $1866 \\le n \\le 7309$ satisfy both $n \\equiv 9 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $1416 \\le n \\le 7992$ satisfy both $n \\equiv 13 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8986 \\le n \\le 17377$ satisfy both $n \\equiv 7 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2214 \\le n \\le 5511$ satisfy both $n \\equiv 4 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3249 \\le n \\le 10678$ satisfy both $n \\equiv 6 \\pmod{9}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8231 \\le n \\le 12888$ satisfy both $n \\equiv 0 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3277 \\le n \\le 13085$ satisfy both $n \\equiv 2 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3770 \\le n \\le 11829$ satisfy both $n \\equiv 1 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $2434 \\le n \\le 6804$ satisfy both $n \\equiv 5 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2535 \\le n \\le 5584$ satisfy both $n \\equiv 3 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7413 \\le n \\le 16252$ satisfy both $n \\equiv 11 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $6898 \\le n \\le 14800$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7787 \\le n \\le 15957$ satisfy both $n \\equiv 2 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8750 \\le n \\le 13440$ satisfy both $n \\equiv 13 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1179 \\le n \\le 8935$ satisfy both $n \\equiv 3 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "forced": 0.125
+   }
+  },
+  "arith_chain": {
+   "Compute the exact value of $(236334 \\times 4703 - 22335) \\times 167 + 115$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(753321 \\times 9208 - 29740) \\times 713 + 664$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(542130 \\times 6236 - 72892) \\times 732 + 448$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(684232 \\times 4466 - 82307) \\times 554 + 778$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(568897 \\times 1935 - 18922) \\times 772 + 193$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(539355 \\times 3822 - 96678) \\times 275 + 131$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(467222 \\times 8706 - 90624) \\times 148 + 335$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(680248 \\times 3072 - 72000) \\times 403 + 210$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(800258 \\times 5965 - 94532) \\times 141 + 516$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(611957 \\times 9410 - 60529) \\times 221 + 420$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(833964 \\cdot 5155 - 32833) \\cdot 881 + 205$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(580743 \\times 8627 - 13424) \\times 525 + 446$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(473319 \\times 5709 - 96726) \\times 344 + 149$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(566788 \\times 2119 - 75058) \\times 493 + 683$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(406497 \\times 6297 - 88773) \\times 895 + 356$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(415018 \\times 1496 - 32573) \\times 325 + 435$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(541290 \\times 2385 - 47135) \\times 684 + 172$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(639896 \\times 5018 - 57311) \\times 356 + 793$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(162362 \\times 2587 - 29434) \\times 293 + 270$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(456305 \\times 1841 - 65293) \\times 194 + 489$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(849633 \\times 8497 - 46908) \\times 858 + 334$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(633480 \\times 1684 - 73514) \\times 164 + 415$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(676747 \\times 4433 - 59110) \\times 658 + 103$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(433111 \\times 3259 - 39804) \\times 168 + 413$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(260891 \\cdot 2233 - 45432) \\cdot 240 + 607$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(465656 \\times 4842 - 45917) \\times 744 + 823$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(615185 \\times 7419 - 39519) \\times 216 + 599$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(699147 \\times 7288 - 33650) \\times 838 + 818$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(803682 \\times 6752 - 41809) \\times 519 + 414$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(680285 \\times 9138 - 81798) \\times 360 + 166$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(968444 \\times 3317 - 79984) \\times 916 + 674$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(812941 \\cdot 1700 - 93586) \\cdot 532 + 424$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(548053 \\cdot 3134 - 50728) \\cdot 404 + 354$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(135143 \\times 1781 - 82383) \\times 182 + 637$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(687712 \\cdot 1350 - 61965) \\cdot 822 + 321$?": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(285566 \\times 1995 - 44413) \\times 378 + 896$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(887896 \\times 3913 - 87909) \\times 574 + 695$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(987977 \\times 6045 - 13622) \\times 748 + 786$.": {
+    "forced": 0.875
+   },
+   "What is the exact value of $(292111 \\cdot 9509 - 33184) \\cdot 827 + 195$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(400990 \\times 5457 - 96096) \\times 770 + 348$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(515520 \\times 4088 - 32418) \\times 376 + 536$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(452765 \\times 8668 - 26596) \\times 376 + 320$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(889477 \\times 2309 - 76579) \\times 883 + 353$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(306804 \\cdot 2402 - 91359) \\cdot 130 + 457$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(447160 \\cdot 7533 - 57002) \\cdot 551 + 292$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(191540 \\cdot 2943 - 41834) \\cdot 526 + 429$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(511881 \\cdot 6299 - 69300) \\cdot 635 + 793$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(763031 \\times 4029 - 24482) \\times 347 + 509$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(449734 \\times 2840 - 39212) \\times 787 + 425$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(966796 \\times 2708 - 44125) \\times 345 + 120$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(333819 \\times 1263 - 48388) \\times 770 + 712$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(936277 \\cdot 3462 - 69760) \\cdot 489 + 417$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(183107 \\times 4071 - 57824) \\times 558 + 719$.": {
+    "forced": 1.0
+   },
+   "Evaluate exactly: $(536536 \\times 3899 - 54659) \\times 568 + 229$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(623734 \\times 6435 - 62219) \\times 714 + 394$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(463137 \\cdot 4260 - 53515) \\cdot 931 + 692$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(567390 \\times 4814 - 94676) \\times 936 + 811$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(171093 \\times 9780 - 76510) \\times 709 + 357$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(223835 \\times 4571 - 87154) \\times 810 + 543$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(639069 \\times 8569 - 61531) \\times 888 + 272$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(275378 \\times 5492 - 72213) \\times 659 + 266$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(596789 \\times 6475 - 77076) \\times 605 + 216$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(225954 \\times 5583 - 22973) \\times 262 + 894$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(482889 \\times 1225 - 82579) \\times 673 + 738$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(392944 \\times 7428 - 27353) \\times 814 + 411$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(969935 \\times 2971 - 15165) \\times 240 + 682$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(554439 \\times 4034 - 60119) \\times 681 + 819$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(883321 \\cdot 2020 - 25005) \\cdot 678 + 797$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(717182 \\times 2054 - 76884) \\times 817 + 503$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(908976 \\times 4748 - 16549) \\times 626 + 820$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(526083 \\cdot 3578 - 83116) \\cdot 178 + 678$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(301788 \\cdot 9580 - 68634) \\cdot 142 + 704$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(164894 \\times 5682 - 27392) \\times 562 + 193$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(881111 \\cdot 1675 - 81157) \\cdot 347 + 882$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(268413 \\times 6439 - 52058) \\times 229 + 826$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(192190 \\cdot 8602 - 48649) \\cdot 611 + 565$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(275982 \\times 6395 - 54673) \\times 923 + 435$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(284659 \\cdot 4476 - 60542) \\cdot 518 + 633$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(607355 \\times 2592 - 28153) \\times 740 + 626$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(591696 \\times 7610 - 53062) \\times 528 + 164$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(935707 \\times 8882 - 58638) \\times 385 + 287$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(885351 \\times 1866 - 80704) \\times 212 + 361$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(432812 \\times 6423 - 58218) \\times 399 + 433$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(827217 \\times 2779 - 61706) \\times 680 + 452$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(234044 \\cdot 5352 - 78861) \\cdot 334 + 720$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(227192 \\times 6400 - 16009) \\times 142 + 126$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(648594 \\cdot 9388 - 14254) \\cdot 453 + 726$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(979808 \\times 5800 - 23719) \\times 891 + 558$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(910778 \\times 5807 - 44710) \\times 395 + 212$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(214766 \\times 5296 - 54652) \\times 207 + 409$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(142056 \\cdot 1704 - 94251) \\cdot 740 + 348$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(200852 \\times 9543 - 34707) \\times 303 + 894$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(779829 \\cdot 3757 - 95064) \\cdot 917 + 506$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(897663 \\times 7434 - 22245) \\times 712 + 157$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(827686 \\times 6463 - 94699) \\times 556 + 160$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(337932 \\times 6235 - 38111) \\times 372 + 469$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(367187 \\cdot 5847 - 72630) \\cdot 680 + 693$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(941126 \\cdot 9265 - 26823) \\cdot 783 + 486$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(811763 \\cdot 2543 - 70334) \\cdot 366 + 491$?": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(713458 \\times 2539 - 46960) \\times 493 + 402$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(377790 \\times 6677 - 25231) \\times 677 + 726$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(148964 \\cdot 9386 - 95560) \\cdot 253 + 862$?": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(855351 \\times 9720 - 82204) \\times 150 + 398$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(383801 \\times 4109 - 24657) \\times 274 + 160$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(154035 \\times 2354 - 22909) \\times 137 + 563$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(920267 \\times 9583 - 96579) \\times 497 + 263$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(475114 \\times 9544 - 63261) \\times 718 + 592$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(915460 \\times 6503 - 12110) \\times 246 + 552$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(920485 \\cdot 8508 - 15226) \\cdot 874 + 637$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(222110 \\times 7909 - 57269) \\times 249 + 688$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(631669 \\times 4673 - 27622) \\times 561 + 715$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(868092 \\times 5619 - 58642) \\times 744 + 857$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(940720 \\cdot 3414 - 56445) \\cdot 559 + 318$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(976728 \\times 1541 - 41540) \\times 138 + 506$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(939885 \\times 7393 - 22046) \\times 704 + 663$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(988751 \\times 3248 - 56682) \\times 237 + 729$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(751130 \\times 6008 - 28554) \\times 331 + 245$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(957075 \\cdot 7936 - 83335) \\cdot 430 + 255$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(366647 \\times 8170 - 71269) \\times 811 + 475$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(246762 \\times 6650 - 77640) \\times 552 + 619$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(337797 \\times 5086 - 55770) \\times 395 + 170$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(165691 \\cdot 6123 - 97343) \\cdot 666 + 421$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(548831 \\times 6202 - 34323) \\times 580 + 734$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(652196 \\times 3949 - 15810) \\times 271 + 356$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(853159 \\times 9772 - 60261) \\times 599 + 623$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(718321 \\times 1509 - 20168) \\times 828 + 463$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(877730 \\times 1720 - 53427) \\times 960 + 738$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(531628 \\times 7748 - 34591) \\times 615 + 365$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(351873 \\cdot 3385 - 26779) \\cdot 309 + 884$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(923238 \\cdot 4539 - 52868) \\cdot 425 + 809$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(403975 \\cdot 9560 - 24927) \\cdot 882 + 704$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(247716 \\cdot 4623 - 86782) \\cdot 512 + 309$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(544101 \\cdot 9617 - 57065) \\cdot 711 + 461$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(699811 \\times 4565 - 35351) \\times 426 + 543$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(528744 \\times 8290 - 91618) \\times 900 + 885$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(840131 \\times 4344 - 70656) \\times 519 + 437$.": {
+    "forced": 0.0
+   },
+   "What is the exact value of $(265001 \\cdot 3250 - 30152) \\cdot 385 + 383$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(402359 \\times 1293 - 62290) \\times 922 + 858$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(591389 \\cdot 6937 - 51950) \\cdot 672 + 508$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(629604 \\times 1322 - 35275) \\times 661 + 424$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(637221 \\cdot 8881 - 32208) \\cdot 223 + 613$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(319071 \\times 6170 - 49245) \\times 721 + 611$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(313577 \\times 6843 - 50048) \\times 191 + 271$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(565466 \\cdot 5220 - 77895) \\cdot 690 + 310$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(133857 \\times 6056 - 97116) \\times 259 + 176$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(894441 \\times 9571 - 38067) \\times 592 + 715$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(522900 \\times 2152 - 46210) \\times 440 + 852$.": {
+    "forced": 0.0
+   },
+   "Evaluate exactly: $(917911 \\times 8730 - 49982) \\times 142 + 526$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(252777 \\cdot 1743 - 70110) \\cdot 800 + 231$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(892512 \\times 2014 - 34092) \\times 424 + 768$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(357961 \\times 1401 - 38151) \\times 672 + 661$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(918588 \\times 5270 - 47270) \\times 314 + 174$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(793494 \\cdot 2838 - 36367) \\cdot 764 + 841$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(387613 \\cdot 3954 - 47771) \\cdot 783 + 828$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(764675 \\times 7648 - 96824) \\times 294 + 272$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(739272 \\times 4765 - 86747) \\times 591 + 275$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(857061 \\cdot 6748 - 59392) \\cdot 936 + 758$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(390500 \\cdot 9159 - 15199) \\cdot 932 + 761$?": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(974495 \\times 8446 - 56884) \\times 798 + 381$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(800357 \\times 8381 - 95769) \\times 868 + 331$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(773223 \\cdot 9537 - 16905) \\cdot 507 + 305$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(532461 \\cdot 1765 - 74944) \\cdot 368 + 861$?": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(193142 \\times 7019 - 20781) \\times 792 + 553$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(372175 \\cdot 3097 - 39025) \\cdot 855 + 797$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(216136 \\times 7975 - 27086) \\times 965 + 140$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(894075 \\times 7339 - 23333) \\times 569 + 779$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(718963 \\times 2486 - 21543) \\times 933 + 322$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(528066 \\times 8177 - 65117) \\times 464 + 736$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(386515 \\cdot 3329 - 22422) \\cdot 593 + 767$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(835208 \\times 8518 - 68383) \\times 682 + 356$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(592745 \\cdot 4856 - 80668) \\cdot 784 + 131$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(448188 \\cdot 9311 - 74760) \\cdot 350 + 829$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(588080 \\cdot 3952 - 83483) \\cdot 485 + 602$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(371273 \\times 8097 - 33236) \\times 238 + 561$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(305819 \\cdot 4161 - 24006) \\cdot 937 + 664$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(198779 \\cdot 1552 - 95280) \\cdot 130 + 397$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(904873 \\times 9721 - 77674) \\times 128 + 638$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(905988 \\times 1265 - 36882) \\times 661 + 549$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(391949 \\times 9138 - 34232) \\times 598 + 622$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(516652 \\cdot 6017 - 84117) \\cdot 379 + 828$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(336641 \\times 4032 - 49326) \\times 271 + 655$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(256024 \\times 8550 - 80648) \\times 692 + 836$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(200159 \\cdot 6284 - 51043) \\cdot 881 + 262$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(787914 \\times 6901 - 62328) \\times 647 + 268$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(342200 \\times 8600 - 45800) \\times 458 + 608$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(233174 \\cdot 3882 - 80280) \\cdot 980 + 502$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(505989 \\times 6751 - 56601) \\times 236 + 398$.": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(868207 \\times 5576 - 92040) \\times 858 + 870$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(711472 \\times 7771 - 34567) \\times 747 + 191$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(707472 \\cdot 9755 - 19969) \\cdot 481 + 660$?": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(869373 \\times 2952 - 38783) \\times 387 + 168$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(329546 \\cdot 9469 - 66185) \\cdot 616 + 465$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(630313 \\cdot 5848 - 40827) \\cdot 325 + 712$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(323548 \\cdot 9266 - 25687) \\cdot 801 + 499$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(786865 \\times 5718 - 91297) \\times 431 + 313$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(157042 \\times 3825 - 70414) \\times 841 + 618$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(148586 \\cdot 1372 - 50738) \\cdot 863 + 710$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(712383 \\times 5334 - 29090) \\times 128 + 674$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(224830 \\times 4259 - 17895) \\times 176 + 711$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(343313 \\cdot 5591 - 55546) \\cdot 734 + 618$?": {
+    "forced": 0.125
+   }
+  },
+  "lin_sys": {
+   "Solve the system $9x + 8y = -162$ and $-1x + -2y = 28$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $1x + -7y = 57$ and $7x + -6y = 55$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $1x + 2y = -9$ and $-7x + 7y = 21$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-6x + 1y = 4$ and $-2x + 1y = 8$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $8x + 7y = 59$ and $2x + -6y = -24$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $5x + 4y = 91$ and $9x + 5y = 144$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $5x + -9y = 51$ and $-7x + -8y = 217$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $3x + -7y = -52$ and $4x + 7y = -53$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + -9y = 35$ and $3x + 5y = -19$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $4x + 9y = -13$ and $9x + 6y = -72$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-3x + -2y = -47$ and $-8x + 2y = -96$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $2x + -1y = 1$ and $-5x + -4y = 69$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-6x + -4y = -64$ and $4x + 9y = 30$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-3x + -7y = -15$ and $-6x + -6y = -54$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $2x + -5y = 68$ and $-9x + 3y = -111$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + -7y = 75$ and $5x + 4y = -75$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $1x + 9y = 84$ and $-1x + 5y = 70$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $5x + -7y = 72$ and $-2x + -8y = -18$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $2x + 7y = -77$ and $6x + 9y = -147$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-7x + -7y = 70$ and $-8x + 1y = 26$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-4x + 2y = -6$ and $8x + 4y = 132$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $2x + 6y = -28$ and $-7x + 7y = -42$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $3x + 8y = -94$ and $-1x + -5y = 50$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $4x + -5y = -40$ and $6x + 4y = -60$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $9x + -7y = 77$ and $2x + 4y = 56$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $6x + 6y = 42$ and $9x + 6y = 30$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $9x + -3y = -75$ and $-3x + -7y = 89$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $9x + -6y = -36$ and $-3x + -9y = 78$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $2x + 4y = -46$ and $7x + 8y = -137$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $3x + 6y = -12$ and $-6x + -5y = -11$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-8x + 3y = -24$ and $2x + -4y = 6$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $1x + -4y = -4$ and $1x + -8y = 4$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + -3y = -62$ and $-2x + -3y = -23$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + -3y = -4$ and $3x + -5y = -86$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-7x + -1y = 115$ and $-7x + 2y = 85$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-1x + -2y = 8$ and $-5x + -2y = -40$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $3x + 5y = -2$ and $2x + -8y = 10$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-2x + -6y = 70$ and $5x + -5y = 125$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-2x + 8y = -132$ and $-9x + 4y = -146$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $3x + -8y = 61$ and $3x + 3y = -27$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-7x + 1y = -77$ and $-8x + 3y = -114$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-9x + 3y = -168$ and $-7x + 5y = -160$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-1x + 5y = 38$ and $-5x + -2y = -53$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $7x + -6y = -69$ and $1x + 5y = -4$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $4x + 9y = 65$ and $5x + -2y = 68$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $3x + 4y = 48$ and $5x + 5y = 55$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $9x + -3y = -45$ and $7x + -3y = -31$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-2x + -2y = -18$ and $-3x + 1y = -51$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $6x + 2y = -68$ and $-6x + 4y = 116$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-2x + -4y = 74$ and $-6x + -8y = 166$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-9x + 9y = 81$ and $-1x + 3y = 13$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $5x + -3y = 30$ and $-1x + 3y = 6$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + -3y = 12$ and $-9x + -4y = 16$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-7x + 9y = -129$ and $-2x + 6y = -54$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-5x + -7y = 138$ and $6x + -5y = 22$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $6x + -3y = 0$ and $-2x + -3y = -56$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-1x + 5y = -46$ and $3x + -2y = -18$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $4x + -9y = 37$ and $4x + 7y = 21$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-2x + -8y = 88$ and $-2x + -7y = 75$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-4x + 8y = -92$ and $-3x + 4y = -45$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $4x + -8y = 36$ and $-2x + 9y = -23$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-3x + -7y = 23$ and $6x + -3y = 39$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-8x + 2y = 24$ and $5x + -9y = 16$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $6x + 2y = -56$ and $-7x + -7y = 14$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-6x + 5y = -98$ and $4x + 8y = -48$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $4x + 7y = -139$ and $2x + 6y = -102$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-5x + 3y = -96$ and $9x + 2y = 121$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-2x + -7y = 90$ and $1x + 7y = -94$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-6x + 2y = -38$ and $-5x + 9y = -17$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $9x + -5y = 20$ and $-4x + 6y = 10$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $6x + 1y = 48$ and $-6x + -2y = -60$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-7x + 6y = -77$ and $1x + -9y = 68$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $3x + -6y = -45$ and $4x + 3y = 28$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $2x + -6y = -18$ and $-2x + -2y = -6$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $3x + 5y = 2$ and $-3x + 1y = -50$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-8x + 6y = -40$ and $7x + 2y = 6$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $8x + 8y = -136$ and $8x + -4y = -64$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $8x + 4y = 80$ and $-6x + 7y = 20$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $8x + -5y = -114$ and $-4x + -2y = 12$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $2x + -2y = 0$ and $2x + -1y = 11$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $2x + 2y = -10$ and $9x + 6y = -45$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $2x + 3y = -20$ and $5x + 6y = -44$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + -5y = -75$ and $-4x + -7y = -72$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $9x + 2y = 54$ and $1x + -9y = 6$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $8x + -4y = -60$ and $6x + 6y = -18$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $1x + 4y = 7$ and $5x + -6y = -69$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $4x + 9y = -14$ and $-3x + -4y = 16$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-8x + -6y = -6$ and $9x + 8y = 18$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $5x + -1y = 56$ and $9x + 1y = 140$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-7x + 9y = -129$ and $7x + 3y = 69$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-4x + 3y = 32$ and $8x + -2y = -48$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-3x + -4y = 39$ and $-8x + 6y = 54$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $7x + 2y = -82$ and $-4x + -6y = 110$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $7x + 1y = -46$ and $-1x + -4y = 49$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $5x + 1y = 1$ and $7x + 5y = 41$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-8x + 8y = -24$ and $8x + 7y = 24$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $6x + 7y = 56$ and $4x + 1y = 52$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $9x + 8y = 114$ and $-6x + -5y = -72$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $9x + 1y = 93$ and $-7x + 6y = 9$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-4x + -9y = -52$ and $-3x + 2y = -39$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $3x + -5y = 28$ and $7x + -7y = 42$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-4x + -8y = 48$ and $3x + -7y = 68$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $-4x + 4y = -36$ and $-8x + -1y = -108$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $-2x + -7y = 77$ and $-1x + -8y = 106$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-3x + 1y = -38$ and $-5x + -9y = -10$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $7x + 1y = -75$ and $-7x + 5y = 87$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-3x + 4y = -33$ and $6x + -5y = 66$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-7x + 8y = 39$ and $9x + -1y = -78$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-5x + 9y = 49$ and $4x + 7y = 117$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $8x + 5y = 29$ and $-2x + -8y = 40$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $9x + 2y = 6$ and $2x + -9y = 143$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-5x + -9y = 62$ and $6x + -9y = 84$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-6x + 3y = -54$ and $-1x + 1y = -8$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-2x + -9y = -88$ and $-2x + 4y = 42$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + -9y = 18$ and $9x + -3y = 102$ for $x$. The answer is an integer.": {
+    "forced": 0.125
+   },
+   "Solve the system $1x + -9y = 61$ and $-3x + -6y = 81$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $2x + 4y = -42$ and $4x + -4y = -48$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-9x + 7y = 117$ and $-7x + 5y = 91$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $6x + -1y = -31$ and $5x + 6y = -19$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $7x + -4y = -55$ and $8x + 3y = -78$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $9x + 6y = -21$ and $-9x + -4y = 17$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $2x + -6y = -16$ and $6x + 8y = 82$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $4x + -2y = -62$ and $3x + -8y = -144$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $6x + 8y = 114$ and $-8x + -3y = -129$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-3x + -8y = -9$ and $-2x + 1y = 13$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $2x + 2y = 38$ and $7x + 9y = 143$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-6x + 9y = 39$ and $-4x + 2y = 38$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-7x + -1y = 87$ and $4x + -3y = -14$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $7x + 4y = -53$ and $-5x + -3y = 40$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-8x + -7y = -21$ and $-5x + 9y = 27$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $3x + -2y = 25$ and $-2x + -7y = -50$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $7x + -9y = -52$ and $-2x + -8y = -38$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-8x + 3y = 73$ and $-7x + 6y = 101$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $1x + -4y = -6$ and $-6x + 7y = 53$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $1x + 1y = 21$ and $4x + 2y = 66$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $9x + 5y = 19$ and $6x + 6y = 18$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $5x + 2y = -5$ and $9x + 8y = 57$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-3x + -8y = 20$ and $-7x + -6y = 72$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $9x + -4y = -21$ and $-5x + -6y = -13$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $4x + 4y = 24$ and $-7x + 5y = -138$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-7x + -9y = -125$ and $-5x + 2y = -64$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $9x + -8y = -16$ and $-8x + 3y = 6$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $9x + 9y = 36$ and $5x + 6y = 21$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-3x + -7y = -88$ and $8x + 3y = 125$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-3x + -2y = -47$ and $-1x + -5y = -72$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $5x + 9y = -101$ and $1x + 4y = -51$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-7x + -4y = 154$ and $7x + 9y = -224$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-2x + 1y = 22$ and $-9x + -7y = 99$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $3x + 8y = -81$ and $3x + 2y = -9$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-9x + 4y = 43$ and $-5x + 5y = -15$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-5x + 8y = -76$ and $3x + -8y = 84$ for $x$. The answer is an integer.": {
+    "forced": 0.125
+   },
+   "Solve the system $-9x + 1y = -98$ and $-8x + -1y = -89$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $2x + 8y = -126$ and $-4x + 7y = -93$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $2x + 4y = -32$ and $-3x + 1y = 34$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $9x + 6y = -36$ and $-1x + -7y = -53$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-5x + 1y = -26$ and $-4x + 1y = -23$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-3x + 3y = -6$ and $3x + 8y = 138$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $7x + 8y = -109$ and $-5x + 2y = 47$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-2x + -6y = -80$ and $8x + 6y = 122$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $5x + 9y = 90$ and $4x + 7y = 71$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $1x + 3y = -28$ and $-8x + -7y = 71$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $7x + -4y = -12$ and $9x + -9y = 27$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-6x + -3y = -69$ and $-9x + -3y = -84$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $8x + -9y = 6$ and $-8x + 5y = -46$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-1x + 7y = 76$ and $5x + -1y = -6$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $1x + -3y = 48$ and $-5x + 4y = -86$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $8x + -9y = -150$ and $4x + -6y = -84$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-6x + -4y = -62$ and $7x + 3y = 64$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-3x + 8y = 133$ and $1x + 1y = 7$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $3x + -1y = -57$ and $1x + -8y = -111$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $3x + -3y = -45$ and $-4x + -5y = -66$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $1x + -4y = 39$ and $8x + 8y = 72$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $1x + -5y = -6$ and $-6x + 8y = 58$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $-1x + -2y = 24$ and $3x + 2y = -44$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-4x + 8y = -28$ and $-7x + -4y = 95$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-1x + 1y = -30$ and $7x + 5y = 30$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $-7x + -1y = -52$ and $-3x + -2y = -5$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $3x + -5y = -45$ and $-5x + 1y = 75$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $8x + -5y = 121$ and $5x + -5y = 85$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-7x + -4y = -118$ and $-3x + -8y = -82$ for $x$. The answer is an integer.": {
+    "forced": 1.0
+   },
+   "Solve the system $6x + -6y = 0$ and $-8x + -4y = -132$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-4x + 1y = -45$ and $-6x + -8y = -20$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-4x + -1y = 6$ and $-4x + -9y = 118$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-9x + 6y = 87$ and $-8x + -3y = 119$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-7x + 1y = -78$ and $8x + 8y = 208$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-8x + 2y = 66$ and $2x + 5y = -99$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-5x + 6y = 72$ and $-6x + 9y = 90$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-8x + -3y = 4$ and $-4x + -8y = 80$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-9x + -1y = 79$ and $7x + 6y = -98$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-3x + -4y = -24$ and $9x + -5y = -132$ for $x$. The answer is an integer.": {
+    "forced": 0.25
+   },
+   "Solve the system $-3x + -6y = 9$ and $-7x + -9y = 11$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   },
+   "Solve the system $-9x + 7y = -11$ and $1x + -1y = -1$ for $x$. The answer is an integer.": {
+    "forced": 0.375
+   },
+   "Solve the system $4x + 6y = -92$ and $9x + -9y = -27$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-3x + 2y = 21$ and $3x + 3y = 24$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-1x + -9y = 27$ and $9x + -6y = 105$ for $x$. The answer is an integer.": {
+    "forced": 0.25
+   },
+   "Solve the system $7x + -1y = -33$ and $-5x + 5y = 45$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-5x + -6y = 76$ and $-6x + 5y = 79$ for $x$. The answer is an integer.": {
+    "forced": 0.75
+   },
+   "Solve the system $-6x + -7y = 7$ and $-2x + 1y = -21$ for $x$. The answer is an integer.": {
+    "forced": 0.5
+   },
+   "Solve the system $-8x + -7y = 50$ and $-3x + -9y = 108$ for $x$. The answer is an integer.": {
+    "forced": 0.875
+   },
+   "Solve the system $-3x + 3y = -24$ and $-6x + -6y = 96$ for $x$. The answer is an integer.": {
+    "forced": 0.625
+   }
+  }
+ },
+ "overall": {
+  "forced": {
+   "em": 0.3992,
+   "call": 0.3431,
+   "grounded": 0.185
+  }
+ }
+}

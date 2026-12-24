@@ -1,0 +1,2428 @@
+{
+ "n_rows": 6400,
+ "modes": [
+  "forced"
+ ],
+ "by_mode": {
+  "forced": {
+   "arith_chain": {
+    "n": 6400,
+    "em": 0.4244,
+    "call": 0.5586,
+    "grounded": 0.4516,
+    "bridge": 0.4234
+   }
+  }
+ },
+ "per_question": {
+  "arith_chain": {
+   "Compute the exact value of $(979808 \\times 5800 - 23719) \\times 891 + 558$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(735977 \\times 3330 - 88903) \\times 638 + 225$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(454496 \\cdot 8435 - 55948) \\cdot 883 + 204$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(709872 \\times 4231 - 78271) \\times 775 + 195$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(340356 \\cdot 3690 - 51223) \\cdot 881 + 836$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(923238 \\cdot 4539 - 52868) \\cdot 425 + 809$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(284659 \\cdot 4476 - 60542) \\cdot 518 + 633$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(523259 \\cdot 4077 - 13098) \\cdot 518 + 766$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(522900 \\times 2152 - 46210) \\times 440 + 852$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(920485 \\cdot 8508 - 15226) \\cdot 874 + 637$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(652122 \\cdot 2773 - 33520) \\cdot 530 + 654$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(729967 \\times 9744 - 44948) \\times 359 + 287$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(175137 \\cdot 8631 - 31884) \\cdot 503 + 673$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(387613 \\cdot 3954 - 47771) \\cdot 783 + 828$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(894075 \\times 7339 - 23333) \\times 569 + 779$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(536536 \\times 3899 - 54659) \\times 568 + 229$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(225954 \\times 5583 - 22973) \\times 262 + 894$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(256230 \\times 3665 - 49776) \\times 145 + 583$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(548134 \\times 6242 - 71312) \\times 429 + 234$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(236812 \\cdot 4139 - 56609) \\cdot 267 + 484$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(373138 \\times 2366 - 52987) \\times 257 + 802$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(188463 \\times 3572 - 43195) \\times 365 + 121$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(290258 \\times 4936 - 21882) \\times 438 + 687$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(135911 \\times 6080 - 25031) \\times 581 + 189$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(135143 \\times 1781 - 82383) \\times 182 + 637$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(637533 \\times 3097 - 59134) \\times 385 + 416$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(161489 \\times 2719 - 88393) \\times 330 + 424$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(482889 \\times 1225 - 82579) \\times 673 + 738$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(939885 \\times 7393 - 22046) \\times 704 + 663$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(253530 \\times 6154 - 34022) \\times 429 + 680$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(328655 \\times 7879 - 42357) \\times 742 + 143$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(225220 \\cdot 6070 - 19067) \\cdot 608 + 279$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(851539 \\times 7250 - 25678) \\times 218 + 463$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(879653 \\cdot 8581 - 33679) \\cdot 727 + 702$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(699811 \\times 4565 - 35351) \\times 426 + 543$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(952301 \\cdot 6398 - 89944) \\cdot 260 + 121$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(756886 \\times 5445 - 45473) \\times 437 + 115$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(615185 \\times 7419 - 39519) \\times 216 + 599$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(162362 \\times 2587 - 29434) \\times 293 + 270$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(731961 \\cdot 5988 - 83834) \\cdot 798 + 382$?": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(680248 \\times 3072 - 72000) \\times 403 + 210$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(785773 \\times 9703 - 30923) \\times 177 + 449$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(911490 \\cdot 3646 - 16067) \\cdot 346 + 363$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(714897 \\cdot 6724 - 34731) \\cdot 702 + 602$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(492446 \\times 5294 - 54903) \\times 737 + 338$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(254965 \\cdot 7648 - 96301) \\cdot 736 + 657$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(483880 \\times 3484 - 26863) \\times 376 + 888$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(189489 \\cdot 3303 - 50573) \\cdot 539 + 722$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(862633 \\times 9345 - 64123) \\times 133 + 495$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(653434 \\times 2946 - 54707) \\times 921 + 256$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(242057 \\cdot 1864 - 53117) \\cdot 552 + 844$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(829485 \\cdot 4743 - 75448) \\cdot 940 + 885$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(957075 \\cdot 7936 - 83335) \\cdot 430 + 255$?": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(837979 \\times 1230 - 73887) \\times 439 + 368$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(787914 \\times 6901 - 62328) \\times 647 + 268$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(902337 \\times 1898 - 67399) \\times 973 + 552$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(154421 \\times 4790 - 62840) \\times 388 + 363$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(517941 \\cdot 2857 - 72231) \\cdot 151 + 897$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(936596 \\cdot 7033 - 92926) \\cdot 322 + 393$?": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(706161 \\times 6787 - 88201) \\times 447 + 675$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(882130 \\cdot 3839 - 56192) \\cdot 494 + 682$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(130520 \\times 6373 - 63384) \\times 831 + 877$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(627781 \\times 6561 - 80210) \\times 934 + 274$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(321607 \\times 7685 - 70883) \\times 273 + 592$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(551369 \\times 8346 - 60240) \\times 682 + 310$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(228223 \\times 6114 - 53552) \\times 374 + 375$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(493777 \\cdot 9296 - 87501) \\cdot 408 + 723$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(305819 \\cdot 4161 - 24006) \\cdot 937 + 664$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(676747 \\times 4433 - 59110) \\times 658 + 103$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(486428 \\times 5552 - 49681) \\times 168 + 129$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(837509 \\cdot 7923 - 56965) \\cdot 722 + 807$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(396092 \\times 7586 - 33030) \\times 390 + 888$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(319071 \\times 6170 - 49245) \\times 721 + 611$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(897663 \\times 7434 - 22245) \\times 712 + 157$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(849633 \\times 8497 - 46908) \\times 858 + 334$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(585123 \\cdot 1627 - 34081) \\cdot 947 + 863$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(198779 \\cdot 1552 - 95280) \\cdot 130 + 397$?": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(362156 \\times 1906 - 49517) \\times 472 + 159$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(354325 \\times 6215 - 96038) \\times 801 + 897$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(787420 \\times 8551 - 77744) \\times 942 + 527$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(198553 \\times 3991 - 47034) \\times 543 + 185$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(983113 \\cdot 9687 - 40367) \\cdot 285 + 320$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(636742 \\times 4721 - 97999) \\times 436 + 670$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(312882 \\times 2007 - 59229) \\times 204 + 724$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(404095 \\times 5488 - 74027) \\times 249 + 512$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(256024 \\times 8550 - 80648) \\times 692 + 836$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(156135 \\times 7264 - 88379) \\times 195 + 596$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(828194 \\times 4024 - 54292) \\times 266 + 460$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(725670 \\times 3480 - 84602) \\times 591 + 500$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(505426 \\cdot 8289 - 88326) \\cdot 374 + 553$?": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(579134 \\times 3113 - 20814) \\times 335 + 706$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(973428 \\times 5371 - 12476) \\times 854 + 223$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(868207 \\times 5576 - 92040) \\times 858 + 870$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(763716 \\cdot 4643 - 20176) \\cdot 372 + 411$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(198209 \\times 4197 - 72135) \\times 904 + 486$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(397534 \\times 8356 - 60855) \\times 923 + 336$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(747634 \\cdot 8118 - 48184) \\cdot 499 + 518$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(279632 \\cdot 3414 - 33117) \\cdot 201 + 726$?": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(885351 \\times 1866 - 80704) \\times 212 + 361$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(266354 \\times 9524 - 58699) \\times 684 + 377$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(930035 \\cdot 4611 - 14778) \\cdot 287 + 597$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(647451 \\times 6244 - 67347) \\times 455 + 104$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(448357 \\times 5945 - 34825) \\times 222 + 601$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(738059 \\times 8049 - 47183) \\times 903 + 233$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(717182 \\times 2054 - 76884) \\times 817 + 503$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(684232 \\times 4466 - 82307) \\times 554 + 778$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(537831 \\times 1274 - 20915) \\times 526 + 256$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(403469 \\cdot 5236 - 65954) \\cdot 271 + 233$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(983759 \\times 4773 - 33768) \\times 366 + 649$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(400990 \\times 5457 - 96096) \\times 770 + 348$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(162578 \\times 3545 - 49423) \\times 648 + 817$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(835208 \\times 8518 - 68383) \\times 682 + 356$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(207414 \\times 1757 - 19760) \\times 139 + 385$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(417070 \\times 1396 - 96750) \\times 392 + 842$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(816886 \\cdot 5298 - 37140) \\cdot 639 + 710$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(987977 \\times 6045 - 13622) \\times 748 + 786$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(269649 \\cdot 8264 - 60688) \\cdot 783 + 457$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(553049 \\cdot 9085 - 49430) \\cdot 475 + 824$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(986891 \\cdot 9596 - 86068) \\cdot 804 + 275$?": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(962252 \\times 2213 - 65810) \\times 735 + 186$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(741224 \\times 9207 - 16491) \\times 787 + 191$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(974112 \\times 2781 - 16907) \\times 712 + 773$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(825435 \\times 1849 - 71545) \\times 205 + 400$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(695466 \\cdot 4620 - 28527) \\cdot 163 + 789$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(777320 \\cdot 8430 - 17556) \\cdot 331 + 178$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(808511 \\cdot 5216 - 72464) \\cdot 880 + 582$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(776565 \\times 6507 - 28937) \\times 130 + 452$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(311764 \\times 9595 - 58613) \\times 320 + 543$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(149046 \\cdot 9412 - 45389) \\cdot 243 + 393$?": {
+    "forced": 0.0
+   },
+   "Compute the exact value of $(611957 \\times 9410 - 60529) \\times 221 + 420$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(157042 \\times 3825 - 70414) \\times 841 + 618$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(980657 \\times 7566 - 44428) \\times 807 + 399$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(371273 \\times 8097 - 33236) \\times 238 + 561$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(225824 \\times 6640 - 56131) \\times 497 + 868$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(683188 \\times 1559 - 25812) \\times 343 + 382$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(812044 \\times 3026 - 61807) \\times 414 + 546$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(667478 \\times 3328 - 68529) \\times 257 + 441$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(637221 \\cdot 8881 - 32208) \\cdot 223 + 613$?": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(309917 \\times 4786 - 50484) \\times 877 + 182$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(610807 \\times 8703 - 78905) \\times 685 + 418$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(690554 \\times 5287 - 67439) \\times 282 + 778$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(353802 \\cdot 1321 - 42155) \\cdot 844 + 594$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(176406 \\cdot 8872 - 48464) \\cdot 539 + 576$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(786865 \\times 5718 - 91297) \\times 431 + 313$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(475327 \\cdot 6417 - 62097) \\cdot 789 + 498$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(448188 \\cdot 9311 - 74760) \\cdot 350 + 829$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(227465 \\times 9641 - 79394) \\times 643 + 266$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(474585 \\times 6259 - 89225) \\times 925 + 150$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(306804 \\cdot 2402 - 91359) \\cdot 130 + 457$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(363010 \\times 5960 - 86508) \\times 126 + 300$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(191472 \\times 2753 - 73398) \\times 682 + 847$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(652410 \\cdot 7021 - 78008) \\cdot 762 + 781$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(575723 \\times 5697 - 83559) \\times 140 + 356$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(695174 \\times 3649 - 33879) \\times 588 + 760$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(821981 \\cdot 7648 - 71868) \\cdot 923 + 731$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(466073 \\cdot 3139 - 28767) \\cdot 263 + 815$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(505989 \\times 6751 - 56601) \\times 236 + 398$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(402359 \\times 1293 - 62290) \\times 922 + 858$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(149245 \\times 9046 - 88377) \\times 856 + 233$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(703847 \\cdot 7496 - 25813) \\cdot 844 + 504$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(200159 \\cdot 6284 - 51043) \\cdot 881 + 262$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(476164 \\cdot 6050 - 79655) \\cdot 256 + 136$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(344583 \\cdot 9703 - 91489) \\cdot 421 + 415$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(541797 \\cdot 9576 - 47564) \\cdot 834 + 797$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(502825 \\cdot 5989 - 32941) \\cdot 279 + 490$?": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(831471 \\times 7675 - 40595) \\times 381 + 896$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(872361 \\times 6727 - 14233) \\times 585 + 450$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(845049 \\times 1554 - 86146) \\times 531 + 214$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(910778 \\times 5807 - 44710) \\times 395 + 212$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(417891 \\cdot 3477 - 23097) \\cdot 536 + 822$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(796204 \\cdot 6174 - 23566) \\cdot 572 + 876$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(157964 \\cdot 2058 - 60073) \\cdot 631 + 672$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(680285 \\times 9138 - 81798) \\times 360 + 166$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(265001 \\cdot 3250 - 30152) \\cdot 385 + 383$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(384622 \\times 9238 - 14059) \\times 283 + 595$.": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(572321 \\times 8340 - 88951) \\times 392 + 291$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(554439 \\times 4034 - 60119) \\times 681 + 819$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(959000 \\times 5529 - 75348) \\times 752 + 256$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(966796 \\times 2708 - 44125) \\times 345 + 120$.": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(543707 \\times 7030 - 62628) \\times 941 + 679$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(536874 \\times 7369 - 49533) \\times 365 + 467$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(288766 \\times 4077 - 61241) \\times 719 + 122$.": {
+    "forced": 0.0
+   },
+   "Compute the exact value of $(921281 \\times 5037 - 71592) \\times 479 + 624$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(467222 \\times 8706 - 90624) \\times 148 + 335$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(403975 \\cdot 9560 - 24927) \\cdot 882 + 704$?": {
+    "forced": 0.875
+   },
+   "What is the exact value of $(654000 \\cdot 8279 - 69587) \\cdot 714 + 624$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(967554 \\times 6951 - 24222) \\times 947 + 517$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(909568 \\times 4485 - 33220) \\times 666 + 253$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(155700 \\times 8235 - 66334) \\times 483 + 463$.": {
+    "forced": 0.0
+   },
+   "Evaluate exactly: $(814938 \\times 1979 - 48853) \\times 681 + 412$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(646427 \\times 5926 - 32383) \\times 277 + 637$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(868652 \\cdot 6144 - 89045) \\cdot 124 + 772$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(448276 \\cdot 5500 - 45082) \\cdot 433 + 599$?": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(189066 \\times 7114 - 66411) \\times 520 + 632$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(879824 \\times 4316 - 78064) \\times 827 + 726$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(581636 \\cdot 6112 - 25206) \\cdot 354 + 620$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(576437 \\cdot 5228 - 39246) \\cdot 636 + 619$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(531079 \\times 1870 - 90018) \\times 149 + 383$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(446954 \\times 3625 - 28702) \\times 188 + 835$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(159428 \\cdot 2239 - 94671) \\cdot 372 + 371$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(371361 \\cdot 2384 - 69225) \\cdot 403 + 645$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(792594 \\times 9046 - 17895) \\times 650 + 344$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(301635 \\times 9424 - 36903) \\times 641 + 494$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(912228 \\cdot 9460 - 87240) \\cdot 776 + 474$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(828455 \\cdot 9792 - 51521) \\cdot 696 + 883$?": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(528647 \\times 3228 - 70627) \\times 421 + 798$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(255895 \\times 4258 - 85336) \\times 136 + 564$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(891494 \\times 3219 - 86113) \\times 137 + 111$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(967549 \\times 5129 - 25833) \\times 695 + 466$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(154035 \\times 2354 - 22909) \\times 137 + 563$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(515520 \\times 4088 - 32418) \\times 376 + 536$.": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(192548 \\times 4260 - 74859) \\times 667 + 135$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(618106 \\times 8555 - 80414) \\times 727 + 137$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(796381 \\times 5828 - 80895) \\times 541 + 655$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(689156 \\times 7515 - 64956) \\times 662 + 641$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(722672 \\times 6027 - 77171) \\times 426 + 370$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(585759 \\cdot 3499 - 84088) \\cdot 911 + 266$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(591389 \\cdot 6937 - 51950) \\cdot 672 + 508$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(624281 \\times 6737 - 66466) \\times 193 + 368$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(659266 \\times 6097 - 39372) \\times 842 + 574$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(881976 \\times 7453 - 56549) \\times 219 + 362$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(550898 \\cdot 3922 - 86746) \\cdot 600 + 840$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(435721 \\times 4794 - 94933) \\times 429 + 662$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(954581 \\times 2950 - 73336) \\times 274 + 577$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(743365 \\times 5219 - 18767) \\times 919 + 428$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(531628 \\times 7748 - 34591) \\times 615 + 365$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(871400 \\cdot 4932 - 25067) \\cdot 374 + 443$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(653534 \\cdot 9519 - 78031) \\cdot 757 + 276$?": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(351873 \\cdot 3385 - 26779) \\cdot 309 + 884$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(881111 \\cdot 1675 - 81157) \\cdot 347 + 882$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(377790 \\times 6677 - 25231) \\times 677 + 726$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(121534 \\times 6234 - 70231) \\times 629 + 274$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(665182 \\cdot 9511 - 52477) \\cdot 726 + 311$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(981787 \\times 6158 - 79173) \\times 884 + 423$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(786723 \\times 9087 - 56111) \\times 517 + 567$.": {
+    "forced": 0.875
+   },
+   "Evaluate exactly: $(355416 \\times 5790 - 94005) \\times 469 + 375$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(891407 \\times 5165 - 61302) \\times 475 + 362$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(607355 \\times 2592 - 28153) \\times 740 + 626$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(914163 \\times 1951 - 71975) \\times 588 + 464$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(916631 \\cdot 2208 - 55028) \\cdot 549 + 130$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(763370 \\times 9027 - 78260) \\times 272 + 427$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(475114 \\times 9544 - 63261) \\times 718 + 592$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(683669 \\times 4450 - 83173) \\times 559 + 833$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(566788 \\times 2119 - 75058) \\times 493 + 683$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(574247 \\times 7758 - 84567) \\times 551 + 872$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(638131 \\times 2196 - 72332) \\times 232 + 740$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(580743 \\times 8627 - 13424) \\times 525 + 446$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(621568 \\cdot 8374 - 40690) \\cdot 395 + 429$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(463137 \\cdot 4260 - 53515) \\cdot 931 + 692$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(983311 \\times 4983 - 27704) \\times 656 + 574$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(292746 \\times 3829 - 31227) \\times 242 + 552$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(132566 \\times 6025 - 33280) \\times 768 + 397$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(826061 \\cdot 8440 - 76865) \\cdot 858 + 272$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(981640 \\times 6202 - 92658) \\times 345 + 186$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(741816 \\times 6408 - 87483) \\times 301 + 248$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(841771 \\times 8529 - 23994) \\times 745 + 610$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(823547 \\cdot 6126 - 76513) \\cdot 854 + 163$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(701297 \\times 9438 - 42555) \\times 540 + 380$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(633480 \\times 1684 - 73514) \\times 164 + 415$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(218989 \\cdot 8260 - 32358) \\cdot 401 + 216$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(623734 \\times 6435 - 62219) \\times 714 + 394$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(357961 \\times 1401 - 38151) \\times 672 + 661$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(478693 \\cdot 3172 - 36200) \\cdot 504 + 133$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(148964 \\cdot 9386 - 95560) \\cdot 253 + 862$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(165691 \\cdot 6123 - 97343) \\cdot 666 + 421$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(128784 \\times 5033 - 91880) \\times 180 + 554$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(325350 \\times 2552 - 93973) \\times 199 + 256$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(538518 \\times 4270 - 12392) \\times 211 + 537$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(665594 \\times 2570 - 16282) \\times 462 + 119$.": {
+    "forced": 0.875
+   },
+   "Evaluate exactly: $(433312 \\times 6000 - 30196) \\times 377 + 763$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(353870 \\times 8933 - 57368) \\times 911 + 389$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(827217 \\times 2779 - 61706) \\times 680 + 452$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(319979 \\times 9733 - 81937) \\times 286 + 335$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(697122 \\times 5850 - 87205) \\times 924 + 733$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(627221 \\times 7008 - 30965) \\times 545 + 251$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(498060 \\times 4428 - 42502) \\times 488 + 774$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(854718 \\cdot 6292 - 40811) \\cdot 858 + 752$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(147405 \\times 2891 - 45190) \\times 279 + 591$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(859574 \\times 7458 - 28135) \\times 979 + 485$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(541290 \\times 2385 - 47135) \\times 684 + 172$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(536469 \\times 7046 - 35370) \\times 350 + 404$.": {
+    "forced": 0.0
+   },
+   "What is the exact value of $(608071 \\cdot 5770 - 23600) \\cdot 304 + 877$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(384999 \\times 4971 - 31340) \\times 367 + 265$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(317997 \\cdot 9099 - 21528) \\cdot 953 + 362$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(425309 \\cdot 4616 - 29406) \\cdot 826 + 751$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(746858 \\times 4475 - 21518) \\times 299 + 899$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(503460 \\times 6549 - 57526) \\times 884 + 357$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(276688 \\times 2152 - 78053) \\times 453 + 641$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(636084 \\cdot 9503 - 30419) \\cdot 557 + 883$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(773223 \\cdot 9537 - 16905) \\cdot 507 + 305$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(953471 \\times 6342 - 31175) \\times 184 + 553$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(380922 \\times 5172 - 76445) \\times 708 + 218$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(133857 \\times 6056 - 97116) \\times 259 + 176$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(732995 \\times 8172 - 17258) \\times 480 + 569$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(339265 \\times 5928 - 41439) \\times 441 + 506$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(372453 \\cdot 4879 - 43915) \\cdot 850 + 504$?": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(222024 \\times 7549 - 29997) \\times 574 + 506$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(295760 \\cdot 7679 - 62998) \\cdot 947 + 305$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(710118 \\times 7654 - 29446) \\times 752 + 313$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(268413 \\times 6439 - 52058) \\times 229 + 826$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(583086 \\times 2096 - 47242) \\times 646 + 277$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(779829 \\cdot 3757 - 95064) \\cdot 917 + 506$?": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(840131 \\times 4344 - 70656) \\times 519 + 437$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(662261 \\cdot 9151 - 21466) \\cdot 941 + 754$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(511881 \\cdot 6299 - 69300) \\cdot 635 + 793$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(545344 \\cdot 3131 - 90774) \\cdot 268 + 376$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(351015 \\times 7854 - 14341) \\times 807 + 104$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(666038 \\cdot 5420 - 66605) \\cdot 881 + 649$?": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(148065 \\cdot 9114 - 20799) \\cdot 888 + 703$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(598279 \\times 6687 - 92543) \\times 860 + 463$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(234044 \\cdot 5352 - 78861) \\cdot 334 + 720$?": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(161499 \\times 6895 - 17563) \\times 189 + 174$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(812941 \\cdot 1700 - 93586) \\cdot 532 + 424$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(936277 \\cdot 3462 - 69760) \\cdot 489 + 417$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(236624 \\times 7037 - 13073) \\times 381 + 869$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(247471 \\times 4676 - 62308) \\times 796 + 629$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(792294 \\cdot 3284 - 65530) \\cdot 805 + 451$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(682827 \\cdot 2465 - 44494) \\cdot 527 + 898$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(960111 \\times 9608 - 76185) \\times 445 + 718$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(710699 \\times 7802 - 44026) \\times 488 + 890$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(390300 \\times 3610 - 94896) \\times 392 + 470$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(406497 \\times 6297 - 88773) \\times 895 + 356$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(173677 \\cdot 8517 - 97289) \\cdot 219 + 533$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(461360 \\times 9767 - 48331) \\times 333 + 298$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(392944 \\times 7428 - 27353) \\times 814 + 411$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(244878 \\times 1992 - 62723) \\times 211 + 673$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(173343 \\times 4776 - 82056) \\times 552 + 455$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(128977 \\times 6883 - 47066) \\times 177 + 653$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(327804 \\times 7650 - 32065) \\times 303 + 337$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(452765 \\times 8668 - 26596) \\times 376 + 320$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(401942 \\times 6723 - 12560) \\times 969 + 804$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(155149 \\cdot 5962 - 32917) \\cdot 768 + 375$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(471241 \\times 3326 - 86951) \\times 291 + 540$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(684550 \\times 3863 - 17005) \\times 977 + 532$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(374694 \\times 1818 - 95849) \\times 373 + 180$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(863249 \\times 3458 - 48706) \\times 878 + 456$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(682354 \\cdot 9217 - 34491) \\cdot 480 + 719$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(141863 \\cdot 6311 - 73135) \\cdot 404 + 840$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(329546 \\cdot 9469 - 66185) \\cdot 616 + 465$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(142817 \\cdot 8275 - 92074) \\cdot 409 + 586$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(587126 \\times 3366 - 32417) \\times 196 + 693$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(862512 \\times 8246 - 74243) \\times 299 + 323$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(193946 \\times 1831 - 80072) \\times 639 + 582$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(323337 \\cdot 8572 - 76001) \\cdot 519 + 397$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(542130 \\times 6236 - 72892) \\times 732 + 448$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(846208 \\cdot 7979 - 85395) \\cdot 731 + 507$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(615290 \\times 4605 - 58629) \\times 729 + 548$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(711472 \\times 7771 - 34567) \\times 747 + 191$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(325850 \\times 6810 - 33627) \\times 708 + 807$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(360226 \\cdot 6666 - 66956) \\cdot 721 + 689$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(336641 \\times 4032 - 49326) \\times 271 + 655$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(515551 \\times 2940 - 35706) \\times 823 + 714$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(276377 \\times 7530 - 92430) \\times 839 + 306$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(945648 \\cdot 4540 - 83259) \\cdot 196 + 663$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(826192 \\times 3732 - 12843) \\times 952 + 448$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(429680 \\times 9640 - 53772) \\times 323 + 313$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(207830 \\times 8510 - 55841) \\times 632 + 657$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(311463 \\times 6458 - 78842) \\times 794 + 507$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(413064 \\cdot 4069 - 93532) \\cdot 205 + 848$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(988751 \\times 3248 - 56682) \\times 237 + 729$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(855351 \\times 9720 - 82204) \\times 150 + 398$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(763472 \\times 8966 - 59641) \\times 143 + 599$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(668303 \\times 6204 - 17263) \\times 545 + 211$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(892512 \\times 2014 - 34092) \\times 424 + 768$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(577721 \\times 2312 - 36282) \\times 339 + 886$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(953886 \\times 2412 - 53444) \\times 515 + 822$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(350276 \\times 3691 - 26801) \\times 513 + 158$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(542088 \\cdot 5719 - 58302) \\cdot 748 + 176$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(668574 \\times 7164 - 88642) \\times 181 + 457$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(505545 \\times 8909 - 43675) \\times 466 + 280$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(273497 \\cdot 1710 - 60596) \\cdot 567 + 667$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(775272 \\times 7005 - 80042) \\times 564 + 829$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(147839 \\cdot 7402 - 95536) \\cdot 177 + 397$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(180319 \\times 1695 - 65134) \\times 511 + 527$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(982292 \\times 6709 - 43913) \\times 216 + 178$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(587004 \\cdot 6142 - 51727) \\cdot 779 + 695$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(768158 \\cdot 8401 - 70904) \\cdot 954 + 646$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(530467 \\cdot 2179 - 43272) \\cdot 688 + 817$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(358453 \\times 8985 - 34657) \\times 977 + 644$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(596047 \\cdot 3751 - 25553) \\cdot 835 + 205$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(761057 \\cdot 2212 - 87166) \\cdot 559 + 673$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(988242 \\cdot 8710 - 13281) \\cdot 735 + 271$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(757477 \\times 9409 - 74600) \\times 734 + 796$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(342200 \\times 8600 - 45800) \\times 458 + 608$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(596331 \\times 7466 - 62663) \\times 211 + 536$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(233174 \\cdot 3882 - 80280) \\cdot 980 + 502$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(749086 \\times 4528 - 87955) \\times 643 + 790$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(739272 \\times 4765 - 86747) \\times 591 + 275$.": {
+    "forced": 0.875
+   },
+   "What is the exact value of $(937017 \\cdot 4053 - 41662) \\cdot 360 + 809$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(776074 \\times 7741 - 30544) \\times 555 + 230$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(184799 \\times 8129 - 14757) \\times 187 + 156$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(864771 \\times 4816 - 28535) \\times 687 + 703$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(874016 \\times 5146 - 39018) \\times 825 + 105$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(471312 \\cdot 7271 - 65642) \\cdot 587 + 473$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(347397 \\times 8202 - 42888) \\times 933 + 141$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(501439 \\times 4581 - 19081) \\times 207 + 839$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(328070 \\times 5295 - 29215) \\times 242 + 380$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(765029 \\cdot 9316 - 68548) \\cdot 955 + 541$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(915781 \\times 4168 - 88093) \\times 830 + 561$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(372175 \\cdot 3097 - 39025) \\cdot 855 + 797$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(763031 \\times 4029 - 24482) \\times 347 + 509$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(142056 \\cdot 1704 - 94251) \\cdot 740 + 348$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(214766 \\times 5296 - 54652) \\times 207 + 409$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(905988 \\times 1265 - 36882) \\times 661 + 549$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(880043 \\times 5714 - 77572) \\times 776 + 324$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(772445 \\cdot 4891 - 82184) \\cdot 569 + 400$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(889477 \\times 2309 - 76579) \\times 883 + 353$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(227192 \\times 6400 - 16009) \\times 142 + 126$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(438636 \\times 8998 - 29480) \\times 566 + 441$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(833964 \\cdot 5155 - 32833) \\cdot 881 + 205$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(631669 \\times 4673 - 27622) \\times 561 + 715$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(953700 \\cdot 8335 - 68180) \\cdot 496 + 329$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(844902 \\cdot 5683 - 68820) \\cdot 463 + 895$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(656365 \\times 8504 - 56105) \\times 205 + 170$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(310317 \\cdot 4272 - 93665) \\cdot 424 + 695$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(357390 \\times 6866 - 19584) \\times 143 + 551$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(815468 \\times 8845 - 87095) \\times 502 + 460$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(876762 \\cdot 9071 - 18175) \\cdot 875 + 624$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(754625 \\cdot 7386 - 65808) \\cdot 528 + 623$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(735547 \\cdot 4602 - 74147) \\cdot 806 + 503$?": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(354850 \\cdot 3467 - 20219) \\cdot 136 + 240$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(974495 \\times 8446 - 56884) \\times 798 + 381$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(873680 \\cdot 9693 - 61712) \\cdot 143 + 224$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(301788 \\cdot 9580 - 68634) \\cdot 142 + 704$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(213602 \\times 8450 - 38244) \\times 932 + 333$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(539355 \\times 3822 - 96678) \\times 275 + 131$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(366647 \\times 8170 - 71269) \\times 811 + 475$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(871395 \\times 2539 - 55075) \\times 242 + 787$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(275415 \\cdot 2967 - 64950) \\cdot 444 + 620$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(367187 \\cdot 5847 - 72630) \\cdot 680 + 693$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(386515 \\cdot 3329 - 22422) \\cdot 593 + 767$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(164894 \\times 5682 - 27392) \\times 562 + 193$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(561651 \\times 7729 - 47648) \\times 625 + 200$.": {
+    "forced": 0.0
+   },
+   "What is the exact value of $(654466 \\cdot 9416 - 15158) \\cdot 494 + 826$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(786075 \\times 5481 - 61219) \\times 162 + 886$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(615449 \\times 8070 - 33233) \\times 560 + 264$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(288517 \\times 6525 - 59297) \\times 339 + 249$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(413729 \\times 7721 - 13856) \\times 516 + 598$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(731082 \\times 5399 - 16577) \\times 917 + 500$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(968444 \\times 3317 - 79984) \\times 916 + 674$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(472441 \\cdot 3538 - 45877) \\cdot 381 + 358$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(697599 \\times 1362 - 86339) \\times 635 + 404$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(907494 \\cdot 1500 - 23858) \\cdot 212 + 104$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(611406 \\times 2966 - 65056) \\times 349 + 164$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(940720 \\cdot 3414 - 56445) \\cdot 559 + 318$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(337932 \\times 6235 - 38111) \\times 372 + 469$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(172439 \\times 7582 - 92497) \\times 759 + 328$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(568897 \\times 1935 - 18922) \\times 772 + 193$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(133705 \\times 1280 - 60749) \\times 412 + 319$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(915460 \\times 6503 - 12110) \\times 246 + 552$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(537746 \\cdot 1329 - 83275) \\cdot 406 + 460$?": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(775535 \\times 3077 - 81662) \\times 329 + 588$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(159830 \\cdot 8503 - 73559) \\cdot 867 + 683$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(456773 \\times 4655 - 48423) \\times 160 + 418$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(883743 \\times 3099 - 23458) \\times 925 + 860$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(648594 \\cdot 9388 - 14254) \\cdot 453 + 726$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(339376 \\cdot 7478 - 94785) \\cdot 973 + 278$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(331290 \\cdot 5601 - 93593) \\cdot 949 + 166$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(597622 \\cdot 7294 - 64281) \\cdot 772 + 895$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(216453 \\cdot 7752 - 79072) \\cdot 706 + 761$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(746843 \\cdot 4608 - 28643) \\cdot 743 + 325$?": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(587432 \\times 3712 - 72127) \\times 228 + 651$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(691214 \\cdot 9512 - 88129) \\cdot 151 + 733$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(588080 \\cdot 3952 - 83483) \\cdot 485 + 602$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(260891 \\cdot 2233 - 45432) \\cdot 240 + 607$?": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(333819 \\times 1263 - 48388) \\times 770 + 712$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(838526 \\times 6479 - 91356) \\times 754 + 752$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(223676 \\times 7919 - 96733) \\times 288 + 831$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(401936 \\cdot 8808 - 47646) \\cdot 935 + 900$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(132522 \\times 7362 - 66344) \\times 231 + 126$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(158010 \\times 7235 - 67164) \\times 531 + 388$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(380873 \\times 3750 - 39980) \\times 525 + 554$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(737867 \\cdot 5668 - 67855) \\cdot 730 + 446$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(755205 \\times 8769 - 18982) \\times 221 + 582$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(584508 \\cdot 5931 - 43853) \\cdot 622 + 618$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(860447 \\times 8375 - 71709) \\times 422 + 699$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(894441 \\times 9571 - 38067) \\times 592 + 715$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(744583 \\times 7892 - 57644) \\times 299 + 514$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(793494 \\cdot 2838 - 36367) \\cdot 764 + 841$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(742227 \\cdot 7950 - 31196) \\cdot 451 + 274$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(190261 \\times 8514 - 54189) \\times 953 + 322$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(385618 \\times 1853 - 13202) \\times 355 + 883$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(596789 \\times 6475 - 77076) \\times 605 + 216$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(473319 \\times 5709 - 96726) \\times 344 + 149$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(819273 \\times 1334 - 82422) \\times 129 + 758$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(903796 \\times 1974 - 78363) \\times 585 + 232$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(390226 \\cdot 3739 - 80282) \\cdot 510 + 209$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(410374 \\times 4562 - 42007) \\times 901 + 245$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(291464 \\times 9548 - 39311) \\times 529 + 577$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(723671 \\cdot 8574 - 91131) \\cdot 602 + 269$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(976601 \\times 5761 - 59184) \\times 275 + 365$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(447160 \\cdot 7533 - 57002) \\cdot 551 + 292$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(828079 \\times 7618 - 55589) \\times 805 + 680$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(187571 \\times 3321 - 39019) \\times 273 + 334$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(474312 \\times 9491 - 74238) \\times 625 + 624$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(228793 \\cdot 7319 - 21053) \\cdot 790 + 657$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(856165 \\times 8156 - 36165) \\times 322 + 338$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(416148 \\cdot 5505 - 42782) \\cdot 335 + 201$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(148586 \\cdot 1372 - 50738) \\cdot 863 + 710$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(347873 \\times 2669 - 78021) \\times 481 + 806$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(891830 \\times 4941 - 82481) \\times 832 + 500$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(323548 \\cdot 9266 - 25687) \\cdot 801 + 499$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(772392 \\times 5368 - 72114) \\times 512 + 220$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(652196 \\times 3949 - 15810) \\times 271 + 356$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(363869 \\times 1645 - 96417) \\times 837 + 806$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(555889 \\cdot 4079 - 18996) \\cdot 877 + 898$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(480439 \\times 1915 - 36636) \\times 293 + 156$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(510248 \\times 2492 - 58592) \\times 660 + 385$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(472926 \\times 7829 - 97761) \\times 303 + 899$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(633116 \\times 6831 - 35412) \\times 739 + 764$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(510130 \\cdot 5165 - 24302) \\cdot 815 + 436$?": {
+    "forced": 0.0
+   },
+   "Compute the exact value of $(275378 \\times 5492 - 72213) \\times 659 + 266$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(456305 \\times 1841 - 65293) \\times 194 + 489$.": {
+    "forced": 0.875
+   },
+   "Evaluate exactly: $(576450 \\times 5571 - 92547) \\times 257 + 392$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(486948 \\times 3448 - 92087) \\times 318 + 330$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(146007 \\times 2583 - 54547) \\times 760 + 626$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(309245 \\cdot 6248 - 42704) \\cdot 687 + 823$?": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(432812 \\times 6423 - 58218) \\times 399 + 433$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(969935 \\times 2971 - 15165) \\times 240 + 682$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(894063 \\times 6476 - 40789) \\times 286 + 769$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(691164 \\times 4895 - 46698) \\times 140 + 773$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(713458 \\times 2539 - 46960) \\times 493 + 402$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(387278 \\cdot 2154 - 18824) \\cdot 968 + 900$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(322728 \\cdot 3832 - 90909) \\cdot 546 + 321$?": {
+    "forced": 0.0
+   },
+   "Evaluate exactly: $(415018 \\times 1496 - 32573) \\times 325 + 435$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(377360 \\cdot 3240 - 69246) \\cdot 272 + 119$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(341181 \\cdot 9071 - 33587) \\cdot 173 + 773$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(718963 \\times 2486 - 21543) \\times 933 + 322$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(384632 \\times 4657 - 55056) \\times 755 + 244$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(616045 \\times 6274 - 22126) \\times 558 + 257$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(264131 \\times 3316 - 82582) \\times 679 + 175$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(636399 \\times 4716 - 93730) \\times 465 + 597$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(573718 \\cdot 2997 - 37193) \\cdot 135 + 349$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(928496 \\times 1476 - 93376) \\times 569 + 424$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(855344 \\times 8345 - 38332) \\times 648 + 441$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(548831 \\times 6202 - 34323) \\times 580 + 734$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(973678 \\cdot 7162 - 16887) \\cdot 149 + 423$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(851060 \\times 6181 - 17525) \\times 393 + 631$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(868894 \\times 5454 - 15209) \\times 695 + 776$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(490421 \\cdot 8567 - 26080) \\cdot 279 + 800$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(883321 \\cdot 2020 - 25005) \\cdot 678 + 797$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(415608 \\times 1733 - 46087) \\times 919 + 187$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(325407 \\times 3020 - 97747) \\times 725 + 189$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(262097 \\times 9198 - 20952) \\times 643 + 426$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(731658 \\cdot 9409 - 20503) \\cdot 975 + 679$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(516789 \\times 9133 - 85826) \\times 308 + 138$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(613450 \\times 7058 - 54846) \\times 907 + 275$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(640584 \\times 7073 - 96302) \\times 729 + 749$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(833481 \\times 7379 - 81569) \\times 700 + 839$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(935707 \\times 8882 - 58638) \\times 385 + 287$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(516652 \\cdot 6017 - 84117) \\cdot 379 + 828$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(530375 \\cdot 9260 - 42541) \\cdot 641 + 128$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(846262 \\times 6883 - 54355) \\times 637 + 550$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(289384 \\times 4531 - 51196) \\times 295 + 867$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(392247 \\times 7732 - 38552) \\times 261 + 268$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(678776 \\cdot 8882 - 86030) \\cdot 266 + 314$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(171093 \\times 9780 - 76510) \\times 709 + 357$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(669772 \\times 4039 - 16601) \\times 660 + 305$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(811763 \\cdot 2543 - 70334) \\cdot 366 + 491$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(904873 \\times 9721 - 77674) \\times 128 + 638$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(383801 \\times 4109 - 24657) \\times 274 + 160$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(407486 \\times 3245 - 45482) \\times 129 + 222$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(897542 \\times 6304 - 91312) \\times 445 + 686$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(285566 \\times 1995 - 44413) \\times 378 + 896$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(745159 \\times 1622 - 69701) \\times 866 + 129$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(241982 \\cdot 1899 - 27373) \\cdot 688 + 642$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(533538 \\times 5589 - 58162) \\times 601 + 150$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(787591 \\times 1357 - 67597) \\times 873 + 777$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(623470 \\cdot 6210 - 47003) \\cdot 623 + 319$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(426686 \\times 7567 - 92773) \\times 560 + 753$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(528066 \\times 8177 - 65117) \\times 464 + 736$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(718321 \\times 1509 - 20168) \\times 828 + 463$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(611049 \\times 1609 - 19588) \\times 397 + 152$.": {
+    "forced": 0.875
+   },
+   "Evaluate exactly: $(964303 \\times 6844 - 21921) \\times 146 + 529$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(800357 \\times 8381 - 95769) \\times 868 + 331$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(183107 \\times 4071 - 57824) \\times 558 + 719$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(803241 \\times 2890 - 84461) \\times 815 + 529$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(192190 \\cdot 8602 - 48649) \\cdot 611 + 565$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(636554 \\times 4374 - 68621) \\times 571 + 508$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(642150 \\times 7640 - 27224) \\times 740 + 590$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(156569 \\times 6756 - 55609) \\times 923 + 119$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(724680 \\times 2587 - 79823) \\times 672 + 367$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(471486 \\times 1807 - 48266) \\times 723 + 636$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(172183 \\cdot 7127 - 16085) \\cdot 200 + 242$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(528744 \\times 8290 - 91618) \\times 900 + 885$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(675863 \\times 2354 - 94439) \\times 947 + 869$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(751130 \\times 6008 - 28554) \\times 331 + 245$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(740607 \\times 1927 - 40521) \\times 318 + 411$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(216136 \\times 7975 - 27086) \\times 965 + 140$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(587020 \\cdot 9764 - 97454) \\cdot 614 + 783$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(753321 \\times 9208 - 29740) \\times 713 + 664$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(678660 \\cdot 9545 - 31510) \\cdot 543 + 376$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(287669 \\times 3368 - 94469) \\times 961 + 205$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(617829 \\times 9434 - 20511) \\times 937 + 805$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(385804 \\cdot 2112 - 92865) \\cdot 565 + 524$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(857061 \\cdot 6748 - 59392) \\cdot 936 + 758$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(401792 \\times 6294 - 35110) \\times 670 + 588$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(294795 \\times 3382 - 85618) \\times 844 + 425$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(967625 \\times 8934 - 25470) \\times 696 + 600$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(324715 \\cdot 3843 - 29649) \\cdot 572 + 146$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(798352 \\cdot 8084 - 37597) \\cdot 838 + 626$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(522294 \\times 4032 - 29442) \\times 345 + 734$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(157063 \\times 6629 - 54819) \\times 536 + 222$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(853159 \\times 9772 - 60261) \\times 599 + 623$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(424397 \\cdot 2888 - 92633) \\cdot 501 + 872$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(314104 \\times 3152 - 19529) \\times 327 + 155$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(810389 \\times 6491 - 14496) \\times 304 + 435$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(214823 \\times 9661 - 48177) \\times 222 + 324$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(449734 \\times 2840 - 39212) \\times 787 + 425$.": {
+    "forced": 0.0
+   },
+   "What is the exact value of $(493907 \\cdot 3518 - 63084) \\cdot 182 + 173$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(224830 \\times 4259 - 17895) \\times 176 + 711$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(897881 \\times 8286 - 63325) \\times 416 + 198$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(786265 \\times 1353 - 13828) \\times 620 + 133$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(631117 \\cdot 6786 - 27922) \\cdot 716 + 122$?": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(246259 \\times 9199 - 46925) \\times 979 + 228$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(257477 \\cdot 7929 - 83555) \\cdot 518 + 657$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(976728 \\times 1541 - 41540) \\times 138 + 506$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(391949 \\times 9138 - 34232) \\times 598 + 622$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(941126 \\cdot 9265 - 26823) \\cdot 783 + 486$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(465656 \\times 4842 - 45917) \\times 744 + 823$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(193142 \\times 7019 - 20781) \\times 792 + 553$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(630313 \\cdot 5848 - 40827) \\cdot 325 + 712$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(452724 \\cdot 3647 - 90135) \\cdot 723 + 669$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(918588 \\times 5270 - 47270) \\times 314 + 174$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(153830 \\cdot 5324 - 37532) \\cdot 453 + 458$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(337797 \\times 5086 - 55770) \\times 395 + 170$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(526083 \\cdot 3578 - 83116) \\cdot 178 + 678$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(258180 \\cdot 4994 - 76646) \\cdot 780 + 201$?": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(331357 \\cdot 5646 - 74755) \\cdot 729 + 532$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(128349 \\times 9641 - 54182) \\times 234 + 460$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(518760 \\cdot 6108 - 79882) \\cdot 143 + 683$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(200852 \\times 9543 - 34707) \\times 303 + 894$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(399547 \\cdot 8709 - 37729) \\cdot 920 + 156$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(639069 \\times 8569 - 61531) \\times 888 + 272$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(682181 \\times 6419 - 53464) \\times 963 + 606$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(236334 \\times 4703 - 22335) \\times 167 + 115$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(687712 \\cdot 1350 - 61965) \\cdot 822 + 321$?": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(165949 \\times 5332 - 66387) \\times 270 + 455$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(797467 \\times 1209 - 17513) \\times 971 + 213$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(733093 \\times 6225 - 58456) \\times 435 + 192$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(910865 \\times 7206 - 91765) \\times 857 + 597$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(594118 \\times 6184 - 26984) \\times 372 + 789$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(199010 \\times 9287 - 39286) \\times 584 + 414$.": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(324797 \\times 7880 - 85511) \\times 765 + 712$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(879339 \\times 3262 - 91450) \\times 397 + 514$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(174870 \\times 1998 - 60141) \\times 753 + 574$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(520208 \\times 3484 - 49443) \\times 327 + 777$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(247716 \\cdot 4623 - 86782) \\cdot 512 + 309$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(426244 \\times 1991 - 20952) \\times 343 + 103$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(433111 \\times 3259 - 39804) \\times 168 + 413$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(195368 \\times 2934 - 26437) \\times 529 + 439$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(496170 \\times 6015 - 56726) \\times 571 + 816$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(906200 \\times 3883 - 85007) \\times 161 + 823$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(881419 \\cdot 4340 - 97127) \\cdot 484 + 853$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(292111 \\cdot 9509 - 33184) \\cdot 827 + 195$?": {
+    "forced": 0.875
+   },
+   "Compute the exact value of $(230951 \\times 2642 - 41749) \\times 554 + 624$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(831985 \\cdot 8991 - 85982) \\cdot 548 + 648$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(206629 \\cdot 4955 - 69853) \\cdot 694 + 457$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(591696 \\times 7610 - 53062) \\times 528 + 164$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(239014 \\times 9605 - 34570) \\times 676 + 758$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(908541 \\times 4815 - 52155) \\times 137 + 164$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(146880 \\times 9673 - 18772) \\times 444 + 248$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(806672 \\times 7039 - 74116) \\times 959 + 814$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(841452 \\times 7246 - 60537) \\times 890 + 884$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(913923 \\times 2256 - 56700) \\times 173 + 569$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(933561 \\times 4043 - 90366) \\times 399 + 284$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(416468 \\times 1443 - 31787) \\times 940 + 201$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(275982 \\times 6395 - 54673) \\times 923 + 435$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(544101 \\cdot 9617 - 57065) \\cdot 711 + 461$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(318480 \\times 3613 - 83869) \\times 385 + 166$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(712383 \\times 5334 - 29090) \\times 128 + 674$.": {
+    "forced": 0.75
+   },
+   "Compute the exact value of $(940466 \\times 5093 - 17442) \\times 350 + 181$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(723611 \\times 3059 - 16841) \\times 707 + 642$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(620334 \\times 1485 - 67944) \\times 431 + 702$.": {
+    "forced": 0.125
+   },
+   "Compute the exact value of $(897121 \\times 3143 - 46777) \\times 820 + 385$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(703173 \\times 8899 - 35090) \\times 213 + 108$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(256589 \\times 5340 - 41611) \\times 321 + 172$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(565466 \\cdot 5220 - 77895) \\cdot 690 + 310$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(270787 \\times 6897 - 76503) \\times 668 + 398$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(451235 \\cdot 7688 - 73776) \\cdot 643 + 117$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(174088 \\times 7234 - 58256) \\times 568 + 343$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(699147 \\times 7288 - 33650) \\times 838 + 818$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(639896 \\times 5018 - 57311) \\times 356 + 793$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(974637 \\times 5414 - 80042) \\times 568 + 293$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(428020 \\times 7393 - 67107) \\times 659 + 572$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(460681 \\times 7622 - 97646) \\times 195 + 299$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(322445 \\times 1693 - 37516) \\times 771 + 238$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(552968 \\cdot 5425 - 79343) \\cdot 414 + 857$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(479111 \\times 5118 - 21968) \\times 913 + 649$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(230666 \\cdot 1274 - 63419) \\cdot 467 + 686$?": {
+    "forced": 0.0
+   },
+   "What is the exact value of $(652660 \\cdot 8477 - 39413) \\cdot 836 + 587$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(348977 \\times 4884 - 35138) \\times 431 + 200$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(390500 \\cdot 9159 - 15199) \\cdot 932 + 761$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(703462 \\cdot 2192 - 20510) \\cdot 683 + 335$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(420009 \\times 5330 - 81102) \\times 552 + 354$.": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(869373 \\times 2952 - 38783) \\times 387 + 168$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(804866 \\times 7989 - 37019) \\times 282 + 327$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(229857 \\times 8285 - 88309) \\times 471 + 447$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(423858 \\cdot 5511 - 55780) \\cdot 272 + 365$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(632182 \\times 4711 - 63634) \\times 962 + 847$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(774212 \\times 8408 - 26671) \\times 376 + 154$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(281312 \\cdot 9343 - 69218) \\cdot 428 + 475$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(275411 \\cdot 4131 - 41621) \\cdot 354 + 160$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(887896 \\times 3913 - 87909) \\times 574 + 695$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(963217 \\times 4631 - 68210) \\times 416 + 744$.": {
+    "forced": 0.875
+   },
+   "Evaluate exactly: $(877730 \\times 1720 - 53427) \\times 960 + 738$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(971764 \\times 5265 - 21116) \\times 730 + 371$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(599580 \\cdot 4492 - 83608) \\cdot 608 + 648$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(374572 \\times 4540 - 21536) \\times 818 + 255$.": {
+    "forced": 0.0
+   },
+   "Compute the exact value of $(477229 \\times 2529 - 89620) \\times 745 + 156$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(437703 \\cdot 3469 - 26002) \\cdot 633 + 241$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(629604 \\times 1322 - 35275) \\times 661 + 424$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(920425 \\times 7393 - 75180) \\times 678 + 728$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(534202 \\cdot 1868 - 34836) \\cdot 447 + 104$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(592745 \\cdot 4856 - 80668) \\cdot 784 + 131$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(246762 \\times 6650 - 77640) \\times 552 + 619$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(785204 \\cdot 4766 - 52735) \\cdot 433 + 649$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(769045 \\cdot 5339 - 70830) \\cdot 830 + 545$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(386955 \\times 1507 - 72873) \\times 526 + 749$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(345930 \\times 9250 - 64678) \\times 853 + 535$.": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(261628 \\cdot 4692 - 53335) \\cdot 757 + 605$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(848973 \\times 7333 - 66359) \\times 917 + 450$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(286020 \\times 1833 - 70421) \\times 341 + 510$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(446740 \\cdot 8454 - 43893) \\cdot 621 + 867$?": {
+    "forced": 0.25
+   },
+   "What is the exact value of $(957880 \\cdot 8779 - 54373) \\cdot 616 + 807$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(522928 \\times 5773 - 86117) \\times 598 + 113$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(938725 \\times 1461 - 56822) \\times 137 + 278$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(175411 \\times 6612 - 58095) \\times 505 + 168$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(981385 \\cdot 7098 - 56750) \\cdot 386 + 723$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(736892 \\times 7637 - 46143) \\times 521 + 600$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(166078 \\times 1837 - 77171) \\times 519 + 654$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(331145 \\times 1335 - 81728) \\times 908 + 489$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(355958 \\times 2642 - 95265) \\times 671 + 819$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(808524 \\times 8895 - 68825) \\times 922 + 670$.": {
+    "forced": 0.125
+   },
+   "Evaluate exactly: $(630736 \\times 2451 - 64919) \\times 750 + 622$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(496983 \\cdot 7123 - 90675) \\cdot 729 + 776$?": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(623015 \\times 1981 - 40078) \\times 813 + 759$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(366864 \\cdot 7031 - 96548) \\cdot 442 + 275$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(688315 \\times 7283 - 28400) \\times 848 + 114$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(827686 \\times 6463 - 94699) \\times 556 + 160$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(333916 \\times 2075 - 52499) \\times 884 + 406$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(850095 \\times 3572 - 62317) \\times 567 + 155$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(753575 \\cdot 4840 - 42658) \\cdot 187 + 726$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(645492 \\times 4813 - 91380) \\times 885 + 758$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(330646 \\cdot 5452 - 96246) \\cdot 355 + 174$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(803682 \\times 6752 - 41809) \\times 519 + 414$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(800258 \\times 5965 - 94532) \\times 141 + 516$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(216318 \\times 8897 - 83316) \\times 737 + 613$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(920267 \\times 9583 - 96579) \\times 497 + 263$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(566835 \\cdot 7836 - 30639) \\cdot 237 + 782$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(687353 \\cdot 9231 - 34690) \\cdot 737 + 165$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(715331 \\times 2762 - 19102) \\times 296 + 639$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(176559 \\times 9531 - 26400) \\times 299 + 346$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(191540 \\cdot 2943 - 41834) \\cdot 526 + 429$?": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(908976 \\times 4748 - 16549) \\times 626 + 820$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(450106 \\times 5493 - 30130) \\times 293 + 437$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(222110 \\times 7909 - 57269) \\times 249 + 688$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(150683 \\times 2939 - 89950) \\times 663 + 155$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(536291 \\times 7046 - 80463) \\times 882 + 680$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(868092 \\times 5619 - 58642) \\times 744 + 857$.": {
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(567390 \\times 4814 - 94676) \\times 936 + 811$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(400662 \\times 1817 - 95680) \\times 291 + 787$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(798156 \\times 7752 - 67802) \\times 620 + 459$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(318978 \\times 6104 - 96158) \\times 125 + 653$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(145248 \\cdot 4204 - 48513) \\cdot 318 + 837$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(223835 \\times 4571 - 87154) \\times 810 + 543$.": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(405075 \\times 8452 - 56171) \\times 698 + 124$.": {
+    "forced": 0.625
+   },
+   "Compute the exact value of $(221774 \\times 7274 - 71530) \\times 391 + 868$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(917911 \\times 8730 - 49982) \\times 142 + 526$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(657258 \\cdot 8275 - 42732) \\cdot 213 + 414$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(710424 \\times 4019 - 27222) \\times 351 + 676$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(129226 \\cdot 4662 - 73467) \\cdot 324 + 372$?": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(241431 \\cdot 8268 - 68442) \\cdot 747 + 322$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(532217 \\times 3257 - 77972) \\times 777 + 180$.": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(454134 \\times 7702 - 17354) \\times 538 + 845$.": {
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(364470 \\times 7073 - 92809) \\times 660 + 741$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(313577 \\times 6843 - 50048) \\times 191 + 271$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(830907 \\times 4663 - 23413) \\times 571 + 759$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(814858 \\times 1773 - 62141) \\times 588 + 648$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(898092 \\cdot 2085 - 52165) \\cdot 507 + 115$?": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(523378 \\times 4538 - 50493) \\times 218 + 544$.": {
+    "forced": 0.5
+   },
+   "Compute the exact value of $(522268 \\times 8985 - 15909) \\times 661 + 572$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(373538 \\cdot 9774 - 61789) \\cdot 609 + 851$?": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(764675 \\times 7648 - 96824) \\times 294 + 272$.": {
+    "forced": 0.125
+   },
+   "What is the exact value of $(707472 \\cdot 9755 - 19969) \\cdot 481 + 660$?": {
+    "forced": 0.25
+   },
+   "Compute the exact value of $(131841 \\times 6290 - 23328) \\times 774 + 603$.": {
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(761180 \\times 8604 - 82781) \\times 677 + 442$.": {
+    "forced": 0.75
+   },
+   "What is the exact value of $(343313 \\cdot 5591 - 55546) \\cdot 734 + 618$?": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(166475 \\times 8248 - 48501) \\times 545 + 235$.": {
+    "forced": 0.625
+   },
+   "What is the exact value of $(252777 \\cdot 1743 - 70110) \\cdot 800 + 231$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(548053 \\cdot 3134 - 50728) \\cdot 404 + 354$?": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(937977 \\cdot 1758 - 81759) \\cdot 197 + 124$?": {
+    "forced": 0.25
+   },
+   "Evaluate exactly: $(834292 \\times 1872 - 57482) \\times 199 + 194$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(262033 \\times 4849 - 60350) \\times 638 + 372$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(760270 \\times 4096 - 31357) \\times 412 + 580$.": {
+    "forced": 0.375
+   },
+   "Compute the exact value of $(566107 \\times 7426 - 97815) \\times 645 + 852$.": {
+    "forced": 0.375
+   },
+   "What is the exact value of $(574809 \\cdot 4494 - 26769) \\cdot 354 + 804$?": {
+    "forced": 0.0
+   },
+   "What is the exact value of $(532461 \\cdot 1765 - 74944) \\cdot 368 + 861$?": {
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(861145 \\times 1494 - 40517) \\times 443 + 591$.": {
+    "forced": 0.5
+   },
+   "What is the exact value of $(300432 \\cdot 5463 - 60203) \\cdot 250 + 703$?": {
+    "forced": 0.5
+   }
+  }
+ },
+ "overall": {
+  "forced": {
+   "em": 0.4244,
+   "call": 0.5586,
+   "grounded": 0.4516
+  }
+ }
+}

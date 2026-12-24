@@ -1,0 +1,408 @@
+{
+ "n_rows": 1440,
+ "modes": [
+  "none",
+  "natural",
+  "forced"
+ ],
+ "by_mode": {
+  "forced": {
+   "arith_chain": {
+    "n": 160,
+    "em": 0.4938,
+    "call": 0.625,
+    "grounded": 0.5188,
+    "bridge": 0.4875
+   },
+   "enum_mod": {
+    "n": 160,
+    "em": 0.0563,
+    "call": 0.3312,
+    "grounded": 0.075,
+    "bridge": 0.0563
+   },
+   "lin_sys": {
+    "n": 160,
+    "em": 0.725,
+    "call": 0.1187,
+    "grounded": 0.0125,
+    "bridge": 0.7
+   }
+  },
+  "natural": {
+   "arith_chain": {
+    "n": 160,
+    "em": 0.2313,
+    "call": 0.3125,
+    "grounded": 0.2437,
+    "bridge": 0.2313
+   },
+   "enum_mod": {
+    "n": 160,
+    "em": 0.0187,
+    "call": 0.2437,
+    "grounded": 0.0437,
+    "bridge": 0.0187
+   },
+   "lin_sys": {
+    "n": 160,
+    "em": 0.725,
+    "call": 0.1125,
+    "grounded": 0.0187,
+    "bridge": 0.7188
+   }
+  },
+  "none": {
+   "arith_chain": {
+    "n": 160,
+    "em": 0.0,
+    "call": 0.0,
+    "grounded": 0.0,
+    "bridge": 0.0
+   },
+   "enum_mod": {
+    "n": 160,
+    "em": 0.0,
+    "call": 0.0,
+    "grounded": 0.0,
+    "bridge": 0.0
+   },
+   "lin_sys": {
+    "n": 160,
+    "em": 0.7937,
+    "call": 0.0,
+    "grounded": 0.0,
+    "bridge": 0.7937
+   }
+  }
+ },
+ "per_question": {
+  "arith_chain": {
+   "Evaluate exactly: $(397436 \\times 2070 - 45253) \\times 527 + 332$.": {
+    "none": 0.0,
+    "natural": 0.625,
+    "forced": 0.5
+   },
+   "Compute the exact value of $(337675 \\times 1467 - 79892) \\times 761 + 388$.": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.625
+   },
+   "Evaluate exactly: $(626866 \\times 3363 - 96855) \\times 445 + 759$.": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.625
+   },
+   "Compute the exact value of $(644546 \\times 4614 - 36419) \\times 811 + 438$.": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.375
+   },
+   "What is the exact value of $(939301 \\cdot 2511 - 86420) \\cdot 707 + 646$?": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.375
+   },
+   "Evaluate exactly: $(167231 \\times 2046 - 72155) \\times 926 + 203$.": {
+    "none": 0.0,
+    "natural": 0.5,
+    "forced": 0.375
+   },
+   "Compute the exact value of $(633827 \\times 6332 - 30618) \\times 564 + 514$.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.625
+   },
+   "What is the exact value of $(963875 \\cdot 1799 - 65707) \\cdot 656 + 185$?": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(231428 \\times 5318 - 22286) \\times 955 + 202$.": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.375
+   },
+   "Compute the exact value of $(979025 \\times 2796 - 96613) \\times 977 + 292$.": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "What is the exact value of $(493868 \\cdot 1892 - 33536) \\cdot 584 + 211$?": {
+    "none": 0.0,
+    "natural": 0.5,
+    "forced": 0.625
+   },
+   "Compute the exact value of $(761929 \\times 4011 - 39460) \\times 353 + 204$.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(210667 \\times 8838 - 60253) \\times 252 + 777$.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.375
+   },
+   "Compute the exact value of $(377727 \\times 8887 - 89388) \\times 466 + 578$.": {
+    "none": 0.0,
+    "natural": 0.5,
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(715948 \\times 2749 - 19515) \\times 404 + 489$.": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.75
+   },
+   "Compute the exact value of $(643933 \\times 8817 - 13925) \\times 886 + 156$.": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(594384 \\times 1847 - 77827) \\times 427 + 729$.": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "What is the exact value of $(445131 \\cdot 9280 - 18697) \\cdot 753 + 892$?": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.75
+   },
+   "Evaluate exactly: $(236793 \\times 4986 - 64953) \\times 934 + 380$.": {
+    "none": 0.0,
+    "natural": 0.375,
+    "forced": 0.5
+   },
+   "Evaluate exactly: $(541868 \\times 2426 - 47362) \\times 144 + 304$.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.5
+   }
+  },
+  "enum_mod": {
+   "How many integers $n$ with $8020 \\le n \\le 19050$ satisfy both $n \\equiv 8 \\pmod{17}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3177 \\le n \\le 12707$ satisfy both $n \\equiv 2 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.125
+   },
+   "How many integers $n$ with $5929 \\le n \\le 12618$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7178 \\le n \\le 17109$ satisfy both $n \\equiv 2 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3833 \\le n \\le 9046$ satisfy both $n \\equiv 0 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.125
+   },
+   "How many integers $n$ with $1030 \\le n \\le 10365$ satisfy both $n \\equiv 6 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6912 \\le n \\le 15770$ satisfy both $n \\equiv 0 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $2492 \\le n \\le 11013$ satisfy both $n \\equiv 6 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $1872 \\le n \\le 9892$ satisfy both $n \\equiv 0 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6540 \\le n \\le 13548$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.125
+   },
+   "How many integers $n$ with $6979 \\le n \\le 16522$ satisfy both $n \\equiv 8 \\pmod{11}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $8258 \\le n \\le 17744$ satisfy both $n \\equiv 8 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.125
+   },
+   "How many integers $n$ with $4238 \\le n \\le 12489$ satisfy both $n \\equiv 5 \\pmod{9}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3755 \\le n \\le 13510$ satisfy both $n \\equiv 6 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.125
+   },
+   "How many integers $n$ with $7214 \\le n \\le 11998$ satisfy both $n \\equiv 8 \\pmod{17}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $3291 \\le n \\le 10718$ satisfy both $n \\equiv 9 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $5339 \\le n \\le 8470$ satisfy both $n \\equiv 6 \\pmod{13}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.125,
+    "forced": 0.125
+   },
+   "How many integers $n$ with $8173 \\le n \\le 15694$ satisfy both $n \\equiv 9 \\pmod{13}$ and the sum of the decimal digits of $n$ is odd$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $4649 \\le n \\le 12268$ satisfy both $n \\equiv 3 \\pmod{11}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "How many integers $n$ with $6072 \\le n \\le 11029$ satisfy both $n \\equiv 5 \\pmod{7}$ and the sum of the decimal digits of $n$ is even$? Write a short loop to count them.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   }
+  },
+  "lin_sys": {
+   "Solve the system $1x + 2y = -3$ and $1x + 7y = -48$ for $x$. The answer is an integer.": {
+    "none": 0.875,
+    "natural": 0.5,
+    "forced": 1.0
+   },
+   "Solve the system $4x + -2y = -46$ and $-7x + -8y = 0$ for $x$. The answer is an integer.": {
+    "none": 0.625,
+    "natural": 0.25,
+    "forced": 0.125
+   },
+   "Solve the system $-9x + -3y = 108$ and $1x + 1y = -20$ for $x$. The answer is an integer.": {
+    "none": 0.75,
+    "natural": 0.875,
+    "forced": 0.75
+   },
+   "Solve the system $-4x + -9y = -46$ and $-6x + 1y = 18$ for $x$. The answer is an integer.": {
+    "none": 0.875,
+    "natural": 1.0,
+    "forced": 1.0
+   },
+   "Solve the system $4x + 9y = 36$ and $-1x + -8y = -55$ for $x$. The answer is an integer.": {
+    "none": 0.875,
+    "natural": 0.75,
+    "forced": 0.75
+   },
+   "Solve the system $1x + 2y = -21$ and $-6x + 7y = 31$ for $x$. The answer is an integer.": {
+    "none": 1.0,
+    "natural": 0.875,
+    "forced": 0.5
+   },
+   "Solve the system $6x + -1y = 43$ and $-7x + -5y = -81$ for $x$. The answer is an integer.": {
+    "none": 0.5,
+    "natural": 0.5,
+    "forced": 0.75
+   },
+   "Solve the system $-3x + 7y = -64$ and $-9x + 6y = 3$ for $x$. The answer is an integer.": {
+    "none": 0.75,
+    "natural": 0.625,
+    "forced": 0.875
+   },
+   "Solve the system $-6x + -8y = -22$ and $3x + 6y = 33$ for $x$. The answer is an integer.": {
+    "none": 0.75,
+    "natural": 0.875,
+    "forced": 0.625
+   },
+   "Solve the system $-7x + 1y = 44$ and $8x + -6y = -60$ for $x$. The answer is an integer.": {
+    "none": 0.5,
+    "natural": 0.75,
+    "forced": 0.75
+   },
+   "Solve the system $-9x + -6y = -123$ and $-8x + 9y = -138$ for $x$. The answer is an integer.": {
+    "none": 0.75,
+    "natural": 0.625,
+    "forced": 1.0
+   },
+   "Solve the system $1x + 6y = 0$ and $7x + -5y = 47$ for $x$. The answer is an integer.": {
+    "none": 1.0,
+    "natural": 0.875,
+    "forced": 1.0
+   },
+   "Solve the system $8x + -9y = -80$ and $8x + 9y = -80$ for $x$. The answer is an integer.": {
+    "none": 1.0,
+    "natural": 1.0,
+    "forced": 0.875
+   },
+   "Solve the system $4x + -4y = -36$ and $-6x + -5y = 43$ for $x$. The answer is an integer.": {
+    "none": 0.375,
+    "natural": 0.75,
+    "forced": 0.5
+   },
+   "Solve the system $-2x + 1y = 14$ and $-4x + -4y = 4$ for $x$. The answer is an integer.": {
+    "none": 0.875,
+    "natural": 0.5,
+    "forced": 0.375
+   },
+   "Solve the system $1x + 5y = -16$ and $6x + 8y = -8$ for $x$. The answer is an integer.": {
+    "none": 0.75,
+    "natural": 0.75,
+    "forced": 0.75
+   },
+   "Solve the system $-7x + -2y = 19$ and $-2x + -1y = 5$ for $x$. The answer is an integer.": {
+    "none": 0.875,
+    "natural": 0.75,
+    "forced": 0.75
+   },
+   "Solve the system $5x + -9y = -96$ and $1x + 2y = -4$ for $x$. The answer is an integer.": {
+    "none": 0.875,
+    "natural": 0.875,
+    "forced": 0.75
+   },
+   "Solve the system $-1x + 8y = 80$ and $3x + 5y = 50$ for $x$. The answer is an integer.": {
+    "none": 1.0,
+    "natural": 0.375,
+    "forced": 0.625
+   },
+   "Solve the system $8x + -9y = 28$ and $-1x + -1y = 5$ for $x$. The answer is an integer.": {
+    "none": 0.875,
+    "natural": 1.0,
+    "forced": 0.75
+   }
+  }
+ },
+ "overall": {
+  "none": {
+   "em": 0.2646,
+   "call": 0.0,
+   "grounded": 0.0
+  },
+  "natural": {
+   "em": 0.325,
+   "call": 0.2229,
+   "grounded": 0.1021
+  },
+  "forced": {
+   "em": 0.425,
+   "call": 0.3583,
+   "grounded": 0.2021
+  }
+ },
+ "delta_forced_minus_none": {
+  "n": 60,
+  "mean": 0.1604
+ }
+}

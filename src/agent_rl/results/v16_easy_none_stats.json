@@ -1,0 +1,2392 @@
+{
+ "n_rows": 6400,
+ "modes": [
+  "none"
+ ],
+ "by_mode": {
+  "none": {
+   "arith_easy": {
+    "n": 6400,
+    "em": 0.9747,
+    "call": 0.0,
+    "grounded": 0.0,
+    "bridge": 0.9747
+   }
+  }
+ },
+ "per_question": {
+  "arith_easy": {
+   "Compute the exact value of $32 \\times 2 + 43$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $21 \\times 5 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 5 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 5 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 7 + 68$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 7 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 2 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 8 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 5 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 8 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 2 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 4 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 7 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 2 + 42$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 5 + 60$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $13 \\times 3 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 3 + 47$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $20 \\times 8 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 7 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 5 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 4 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 9 + 79$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 6 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 2 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 5 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 6 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 4 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 9 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 3 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 6 + 69$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 6 + 49$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 7 + 89$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 9 + 10$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 5 + 68$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 6 + 97$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 2 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 3 + 51$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 7 + 86$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 9 + 96$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 7 + 85$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 2 + 46$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $36 \\times 3 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 6 + 49$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $47 \\times 6 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 6 + 58$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 8 + 96$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 7 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 9 + 87$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 3 + 42$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $43 \\times 4 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 8 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 9 + 94$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $43 \\times 9 + 26$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 2 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 9 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 4 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 2 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 2 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 4 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 9 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 2 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 8 + 23$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $29 \\times 6 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 2 + 42$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 6 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 9 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 2 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 6 + 86$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $15 \\times 6 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 7 + 49$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 7 + 86$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 3 + 43$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $27 \\times 9 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 7 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 6 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 6 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 8 + 42$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $29 \\times 3 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 8 + 87$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 2 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 3 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 8 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 4 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 5 + 33$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 3 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 7 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 2 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 8 + 17$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $37 \\times 8 + 39$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $47 \\times 6 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 9 + 86$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 6 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 7 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 4 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 6 + 32$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 7 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 7 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 9 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 4 + 31$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 7 + 95$.": {
+    "none": 0.125
+   },
+   "Compute the exact value of $33 \\times 7 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 4 + 49$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 2 + 42$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 6 + 99$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 3 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 9 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 2 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 2 + 55$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 2 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 9 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 4 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 5 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 7 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 5 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 3 + 11$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 3 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 8 + 29$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $27 \\times 7 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 4 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 4 + 33$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $29 \\times 8 + 97$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 5 + 18$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $17 \\times 6 + 36$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 3 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 3 + 55$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 4 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 7 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 9 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 9 + 21$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 3 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 8 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 4 + 87$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 3 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 99$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 7 + 94$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $28 \\times 8 + 27$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 5 + 58$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 4 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 8 + 76$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 6 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 2 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 7 + 68$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 3 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 7 + 42$.": {
+    "none": 0.375
+   },
+   "Compute the exact value of $26 \\times 6 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 8 + 39$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 2 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 5 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 5 + 62$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $49 \\times 4 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 3 + 86$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $16 \\times 9 + 26$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $26 \\times 9 + 29$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $12 \\times 6 + 61$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 7 + 69$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 6 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 7 + 38$.": {
+    "none": 0.625
+   },
+   "Compute the exact value of $46 \\times 9 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 5 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 5 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 3 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 8 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 8 + 55$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 5 + 73$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $14 \\times 9 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 9 + 55$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 3 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 7 + 77$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 3 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 5 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 7 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 9 + 34$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $17 \\times 3 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 5 + 26$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 6 + 87$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $21 \\times 8 + 20$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 2 + 93$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $26 \\times 2 + 97$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 7 + 87$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 8 + 77$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $34 \\times 3 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 8 + 39$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 4 + 49$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 5 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 2 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 8 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 3 + 10$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 8 + 21$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 2 + 77$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 5 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 4 + 59$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $17 \\times 5 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 8 + 35$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $29 \\times 3 + 89$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 8 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 3 + 90$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 4 + 77$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 8 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 7 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 5 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 9 + 86$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 9 + 38$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 3 + 45$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 6 + 73$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 58$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 6 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 2 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 4 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 8 + 30$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $13 \\times 5 + 83$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $36 \\times 9 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 6 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 3 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 2 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 4 + 11$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 7 + 15$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 4 + 50$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 2 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 7 + 28$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 5 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 9 + 84$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 8 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 9 + 32$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $39 \\times 3 + 79$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 3 + 79$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 8 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 5 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 7 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 2 + 38$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 4 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 2 + 33$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 2 + 38$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 9 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 6 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 5 + 33$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 6 + 76$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 4 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 7 + 69$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 4 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 6 + 12$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 7 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 2 + 76$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 53$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 4 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 4 + 99$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 3 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 4 + 15$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $28 \\times 4 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 6 + 62$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 6 + 84$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 7 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 2 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 3 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 6 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 4 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 6 + 42$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $26 \\times 9 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 5 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 2 + 59$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 8 + 87$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $34 \\times 6 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 7 + 80$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 4 + 53$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 3 + 54$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $28 \\times 7 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 8 + 99$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $43 \\times 7 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 2 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 8 + 84$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 6 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 9 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 5 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 8 + 58$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 7 + 69$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $41 \\times 8 + 96$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 4 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 8 + 77$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $46 \\times 9 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 4 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 8 + 88$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 4 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 2 + 20$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 9 + 59$.": {
+    "none": 0.5
+   },
+   "Compute the exact value of $34 \\times 5 + 36$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 8 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 3 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 9 + 27$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 4 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 4 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 3 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 4 + 73$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 7 + 66$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $26 \\times 5 + 18$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 3 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 7 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 9 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 4 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 8 + 59$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 5 + 26$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 5 + 86$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 7 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 2 + 36$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 5 + 53$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 5 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 7 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 9 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 5 + 59$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 5 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 3 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 9 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 7 + 30$.": {
+    "none": 0.625
+   },
+   "Compute the exact value of $43 \\times 8 + 79$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $38 \\times 8 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 4 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 2 + 92$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $16 \\times 8 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 2 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 5 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 4 + 96$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $39 \\times 6 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 7 + 26$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 5 + 51$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 6 + 84$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 4 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 7 + 12$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 3 + 18$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $16 \\times 2 + 58$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 5 + 68$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 9 + 15$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $32 \\times 8 + 87$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 4 + 61$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 9 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 5 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 2 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 6 + 50$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 2 + 57$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 6 + 56$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $23 \\times 3 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 3 + 27$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 8 + 90$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 5 + 33$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $49 \\times 5 + 17$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $42 \\times 6 + 18$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 6 + 26$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 7 + 77$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 3 + 73$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 5 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 7 + 65$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 6 + 28$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 2 + 32$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 8 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 4 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 7 + 63$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $26 \\times 7 + 97$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $39 \\times 2 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 2 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 8 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 9 + 69$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 6 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 2 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 3 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 2 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 8 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 9 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 8 + 99$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 3 + 65$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 9 + 90$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 2 + 49$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 9 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 9 + 80$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 7 + 45$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 8 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 2 + 88$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 2 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 4 + 53$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 9 + 96$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 4 + 51$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 5 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 8 + 36$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 7 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 9 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 3 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 3 + 59$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 4 + 68$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 7 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 7 + 85$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 4 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 9 + 65$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $37 \\times 9 + 85$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 5 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 5 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 6 + 12$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 6 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 4 + 29$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $16 \\times 8 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 6 + 23$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 9 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 5 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 3 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 5 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 8 + 15$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 9 + 90$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 2 + 38$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $30 \\times 9 + 65$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 2 + 53$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 3 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 4 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 9 + 25$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $20 \\times 2 + 63$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 8 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 2 + 11$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 6 + 79$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $38 \\times 4 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 3 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 4 + 73$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 2 + 85$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $42 \\times 6 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 4 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 4 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 9 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 8 + 65$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $46 \\times 9 + 38$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 3 + 57$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 5 + 44$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 9 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 6 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 8 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 8 + 68$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 7 + 11$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 2 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 6 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 8 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 2 + 14$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $33 \\times 7 + 51$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 3 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 2 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 4 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 5 + 87$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 8 + 55$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $34 \\times 2 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 5 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 9 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 7 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 9 + 90$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 9 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 3 + 10$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 7 + 63$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $44 \\times 2 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 5 + 88$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 3 + 59$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 4 + 39$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 4 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 6 + 77$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 5 + 80$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 2 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 4 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 4 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 5 + 86$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 9 + 24$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $40 \\times 2 + 10$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 5 + 27$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 5 + 91$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $24 \\times 9 + 92$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $21 \\times 7 + 45$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 9 + 58$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $44 \\times 8 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 2 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 9 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 9 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 3 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 3 + 85$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 9 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 2 + 39$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 6 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 3 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 5 + 20$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $44 \\times 8 + 22$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $31 \\times 6 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 4 + 62$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 8 + 61$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 5 + 38$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $19 \\times 9 + 32$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 3 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 2 + 15$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 3 + 69$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $18 \\times 8 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 6 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 2 + 53$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 5 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 9 + 65$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 9 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 4 + 55$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 4 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 4 + 53$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $34 \\times 7 + 66$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $28 \\times 2 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 5 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 7 + 60$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $31 \\times 2 + 58$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $44 \\times 3 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 3 + 77$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 3 + 38$.": {
+    "none": 0.625
+   },
+   "Compute the exact value of $22 \\times 7 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 8 + 37$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $23 \\times 8 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 6 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 9 + 20$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 3 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 9 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 9 + 80$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 4 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 9 + 53$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $49 \\times 3 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 7 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 4 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 3 + 28$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 5 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 7 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 4 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 6 + 49$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $24 \\times 9 + 80$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 9 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 3 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 6 + 97$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $26 \\times 8 + 31$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 6 + 14$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $45 \\times 7 + 53$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $41 \\times 6 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 3 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 5 + 38$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 3 + 20$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 8 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 6 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 3 + 62$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 3 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 3 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 5 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 6 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 7 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 8 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 6 + 33$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $49 \\times 6 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 2 + 44$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 3 + 18$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 7 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 3 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 8 + 63$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 6 + 81$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $30 \\times 5 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 7 + 45$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 8 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 7 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 2 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 7 + 49$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 3 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 9 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 8 + 19$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $33 \\times 6 + 59$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 8 + 31$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 5 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 3 + 84$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 7 + 96$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $48 \\times 4 + 40$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 4 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 5 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 6 + 37$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 6 + 90$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 7 + 64$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $47 \\times 5 + 63$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 5 + 56$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 6 + 70$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $19 \\times 2 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 7 + 52$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 4 + 38$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $38 \\times 9 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 4 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 4 + 65$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 4 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 7 + 62$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 5 + 52$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 4 + 27$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $22 \\times 6 + 34$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $24 \\times 5 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 7 + 47$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $31 \\times 6 + 23$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 9 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 9 + 50$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 5 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $20 \\times 3 + 31$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 2 + 55$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 2 + 23$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 6 + 25$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 5 + 96$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $14 \\times 3 + 21$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $12 \\times 6 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 7 + 92$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 3 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 3 + 12$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 4 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 5 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 8 + 12$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 5 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 8 + 85$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 3 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 8 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 4 + 54$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 4 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 5 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 4 + 73$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 7 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 4 + 89$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $15 \\times 2 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 8 + 61$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 3 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 6 + 96$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $25 \\times 5 + 51$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $27 \\times 6 + 38$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 5 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 4 + 23$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 9 + 33$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 7 + 27$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $19 \\times 8 + 64$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 14$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 6 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 9 + 58$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 6 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 7 + 19$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $14 \\times 6 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 9 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $22 \\times 9 + 57$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $30 \\times 3 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $29 \\times 2 + 62$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 4 + 81$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 6 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 6 + 83$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $32 \\times 9 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 4 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 9 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 5 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 6 + 25$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 9 + 45$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 5 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 5 + 21$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 9 + 98$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $47 \\times 9 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 4 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 6 + 11$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 9 + 42$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 5 + 78$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $21 \\times 6 + 60$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 5 + 29$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 6 + 63$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 7 + 85$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 6 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 5 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $21 \\times 5 + 87$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 8 + 74$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $34 \\times 2 + 62$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 5 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 8 + 83$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 5 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 6 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 5 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 6 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 9 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 6 + 37$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $15 \\times 3 + 38$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 6 + 35$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 6 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 9 + 54$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $42 \\times 6 + 49$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $23 \\times 8 + 23$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 7 + 94$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 8 + 27$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $36 \\times 2 + 26$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 8 + 80$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 5 + 82$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 9 + 12$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 9 + 51$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 5 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 5 + 31$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 4 + 57$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $37 \\times 3 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 4 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 8 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 3 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 2 + 72$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $28 \\times 3 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 2 + 97$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 2 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 5 + 27$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $42 \\times 9 + 93$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 6 + 15$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 7 + 90$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 9 + 12$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 3 + 57$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $43 \\times 4 + 39$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 4 + 67$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $30 \\times 9 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 5 + 16$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 2 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 8 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 5 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 9 + 88$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 9 + 74$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 3 + 91$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 2 + 21$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $25 \\times 3 + 50$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $14 \\times 7 + 65$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 7 + 77$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $16 \\times 2 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 2 + 41$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 5 + 47$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 6 + 87$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $24 \\times 8 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $49 \\times 3 + 30$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $21 \\times 9 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 6 + 65$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $30 \\times 7 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $48 \\times 8 + 88$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $13 \\times 5 + 22$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 2 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 9 + 51$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 4 + 66$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 3 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $39 \\times 9 + 99$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $18 \\times 5 + 96$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 8 + 53$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 5 + 48$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $35 \\times 5 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 5 + 71$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 6 + 44$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 3 + 44$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 2 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $12 \\times 8 + 21$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 4 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $46 \\times 8 + 67$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $15 \\times 5 + 27$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $36 \\times 6 + 96$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 6 + 11$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 7 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $17 \\times 7 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 3 + 68$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 9 + 17$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $27 \\times 6 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $31 \\times 9 + 95$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $26 \\times 3 + 95$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 9 + 73$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 9 + 70$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 6 + 51$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 9 + 34$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 5 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 8 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 2 + 85$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $28 \\times 9 + 59$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $44 \\times 4 + 30$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 4 + 72$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $27 \\times 6 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 2 + 86$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $26 \\times 7 + 16$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $36 \\times 8 + 42$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $13 \\times 6 + 65$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $28 \\times 2 + 19$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $47 \\times 4 + 23$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 5 + 76$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $49 \\times 3 + 98$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $38 \\times 6 + 13$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $33 \\times 6 + 17$.": {
+    "none": 0.75
+   },
+   "Compute the exact value of $42 \\times 8 + 24$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 4 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $24 \\times 6 + 78$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $34 \\times 5 + 99$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 9 + 75$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $40 \\times 6 + 62$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $43 \\times 9 + 43$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $23 \\times 6 + 46$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $19 \\times 5 + 63$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $41 \\times 3 + 76$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $30 \\times 9 + 42$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 5 + 11$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $16 \\times 4 + 17$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $32 \\times 4 + 58$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $45 \\times 6 + 86$.": {
+    "none": 0.875
+   },
+   "Compute the exact value of $33 \\times 6 + 25$.": {
+    "none": 1.0
+   },
+   "Compute the exact value of $18 \\times 4 + 52$.": {
+    "none": 1.0
+   }
+  }
+ },
+ "overall": {
+  "none": {
+   "em": 0.9747,
+   "call": 0.0,
+   "grounded": 0.0
+  }
+ }
+}
