@@ -1,6 +1,6 @@
-# LLM 后训练全流程研究：单轮 RLVR → 多轮工具 Agent
+# LLM 后训练全流程研究：单轮 RLVR（GSM8K）
 
-> **Qwen2.5-1.5B-Instruct ｜ 单轮：SFT → RFT → DPO → GRPO ｜ 多轮：冷启动 SFT → 工具调用协议 → 工具生态 ｜ 客观评测 ｜ 全程排障留档**
+> **Qwen2.5-1.5B-Instruct ｜ SFT → RFT → DPO → GRPO ｜ GSM8K 客观评测 ｜ 全程排障留档**
 > 一个 34 天的后训练研究闭环：先从零手写底层，再用框架实战，最后回答"为什么"——
 > 完整实验数据见 [`results/RESULTS.md`](results/RESULTS.md)，失败分析见 [`results/FAILURE_ANALYSIS.md`](results/FAILURE_ANALYSIS.md)。
 
@@ -90,49 +90,4 @@ python src/eval_rft.py            # 各模型同理
 - align-eval：评测专用栈（vLLM 0.20.1 + transformers 4.57.6，跨 run 协议一致性）
 - 硬件：RTX 5090 32G（单卡训练 + colocate）
 
----
-
-## 🤖 Agent RL（进行中，2026-11）
-
-> 多轮工具调用 Agent 的完整链路：冷启动 SFT → 可信评测协议 → 工具集演化实验（进行中）
-> 代码索引见 [`src/agent_rl/README_代码索引.md`](src/agent_rl/README_代码索引.md)，实验数据见 [`src/agent_rl/results/RESULTS_agent_v1.md`](src/agent_rl/results/RESULTS_agent_v1.md)
-
-### 阶段 0：可信基线（已定稿）
-
-- **冷启动 SFT**：untied base（lm_head = embed.clone()，绕开 peft merge 的 tied 损坏）+ LoRA(r8) + modules_to_save + 多段样本（1433 条，tool_result 移出训练目标）+ 3ep
-- **部署**：merge 无 tied 告警 → vLLM 直接加载 merged 模型（无需 LoRA 挂载）；单卡 19G，训练 3.6 分钟
-- **基线（50 题，防泄漏尾部题）**：
-
-| 指标 | 值 |
-|---|---|
-| format_rate（输出 tool_call） | **76%** |
-| exec_rate（真实执行 safe_calc） | **76%**（与 format 完全相等，无假调用） |
-| 判对率（EM） | **64%**（base 同题 42%，**+22pp**） |
-| ans=None | 12% |
-| stop_reason | boxed 39 / max_turns 11 |
-
-**协议**：stop=["</tool_call>"] 截断生成 + 真实工具执行 + 结果回填 + 两指标分离 + stop_reason 记录。
-
-### T1 阶段结果（单工具 calc，四条路线对比）
-
-| 实验 | 设置 | n | format | EM | TRA | 成本（输入 tok/题） |
-|---|---|---|---|---|
-| E1 | 1.5B base + calc 文档（不训练） | 200 | **0%** | 33% | N/A | 344 |
-| E1b | **7B base + 同文档（不训练）** | 200 | 45% | **90%** | **99%** | 347 |
-| E2 | 1.5B 冷启动 SFT（v9） | 200 | **77%** | **68%** | **82%** | **137** |
-| E3c | v9 在「必须 python」题 | 31 | 45% | 35% | **54%** | 104 |
-
-**TRA（结果采纳率）梯度**：7B 99% > 1.5B SFT 82% > 1.5B 跨场景 54%——「调了工具是否真的采纳结果」的能力梯度（Fidelity 恒 1 测不出）。
-
-**Seconds per Correct（秒/正解）**：7B **2.56s**（EM 90%）｜v9 **1.32s**（EM 68%）｜1.5B 文档 1.82s（EM 33%）——**v9 最快（比 7B 快 1.9×）**；每 pp EM 的 token 成本 v9 7.3 vs 7B 16.4：成本敏感选 v9，效果敏感选 7B。
-
-
-**指标出处（严格标注，不占用他人）**：「Cost-of-Pass」（tokens/EM）引用 2026 的 Cost-of-Pass / Skan 2026 的 cost-per-successful-task；「Tool Precision/Recall/F1」（比「调用了哪些工具」）属 Ragas/Arize/FinMCP-Bench，**本工作的 TRA 是不同层面**（比「工具结果是否被下一轮采纳」，受 RAG faithfulness 启发）；Forget/Discover/AvgPerf 引自 ContDa（ACL 2026）；BWT/FWT 引自 Berkeley 2607；CPRP（cost per recovered point）检索范围内未见，为本工作提出（T2 使用）。
-
-**四个发现**：①文档路线有强规模依赖（1.5B 格式遵循 0% → 7B 44%）②T1 阶段 7B+文档 EM 88% vs 1.5B SFT 68%（+20pp），但推理成本 5-10× ③训练后推理成本反降 60%（文档短） ④「工具必要性」是程度问题（LLM 心算可完成部分），Discover 须用同批题差值（基线 = 35%）。
-
-### 工具生态（T2 进行中）
-
-- 工具：calc（单步算术）/ python（sandbox 代码执行）/ sympy（符号运算）
-- 标准工具文档 v1：三工具规格 + 调用格式 + 选择规则（重叠优先 calc、失败回退）+ few-shot（≈682 tokens）
-- 研究问题：工具集演化下的新工具适应与旧工具保持（三条件成本-正确率-遗忘对比）
+> 多轮工具调用 Agent（TIR / Agent RL）项目在分支 **`agent-rl-tir`** 上开发中，完成后合入 main。
