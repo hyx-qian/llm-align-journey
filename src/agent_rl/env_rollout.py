@@ -12,15 +12,29 @@
   ④ 轨迹保持 (role, content) 二元组；tool_usage / stop_reason 在返回值
   ⑤ system_prompt 可注入（训练回放 TOOL_SYSTEM_PROMPT；B/C 文档路线 TOOL_DOC_V1）
 """
+from math_em import extract_boxed, norm_answer  # 统一实现
 import re
 from collections import Counter
 
-from env_tool_calc import safe_calc
 from env_tool_python import safe_python
-from env_tool_sympy import safe_sympy
-from env_tool_z3 import safe_z3
-from env_tool_python import safe_python
-from env_tool_test import safe_test
+
+# PLAN v10：主工具为 Python；其余工具（已归档 archive_v10）改为可选，缺失不影响运行
+try:
+    from env_tool_calc import safe_calc
+except ImportError:
+    safe_calc = None
+try:
+    from env_tool_sympy import safe_sympy
+except ImportError:
+    safe_sympy = None
+try:
+    from env_tool_z3 import safe_z3
+except ImportError:
+    safe_z3 = None
+try:
+    from env_tool_test import safe_test
+except ImportError:
+    safe_test = None
 
 # calc：无引号表达式；[^<>]+ 排尖括号（遇 </tool_call> 的 < 即停），兼容嵌套括号
 CALC_RE = re.compile(r"<tool_call>\s*calc\(([^<>]+)\)", re.DOTALL)
@@ -44,36 +58,7 @@ SYMPY_RE = re.compile(
 # 兼容旧代码：TOOL_CALL_RE 仅匹配 calc（训练数据用）
 TOOL_CALL_RE = CALC_RE
 # 简单正则（不处理嵌套花括号；保留兼容，rollout 内部用 extract_boxed）
-BOXED_RE = re.compile(r"\\boxed\{([^{}]+)\}")
-MAX_TURNS = 5
-
-
-def extract_boxed(text: str) -> list:
-    """提取所有 \\boxed{...}（平衡花括号扫描，支持 \\boxed{\\frac{1}{2}}）。"""
-    out = []
-    i = 0
-    marker = "\\boxed{"
-    while True:
-        j = text.find(marker, i)
-        if j < 0:
-            break
-        k = j + len(marker)
-        depth = 1
-        while k < len(text) and depth > 0:
-            ch = text[k]
-            if ch == "{":
-                depth += 1
-            elif ch == "}":
-                depth -= 1
-            k += 1
-        if depth == 0:
-            out.append(text[j + len(marker):k - 1])
-            i = k
-        else:  # 未闭合 → 停止
-            break
-    return out
-
-
+MAX_TURNS = 4
 def find_tool_calls(text: str):
     """返回 [(tool_name, args_tuple, position)]，按位置排序并做区间去重。
 
@@ -109,17 +94,17 @@ def execute_tool(name: str, args: tuple) -> str:
     """分发到对应工具；异常统一转 ERROR 字符串。"""
     try:
         if name == "calc":
-            return safe_calc(args[0])
+            return safe_calc(args[0]) if safe_calc else "ERROR: calc not available"
         if name == "python":
             return safe_python(args[0])
         if name == "code_runner":
             return safe_python(args[0])
         if name == "test_runner":
-            return safe_test(args[0], args[1])
+            return safe_test(args[0], args[1]) if safe_test else "ERROR: test_runner not available"
         if name == "z3":
-            return safe_z3(args[0], args[1] if len(args) > 1 else "x:Int")
+            return safe_z3(args[0], args[1] if len(args) > 1 else "x:Int") if safe_z3 else "ERROR: z3 not available"
         if name == "sympy":
-            return safe_sympy(args[0], args[1], args[2] if len(args) > 2 else "x")
+            return safe_sympy(args[0], args[1], args[2] if len(args) > 2 else "x") if safe_sympy else "ERROR: sympy not available"
         return f"ERROR: unknown tool '{name}'"
     except Exception as e:  # 兜底
         return f"ERROR: {type(e).__name__}: {e}"

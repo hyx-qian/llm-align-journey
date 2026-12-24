@@ -8,7 +8,7 @@
   2. 多轮轨迹中，中途答案错误的轮次要惩罚吗？
   3. 权重 0.1 延续 v2 的 Format reward 设计还是调整？为什么？
 """
-from env_rollout import BOXED_RE
+from math_em import _BOXED_RE as BOXED_RE  # 统一：boxed 判定只在 math_em
 import re
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
@@ -45,4 +45,59 @@ def combined_reward(trajectory_result: dict, gold_answer: str) -> float:
     valid_ratio = valid / max(trajectory_result['num_tool_calls'], 1)
     tool_bonus = (valid_ratio * 0.1) if correct > 0 else 0.0
     return correct + tool_bonus
-    
+
+import re
+
+from math_em import extract_boxed  # 统一实现
+
+
+def score_components(trajectory_result: dict, gold_answer: str) -> dict:
+    """共享分项（RAFT 离线排序 / GRPO 在线 reward 都用）。
+
+    返回：
+      em:         1 if 严格 \\boxed{} 里含 gold
+      tool_valid: 1 if 有调用且至少一条无 ERROR（非白调）
+      format_ok:  1 if assistant 有闭合 <tool_call>（有调用时）+ final 有严格 \\boxed{}
+      turns:      轮数
+    """
+    traj = trajectory_result.get("trajectory") or []
+    # 优先用 raw_final（含 \boxed 原文）；没有则退回 final_answer
+    final = trajectory_result.get("raw_final") or trajectory_result.get("final_answer") or ""
+    gold = str(gold_answer or "").strip().replace("$", "").replace(" ", "")
+
+    from math_em import em_math
+    boxes = extract_boxed(final)
+    em = int(em_math(final, gold))  # 统一：与 eval/ledger 完全一致（em_math）
+
+    calls = trajectory_result.get("num_tool_calls", 0)
+    tool_msgs = [c for r, c in traj if r == "tool"]
+    valid = sum(1 for m in tool_msgs if isinstance(m, str) and "ERROR" not in m)
+    tool_valid = 1 if (calls > 0 and valid > 0) else 0
+
+    # grounded：模型答案的数值 是否 与"非ERROR工具结果的数值"有交集
+    # （不重跑，只比对；防"不调/偷换"猜对拿分）
+    def _nums(text):
+        return {float(x) for x in re.findall(r"-?\d+(?:\.\d+)?", text or "")}
+    tool_nums = set()
+    for m in tool_msgs:
+        if isinstance(m, str) and "ERROR" not in m:
+            tool_nums |= _nums(m)
+    ans_nums = set()
+    for b in boxes:
+        ans_nums |= _nums(b)
+    grounded = 1 if (tool_nums and ans_nums and (tool_nums & ans_nums)) else 0
+
+    if calls > 0:
+        asst = " ".join(str(c) for r, c in traj if r == "assistant")
+        has_call_fmt = bool(re.search(r"<tool_call>.*?</tool_call>", asst, re.S))
+    else:
+        has_call_fmt = True  # 不调用时（如 --doc none 心算），格式只看 boxed
+    format_ok = 1 if (has_call_fmt and len(boxes) > 0) else 0
+
+    return {
+        "em": em,
+        "tool_valid": tool_valid,
+        "format_ok": format_ok,
+        "grounded": grounded,
+        "turns": trajectory_result.get("turns_used", 0),
+    }
