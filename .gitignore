@@ -10,3 +10,16 @@ PLAN*.md
 *.log
 results/*.log
 src/agent_rl/results/*.log
+
+# ---- v16 (2026-12) 产物不入库 ----
+src/agent_rl/exp/
+src/agent_rl/logs/
+src/agent_rl/data/*
+!src/agent_rl/data/README_数据索引.md
+src/agent_rl/results/*.jsonl
+src/agent_rl/results/archive_v8/
+*.bak_*
+
+# 历史归档 / 内部运维脚本（留在服务器，不入库）
+src/agent_rl/archive_*/
+src/agent_rl/reserve_*.py

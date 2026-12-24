@@ -1,2 +1,5 @@
 exp/
 data/
+# 保留数据索引文档（v16）：仅放行 data/README_数据索引.md
+!agent_rl/data/
+!agent_rl/data/README_数据索引.md
