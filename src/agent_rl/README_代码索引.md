@@ -1,4 +1,4 @@
-# src/agent_rl 代码索引（v16.3，2026-12-24）
+# src/agent_rl 代码索引（v17.0，2026-12-25）
 
 > 一句话：**TIR（工具集成推理）冷启动 SFT + 工具必要性路由 + 成本感知 RL** 的完整管线。
 > 产物目录 `exp/ data/ logs/ results/*.jsonl` 均不入库（见仓库根 `.gitignore`）；数据格式见 `data/README_数据索引.md`。
@@ -9,7 +9,7 @@
 | 文件 | 职责 |
 |---|---|
 | `env_tool_python.py` | **full-python 沙箱（V3）**：白名单 `math,re,statistics,itertools,fractions,decimal,collections` + `sympy,numpy`；timeout 8s / mem 1536MB；子进程 `OPENBLAS/OMP/MKL_NUM_THREADS=1` |
-| `env_tool_doc.py` | 工具文档：**`math_py_full`（主线）**、`math_py`（restricted，legacy，不混比）、`math_py_v2`（退役） |
+| `env_tool_doc.py` | 工具文档：**`math_py_full`（主线）**、**`math_py_full_fs`（教师 few-shot 版：math_py_full + 完整 `<tool_call>` 示例，只用于教师采样）**、`math_py`（restricted，legacy）、`math_py_v2`（退役） |
 | `env_rollout.py` | 多轮 rollout（解析 `<tool_call>` → 执行 → 回填 `<tool_result>`，`MAX_TURNS=4`） |
 | `env_reward.py` | 兼容层奖励（统一 `em_math`） |
 | `reward_ledger.py` | 奖励账本 R0–R3、选择分数、诊断（bridge_ok / lucky_candidate） |
@@ -20,9 +20,10 @@
 |---|---|
 | `gen_tool_tasks.py` | 合成题生成器（`arith_chain` / `enum_mod` / `lin_sys`，`--families` 过滤；输出含 `ref_code`） |
 | `gen_gate1.py` | 同格式难度梯：`easy`（2位×1位+2位）/ `mid` / `hard` → `easy_train800`、`easy/mid/hard_test200` |
-| `sample_modes.py` | 三模式轨迹采样 `none / natural / forced`（`--g/--temp/--max-turns/--doc`），输出 trajectory + em/calls/bridge_ok + 每题统计 |
+| `sample_modes.py` | 三模式轨迹采样 `none / natural / forced`（`--g/--temp/--max-turns/--doc/--max-model-len`），输出 trajectory + em/calls/bridge_ok + 每题统计 |
 | `build_sft_data.py` | v15 三臂构数据：`pick_tool / pick_mental` → `T1/T2/T3.jsonl`（789 ep，manifest/overlap） |
 | `build_gate1_sft.py` | v16 两臂：`T2e / T3e`（同格式 easy 心算负样本替换跨域心算） |
+| `raft_select.py` / `raft_select_v11.py` | `to_episode`（轨迹→SFT episode，被 `build_sft_data.py` 使用）；mental 过滤 `pick_mental` 在 build_sft_data 内 |
 
 ### 训练 / 评测
 | 文件 | 职责 |
@@ -71,7 +72,7 @@
 3. 过度调用：T2/T3 在同格式 easy 上 call 98%（EM 100）→ R0 奖励无“不调”信号。
 4. v16 Gate1（T2e/T3e）：easy **call 0%、EM 100%**；arith/hard EM 100%；mid 心算 89–93%；**跨域保持有代价**（T2e：GSM500 62.2/65.8 vs base 68.4、L13 71.5/78.0 vs base 74.0、Pre 68.5/66.0、L45 65.5/59.0；GSM 上白调用 21–30%）。
 
-**下一步（PLAN_v16 D2）**：cost-aware GRPO（池 300 arith + 300 easy + 200 L13；起点 T2e；`--cost-calls 0.05`）对照 R0-GRPO；D2b R0-GRPO GSM500 保底。
+**下一步**：RL 两臂（rl_cost_r1 / rl_r0_r1，A3 起点，pool_r1）结果与评测；然后 D3 打包（README/结果总表）。更详细见 `results/RESULTS_v17_SFT2.md`。
 
 ## 四、整理规则
 - 新脚本命名带版本/用途；一次性脚本不留顶层；备份 `*.bak_*`（gitignore）；

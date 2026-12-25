@@ -1,28 +1,32 @@
 # Qwen2.5-1.5B 工具集成推理（TIR）：工具必要性路由与成本感知 RL
 
-> 关键词：工具集成推理（TIR）· 工具必要性 · 过度调用（over-calling）· 冷启动 SFT · cost-aware GRPO · 可验证奖励
-> 分支说明：本分支 `agent-rl-tir` 是多轮工具 Agent 项目（SFT 阶段已完成，RL 阶段进行中）；`main` 分支保留单轮 RLVR（GSM8K）项目。
-> 数据格式：[`src/agent_rl/data/README_数据索引.md`](src/agent_rl/data/README_数据索引.md) ｜ 阶段结果：[`src/agent_rl/results/RESULTS_v16_SFT.md`](src/agent_rl/results/RESULTS_v16_SFT.md) ｜ 代码索引：[`src/agent_rl/README_代码索引.md`](src/agent_rl/README_代码索引.md)
+> 关键词：工具集成推理（TIR）· 工具必要性 · 过度调用（over-calling）· 冷启动 SFT · 多教师离线蒸馏（TIR-SFT）· cost-aware GRPO · 可验证奖励
+> 分支说明：本分支 `agent-rl-tir` 是多轮工具 Agent 项目（SFT 阶段已完成：冷启动 → 路由 → 多教师离线蒸馏；RL 阶段进行中）；`main` 分支保留单轮 RLVR（GSM8K）项目。
+> 数据格式：[`src/agent_rl/data/README_数据索引.md`](src/agent_rl/data/README_数据索引.md) ｜ 阶段结果：[`RESULTS_v16_SFT.md`](src/agent_rl/results/RESULTS_v16_SFT.md) · [`RESULTS_v17_SFT2.md`](src/agent_rl/results/RESULTS_v17_SFT2.md) ｜ 代码索引：[`src/agent_rl/README_代码索引.md`](src/agent_rl/README_代码索引.md)
 
 ## TL;DR
 
-- **问题**：给 Qwen2.5-1.5B-Instruct 加一个 Python 工具（full-python 沙箱，含 sympy/numpy），冷启动 SFT 能把合成算术题从 0% 拉到 **100%** —— 但它**凡同格式题必调工具**：同格式 easy-arith（心算 EM 已 100%）上调用率仍有 **98%**，而 R0（答案正确性）奖励对这种题给不出"不调"的信号。
-- **方法**：构造 TIR 测试床（工具必需的 `arith_chain` 题 + 同格式 `easy/mid/hard` 难度梯），用 **forced/none 模式采样 → 过滤（`em=1 & bridge_ok`）→ LoRA SFT** 造 5 个数据臂（工具占比 × 心算负样本来源），评测 9 套；随后在同一测试床上做 **cost-aware GRPO**（`r' = r − λ·calls`）对照 R0-GRPO（进行中）。
-- **SFT 阶段结论（已完成）**：把跨域心算负样本换成**同格式 easy-arith 心算负样本**后，SFT 学会难度路由——easy call **98% → 0%**（EM 100%）、arith/hard 仍 100%、mid 落在阈值另一侧（纯心算 89–93%）；**代价是跨域保持回落**（GSM500 均值 64.7 / L13 75.0 / L45 61.4 / Precalc 66.1，≈ 或略低于 base），且 GSM/应用题上仍有 12–30% 的"白调"工具。→ RL 阶段要解决的就是这两点。
+- **问题**：给 Qwen2.5-1.5B-Instruct 加一个 Python 工具（full-python 沙箱，含 sympy/numpy），冷启动 SFT 能把合成算术题从 0% 拉到 **100%** —— 但它**凡同格式题必调工具**：同格式 easy-arith（心算 EM 已 100%）上调用率仍有 **98%**，而 R0（答案正确性）奖励对这种题给不出“不调”的信号；同时在自然应用题（GSM/L13）上它**不会用工具**（弱题探针里强制工具反而不如不给工具）。
+- **方法**：构造 TIR 测试床（工具必需的 `arith_chain` 题 + 同格式 `easy/mid/hard` 难度梯）→ 同格式心算负样本教“该不该调” → **多教师离线蒸馏（TIR-SFT）**教“怎么在应用题上用工具 + 保持推理”：7B-Instruct + few-shot 文档出工具轨迹、Qwen2.5-Math-7B 出 mental CoT、合成 T2e 守路由 → 最后在同一测试床上做 **cost-aware GRPO**（`r' = r − λ·calls`）对照 R0-GRPO（进行中）。
+- **SFT 阶段结论（已完成）**：
+  1. 同格式 easy 负样本 → easy call **98% → 0%**（EM 100%）、arith/hard 100%、mid 纯心算 89–93%；代价是跨域回落（GSM 64 / L45 62 / L13 75）。
+  2. **多教师离线蒸馏（A3，3089 ep）** 把代价补回来并让工具在 GSM 上有益：**gsm500 72.0**（`calls≥1` EM 75.2 > `calls=0` 70.7）、**l13 75.5**、**l45 62.5**、mid 91.5（不调）、**easy 100 / 0% 调用**、arith/hard 100%。
+  3. AIME：教师上限 ~25%、1.5B 0–2.4% → 不进 SFT/RL/评测。
 
 ## 1. 任务与测试床
 
-**工具协议（V3 = full-python）**：`code_runner(CODE)`，白名单 `math,re,statistics,itertools,fractions,decimal,collections` + `sympy,numpy`，timeout 8s / mem 1536MB；工具文档 `math_py_full`（约 350 token，含 sympy/numpy 单行示例）；调用格式 `<tool_call>...</tool_call>`，结果回填 `<tool_result>...</tool_result>`，`MAX_TURNS=4`，答案契约 `\boxed{}`。
+**工具协议（V3 = full-python）**：`code_runner(CODE)`，白名单 `math,re,statistics,itertools,fractions,decimal,collections` + `sympy,numpy`，timeout 8s / mem 1536MB；工具文档 `math_py_full`（约 350 token）；调用格式 `<tool_call>...</tool_call>`，结果回填 `<tool_result>...</tool_result>`，`MAX_TURNS=4`，答案契约 `\boxed{}`。
+教师采样时另用 `math_py_full_fs`（= `math_py_full` + 一段完整 `<tool_call>` worked example），只影响采样、不进 SFT 的 system prompt。
 
 **题池（`data/tooltasks_v3/`，seed 固定，`ref_code` 可执行校验 gold）**：
 
 | 集合 | 数量 | 说明 |
 |---|---|---|
 | `train` / `dev` / `test` / `probe_60`（arith_chain） | 800 / 200 / 200 / 20 | 6 位×4 位混合四则，**工具必需**（1.5B 心算 0%） |
-| `easy_train800` / `easy_test200` | 800 / 200 | 同格式、心算可做（2 位×1 位 + 2 位） |
+| `easy_train800` / `easy_test200_strict` | 800 / 200 | 同格式、心算可做（2 位×1 位 + 2 位），strict 集与 train 0 重叠 |
 | `mid_test200` / `hard_test200` | 200 / 200 | 3 位×2 位 / 同 arith 模板 |
 | `gsm8k_test500`；`mental_gsm500`、`mental_l13_500` | 500 / 500 / 500 | 保持评测 / （v15）心算采样题池 |
-| `math/eval`：`math_L13_iid_test_200`、`math_L13_holdout`(Precalc)、`math_L45` | 200 / 200 / 200 | 保持评测（MATH L1-3 / L4-5） |
+| `math/eval`：`math_L13_iid_test_200`、`math_L13_holdout`(Precalc)、`math_L45` | 200 / 200 / 200 | 保持评测（MATH L1-3 / L4-5；L45 取前 200，与 train 0 重叠） |
 
 ## 2. 阶段一：冷启动 SFT 三臂（v15）
 
@@ -45,12 +49,12 @@
 | T2 均值 | 75.5 / 9.5 | 80.0 / 6.5 | 68.0 / 9 | 66.8 / 2 | 100 / **98** |
 | T3 均值 | 72.8 / 9.5 | 81.5 / 5 | 69.8 / 9 | 66.8 / 3.5 | 100 / **98** |
 
-→ **发现"过度调用"**：同格式 easy 题上 98% 调用（EM 100%）→ R0 reward 组内无方差，RL 学不到"不调"。因此需要同格式负样本（阶段二）。
+→ **发现“过度调用”**：同格式 easy 题上 98% 调用（EM 100%）→ R0 reward 组内无方差，RL 学不到“不调”。因此需要同格式负样本（阶段二）。
 
-## 3. 阶段二：同格式心算负样本（v16 Gate1）—— SFT 学会"该不该调"
+## 3. 阶段二：同格式心算负样本（v16 Gate1）—— SFT 学会“该不该调”
 
 **数据**：`easy_train800` 用 **none 模式** G=8 采样（6400 条）→ 过滤 `em=1` → **788/800 题**有效同格式心算轨迹（`manifest_gate1.json`）。
-**臂**：**T2e** = 394 工具 + 395 easy 心算；**T3e** = 263 工具 + 526 easy 心算（与 T2/T3 只差"心算负样本来源"这一变量）。
+**臂**：**T2e** = 394 工具 + 395 easy 心算；**T3e** = 263 工具 + 526 easy 心算（与 T2/T3 只差“心算负样本来源”这一变量）。
 
 **主结果（200 题/套，greedy，doc=`math_py_full`；EM% / call%）**
 
@@ -61,7 +65,7 @@
 | T3e s101 | 100 / 100 | **100 / 0** | 89.0 / 0 | 100 / 100 | 75.5 / 12.0 |
 | T3e s202 | 100 / 100 | **100 / 0** | 90.5 / 0 | 100 / 100 | 75.0 / 7.5 |
 
-**判据核对**：`call(easy)≤30%` → **0%** ✓；`EM(easy)≥95%` → **100%** ✓；`hard EM≥50%` → **100%** ✓（arith test 亦 100%）。
+**判据核对**：`call(easy)≤30%` → **0%** ✓；`EM(easy)≥95%` → **100%** ✓；`hard EM≥50%` → **100%** ✓。
 
 **保持补测（`run_v16_retention.sh`；EM% / call%）—— 如实记录的代价**
 
@@ -72,24 +76,85 @@
 | 参考：s101 基线 | 68.4 / 25 | 65.5 / 13 | 65.5 / 4 | 79.5 / 11 | — |
 | 参考：T2（v15 跨域心算） | 75.5 / 9.5 | 68.0 / 9 | 66.8 / 2 | 80.0 / 6.5 | — |
 
-- **路由学会了**：同格式 easy 不调（0%）、hard/arith 必调且全对；中间档 `mid`（3 位×2 位）也是纯心算（call 0，EM 89–93%）→ 模型学到的阈值落在 mid 与 hard 之间。
-- **代价**：换成同格式负样本后，跨域**回落**到 base 附近（GSM500 −4、L45 −4、L13 −4.5 相对 s101 基线；旧 T2/T3 的 L13/GSM 高来自其心算池就是 GSM/MATH 域）；GSM/Pre 上仍有 12–30% 的调用，且**调用时 EM 低于不调用时**（如 T2e s101 GSM：calls≥1 EM 52.9 vs calls=0 EM 64.6）→ 应用题上"白调"仍存在。
+- **路由学会了**：同格式 easy 不调（0%）、hard/arith 必调且全对；`mid`（3 位×2 位）也是纯心算（call 0，EM 89–93%）→ 模型学到的阈值落在 mid 与 hard 之间。
+- **代价**：跨域回落到 base 附近；GSM/Pre 上仍有 12–30% 的“白调”（`calls≥1` EM 52.9 < `calls=0` 64.6）。
 
-## 4. 关键发现（SFT 阶段）
+## 4. 阶段三：多教师离线蒸馏（TIR-SFT）—— 把工具能力教进应用题域
 
-1. **小模型也能学会工具必要性路由**：同格式 easy 负样本把 easy 调用率从 98% 打到 0%，不损工具必需题（arith/hard 100%）——"该不该调"是数据配方可教的，不只是 RL 的事。
-2. **负样本的"格式"比"难度"更关键**：跨域心算（GSM/L13 CoT）教不会"同格式 easy 不调"（v15 仍 98%）；只有**同格式**心算负样本才生效。
-3. **保持是代价**：跨域能力（GSM/L13/L45）随域内训练数据移除而回到 base 附近，且应用题上有残余白调用。
-4. 工具必要性存在中间梯队：`mid` 档心算 EM 89–93% —— "需不需要工具"是连续谱，测试床应按难度分层而不是二值标注。
+### 4.1 边界探针（152 道弱题：GSM 55 + L13 97，natural pass@8 ≤2/8；doc=`math_py_full`）
 
-## 5. RL 阶段设计（D2，进行中）
+| 模型 | none | natural | forced |
+|---|---|---|---|
+| 1.5B | **21.5** | 11.4 | 16.7 |
+| 7B-Instruct | **53.1** | 42.6 | 29.4 |
 
-- **起点**：T2e SFT 检查点。**混合池**（`build_rl_mixed_pool.py`，seed 16，仅训练集）：300 `arith train`（工具必需·提供 em 信号）+ 300 `easy_train800`（同格式心算可做·承载"少调用"成本信号）+ 200 `L13 train`（跨域 CoT·对冲保持掉点），共 800 题。
-- **训练**：`grpo_multiturn.py`，每题 G=8，batch 1，100 iter，lr 2e-6，KL β=0.04，`sync-every 1`（on-policy vLLM 同步），doc=`math_py_full`，reward=`R0_outcome`。
-- **对照**：臂 A `--cost-calls 0`（纯 R0）；臂 B `--cost-calls 0.05`（`r' = r − λ·calls`；easy 题上 call→0.95 vs no-call→1.0 才产生组内方差，从而给"不调"正优势）；可选 `--tv-eta/--delta-q`（题级反事实价值）受控对照；D2b：R0-GRPO on GSM8K-500 作标准 RL 对照。
-- **评测**：arith test(tool/none)、easy、mid、hard、GSM500、L13/Pre/L45；看 hard EM 保持 + easy call 继续为 0 + GSM/L13 回升 + 调用成本（meanCalls）。
+不给工具最好、给工具文档反而 −10pp；→ 1.5B 在应用题域“不会用工具”，需要教师蒸馏。
 
-## 6. 仓库结构
+### 4.2 教师探针（100 题，G=4）
+
+| 教师 | 文档 | none EM | natural EM / call% | forced EM / call% | valid_traj% |
+|---|---|---|---|---|---|
+| 7B-Instruct | `math_py_full` | 73.0 | 42.5 / 29.8 | 56.0 / 64.2 | 19.2 |
+| **7B-Instruct** | **`math_py_full_fs`**（few-shot） | 73.0 | **84.8 / 61.5** | — | **55.2** |
+| Math-7B-Instruct | `math_py_full` | 70.2 | 68.5 / **0** | 59.2 / **0** | 0 |
+| 32B-Instruct-AWQ | `math_py_full_fs` | 74.0 | 44.8 / 41.2 | — | 37.0 |
+
+**7B + few-shot 可用**（EM 42.5→84.8、valid 19.2→55.2）；Math-7B 只写自己的 python 块（call=0，可当纯文本 mental 教师）；32B-AWQ 写裸 `code_runner(...)`（需容错解析器）。
+
+### 4.3 数据与臂
+
+- **R1 TIR**（7B+fs，GSM500+L13 500×G4）→ 有效题 **503**（GSM 344 / L13 159）
+- **R2 TIR**（7B+fs，GSM2000+L13 1100+L45 1599×G4）→ 有效题 **1937**
+- **Math-7B mental**（none，GSM1000+L13 500×G2）→ 有效 1416（去重后 1122）
+- **A1** = TIR_r1 503（TIR-only）；**A2** = T2e 789 + TIR_r1 503 = 1292；**A3（主）** = T2e 789 + TIR_r2 1500 + Math-7B mental 800 = **3089**（工具占比 ~61%）
+
+### 4.4 结果（greedy，doc=`math_py_full`；EM% / call%）
+
+| 测试集 | T2e | A1（TIR-only） | A2（小 mix） | **A3（大 mix）** |
+|---|---|---|---|---|
+| gsm500 | 62.2 / 20.8 | 69.2 / 89.2 | 64.6 / 91.0 | **72.0 / 29.8** |
+| l13 IID | 71.5 / 8.5 | 62.5 / 68.0 | 66.5 / 57.5 | **75.5 / 23.5** |
+| l45 | 65.5 / 5.5 | 46.0 / 45.0 | 47.0 / 40.5 | **62.5 / 9.0** |
+| mid | 90.5 / 0 | 100 / 100 | 91.5 / 0 | 91.5 / 0 |
+| hard | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
+| easy (strict) | 100 / 0 | 100 / 100 | 100 / 0.5 | **100 / 0.0** |
+| arith test | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 |
+
+- **A1**：GSM 62.2→**69.2（+7.0）**，`calls≥1` EM 69.7 ≥ `calls=0` 64.8（工具变有益）；但 easy 100% 调用、mid 也调用（路由丢）、L45 46。
+- **A2**：路由回来（easy 0.5%），但 GSM 仅 +2.4、L45 47。
+- **A3**：**两全** —— GSM **72.0（+9.8）**、L13 **75.5**、L45 **62.5**、easy **0% 调用**、mid 心算 91.5、arith/hard 100%。
+- **AIME 弃用**：教师探针 7B 19.2 / Math-7B 26.0 / 32B 24.9，1.5B 评测 0–2.4% → 不进 SFT/RL、不做评测。
+
+### 4.5 frontier 测量与 RL 池（A3，natural G8，1700 题）
+
+| 源 | EM% | call% | pass@8=0 | 1–7/8（可入 RL） | 8/8 |
+|---|---|---|---|---|---|
+| gsm_train 500 | 72.8 | 57.1 | 21 | **323** | 156 |
+| l13_train 500 | 65.5 | 33.5 | 47 | **329** | 124 |
+| l45_train 500 | 35.0 | 19.6 | 191 | **279** | 30 |
+| mid 200（仅参考） | 80.7 | 16.9 | 1 | 135 | 64 |
+
+**RL pool r1**：700 题（gsm/l13/l45 frontier 各 150 + easy 锚点 150 + arith 锚点 100；打乱；`seen` 39%）。详见 `RESULTS_v17_SFT2.md` §6–7。
+
+## 5. 关键发现（SFT 阶段）
+
+1. **小模型也能学会工具必要性路由**：同格式 easy 负样本把 easy 调用率从 98% 打到 0%，不损工具必需题。
+2. **负样本的“格式”比“难度”更关键**：跨域心算教不会“同格式 easy 不调”，只有同格式心算负样本才生效。
+3. **路由是“学”出来的，工具能力也要“教”**：不给/只给工具文档，1.5B 在 GSM/L13 上反而更差；先离线教师蒸馏（TIR-SFT）才让 `calls≥1` 的 EM 超过 `calls=0`。
+4. **混合配比决定是否“两全”**：只蒸 TIR（A1）→ 路由丢；小 mix（A2）→ GSM 涨不够；TIR 1500 + Math-7B mental 800 + T2e 789（A3）→ GSM +9.8 且 easy 仍 0% 调用。
+5. **教师协议合规是瓶颈，不是参数量**：7B 加一段 few-shot 文本协议示例就可用（valid 19→55%），32B-AWQ 反而不写标签；Math-7B 只做 mental 教师。
+6. 工具必要性存在中间梯队：`mid` 心算 89–93%；AIME 对 1.5B 无信号（教师上限也仅 ~25%）。
+
+## 6. RL 阶段（进行中）
+
+- **起点**：A3（`exp/a3_tir_s101/final`）。
+- **池**：`data/rl_v17/pool_r1.jsonl`（700 题，见 §4.5）。
+- **训练**：`grpo_multiturn.py --iters 100 --batch 1 --g 8 --lr 2e-6 --beta 0.04 --sync-every 1 --reward-mode R0_outcome --doc math_py_full`。
+- **两臂**：`rl_cost_r1`（`--cost-calls 0.05`，r' = r − 0.05·calls）vs `rl_r0_r1`（`--cost-calls 0`）。
+- **评测**（固定 7 套，同 SFT）：gsm500 / l13 / l45 / mid / hard / easy(strict) / arith。
+- 更早的 D2a 冒烟（T2e 起点 + 混合池 800）出现“全部零方差跳过”——T2e 在 arith/easy 饱和无梯度，这是改用 frontier 池的原因。
+
+## 7. 仓库结构
 
 ```
 ├── README.md                     # 本文件（agent-rl-tir 分支）
@@ -97,42 +162,43 @@
 ├── results/                      # （main 分支沿用的 GSM8K 单轮项目结果）
 └── src/
     ├── agent_rl/                 # ★ 本项目全部代码（索引：src/agent_rl/README_代码索引.md）
-    │   ├── env_tool_python.py / env_tool_doc.py / env_rollout.py / env_reward.py
+    │   ├── env_tool_python.py / env_tool_doc.py（math_py_full / math_py_full_fs）/ env_rollout.py / env_reward.py
     │   ├── gen_tool_tasks.py / gen_gate1.py / sample_modes.py
     │   ├── build_sft_data.py / build_gate1_sft.py / train_sft.py / eval_doc_baseline.py
     │   ├── grpo_multiturn.py / tool_rewards.py / build_rl_mixed_pool.py
-    │   ├── lora_resolve.py / math_em.py / reward_ledger.py / compute_metrics.py / summarize_results.py
-    │   ├── data/README_数据索引.md          # 数据格式与构建
-    │   ├── results/RESULTS_v16_SFT.md       # 阶段结果（本 README 表格的详细版）
-    │   ├── results/*.json                   # 采样统计（可追溯）
-    │   └── run_v1*.sh                       # 实验链示例（PY=${PY:-python}，相对路径）
+    │   ├── lora_resolve.py / math_em.py / reward_ledger.py / compute_metrics.py / summarize_results.py / raft_select.py
+    │   ├── data/README_数据索引.md                # 数据格式与构建
+    │   ├── results/RESULTS_v16_SFT.md             # 阶段一/二详细结果
+    │   ├── results/RESULTS_v17_SFT2.md            # 阶段三（多教师离线蒸馏）详细结果 + RL 池
+    │   ├── results/*.json                         # 采样/探针统计（可追溯）
+    │   └── run_v1*.sh                             # 实验链示例（PY=${PY:-python}，相对路径）
     └── (W1–W4 单轮 GSM8K 的脚本仍保留在 src/ 顶层，见 main 分支说明)
 ```
 
-## 7. 快速复现（SFT 阶段最新一臂 T2e）
+## 8. 快速复现
 
 ```bash
 conda activate align                       # 环境见 ENVIRONMENT.md
 cd src/agent_rl
-# 1) 造题（可用 seed 复现）
-python gen_tool_tasks.py --families arith_chain        # data/tooltasks_v3/{train,dev,test,probe_60}
+# 0) 造题
+python gen_tool_tasks.py --families arith_chain        # train/dev/test/probe_60
 python gen_gate1.py                                    # easy_train800 / easy/mid/hard_test200
-# 2) 采样轨迹（采样模型 exp/v13s_l45only_s101/final；forced / none）
-python sample_modes.py --model $SAMPLER --data data/tooltasks_v3/train.jsonl --modes forced --g 8 --temp 0.9 --doc math_py_full --out data/tooltasks_v3/traj_train_forced_s101_g8.jsonl
-python sample_modes.py --model $SAMPLER --data data/tooltasks_v3/easy_train800.jsonl --modes none --g 8 --temp 0.9 --doc math_py_full --out data/tooltasks_v3/traj_easy_none_s101_g8.jsonl
-# 3) 构 SFT 数据（T2e/T3e）并训练
-python build_gate1_sft.py
-python train_sft.py --data data/sft_v16/T2e.jsonl --model exp/qwen1.5b_untied --out exp/v16_T2e_s101 --epochs 1 --batch 2 --grad-accum 4 --seed 101
-# 4) 评测（greedy；tool-on / none）
-python eval_doc_baseline.py --model exp/v16_T2e_s101/final --doc math_py_full --data data/tooltasks_v3/easy_arith_test200.jsonl --n 200 --gpu-mem 0.65 --out results/v16_T2e_s101_easy.jsonl
-python eval_doc_baseline.py --model exp/v16_T2e_s101/final --doc none       --data data/tooltasks_v3/test.jsonl --n 200 --gpu-mem 0.65 --out results/v16_T2e_s101_arith_none.jsonl
+# 1) 阶段二：T2e（同格式心算负样本）
+python sample_modes.py --model exp/v13s_l45only_s101/final --data data/tooltasks_v3/easy_train800.jsonl --modes none --g 8 --temp 0.9 --doc math_py_full --out data/tooltasks_v3/traj_easy_none_s101_g8.jsonl
+python build_gate1_sft.py && python train_sft.py --data data/sft_v16/T2e.jsonl --model exp/qwen1.5b_untied --out exp/v16_T2e_s101 --epochs 1 --batch 2 --grad-accum 4 --seed 101
+# 2) 阶段三：多教师离线蒸馏（A3）
+python sample_modes.py --model /home/huyx/models/qwen2.5-7b-instruct --data data/rl_v16/tir_pool_r2.jsonl --modes natural --doc math_py_full_fs --g 4 --temp 0.9 --out data/rl_v16/traj_tir_7bfs_r2.jsonl
+python build_sft_data.py --tool-traj data/rl_v16/traj_tir_7bfs_r2.jsonl --doc math_py_full --out-dir data/sft_tir_r2 --total-cap 4000
+python train_sft.py --data data/sft_tir_r2/mixA3.jsonl --model exp/qwen1.5b_untied --out exp/a3_tir_s101 --epochs 1 --batch 2 --grad-accum 4 --seed 101
+# 3) 评测（greedy；tool-on）
+python eval_doc_baseline.py --model exp/a3_tir_s101/final --doc math_py_full --data data/tooltasks_v3/gsm8k_test500.jsonl --n 500 --gpu-mem 0.65 --out results/tir_a3_gsm500.jsonl
 ```
-完整链条见 `run_v16_gate1.sh` / `run_v16_retention.sh`；结果汇总用 `python summarize_results.py results 'v16_*.jsonl'`。
+完整数据构造见 `data/README_数据索引.md` 与 `RESULTS_v17_SFT2.md`；结果汇总 `python summarize_results.py results 'tir_a3_*.jsonl'`。
 
-## 8. 环境
+## 9. 环境
 
 两条硬约定：(1) **训练/评测双环境分离**（`align`：torch 2.11+cu128 / transformers 5.16.1 / TRL 1.12 / peft 0.20 / vLLM 0.20.1；`align-eval`：transformers 4.57.6 / vLLM 0.20.1）；(2) 评测全程 **greedy** + 同一 `--doc` 协议。详见 `ENVIRONMENT.md`、`requirements.txt`。
 
-## 9. 前期工作（`main` 分支，单轮 RLVR / GSM8K）
+## 10. 前期工作（`main` 分支，单轮 RLVR / GSM8K）
 
 同一仓库的 `main` 分支是第一阶段工作：Qwen2.5-1.5B-Instruct 在 GSM8K 上的单轮后训练（naive SFT 60.58% → RFT 73.46% → GRPO 70.28% → GRPO v2 **75.21%**，base 68.16%），附 merge-bug 诊断等排障档案，见 `results/RESULTS.md` 与 `results/FAILURE_ANALYSIS.md`。
