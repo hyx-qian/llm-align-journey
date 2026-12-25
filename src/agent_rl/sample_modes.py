@@ -24,6 +24,7 @@ def main():
     ap.add_argument("--temp", type=float, default=0.9)
     ap.add_argument("--max-turns", type=int, default=4)
     ap.add_argument("--max-tokens", type=int, default=2048)
+    ap.add_argument("--max-model-len", type=int, default=12288)
     ap.add_argument("--gpu-mem", type=float, default=0.65)
     ap.add_argument("--n", type=int, default=0)
     ap.add_argument("--keep-merged", action="store_true")
@@ -58,7 +59,7 @@ def main():
     print(f"题 {len(rows)} × G={args.g} × modes={modes}", flush=True)
 
     llm = LLM(model=args.model, dtype="bfloat16", gpu_memory_utilization=args.gpu_mem,
-              max_model_len=12288, enforce_eager=True)
+              max_model_len=args.max_model_len, enforce_eager=True)
     tok = llm.get_tokenizer()
     sp = SamplingParams(temperature=args.temp, max_tokens=args.max_tokens,
                         stop=["</tool_call>"], n=1)

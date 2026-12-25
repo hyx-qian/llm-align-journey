@@ -233,3 +233,22 @@ After each call you will receive <tool_result>...</tool_result>. Read it and con
 - Final answer must be inside \boxed{}.
 """
 DOCS["math_py_full"] = TOOL_DOC_MATH_PY_FULL
+
+# ===== math_py_full_fs：教师 few-shot 版（给大模型教师用；加一段完整示例，强制 <tool_call> 标签）=====
+TOOL_DOC_MATH_PY_FULL_FS = TOOL_DOC_MATH_PY_FULL + r"""
+## Worked example (follow this EXACT format)
+
+Question: Compute the exact value of $(123456 \times 7890 - 42) \times 31 + 7$.
+
+Assistant: This is a large arithmetic expression, so I will use code_runner.
+<tool_call>code_runner("print((123456 * 7890 - 42) * 31 + 7)")</tool_call>
+
+<tool_result>30196101745</tool_result>
+
+Assistant: The final answer is \(\boxed{30196101745}\).
+
+## IMPORTANT
+- Always wrap every call in <tool_call>...</tool_call> tags, exactly as in the example above.
+- Never write code_runner(...) or a code block without the <tool_call> tags — it will not be executed.
+"""
+DOCS["math_py_full_fs"] = TOOL_DOC_MATH_PY_FULL_FS
