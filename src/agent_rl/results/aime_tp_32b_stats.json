@@ -1,0 +1,1062 @@
+{
+ "n_rows": 2400,
+ "modes": [
+  "none",
+  "natural",
+  "forced"
+ ],
+ "by_mode": {
+  "forced": {
+   "?": {
+    "n": 800,
+    "em": 0.1025,
+    "call": 0.1163,
+    "grounded": 0.0262,
+    "bridge": 0.1
+   }
+  },
+  "natural": {
+   "?": {
+    "n": 800,
+    "em": 0.1562,
+    "call": 0.0737,
+    "grounded": 0.0138,
+    "bridge": 0.1562
+   }
+  },
+  "none": {
+   "?": {
+    "n": 800,
+    "em": 0.2487,
+    "call": 0.0,
+    "grounded": 0.0,
+    "bridge": 0.2487
+   }
+  }
+ },
+ "per_question": {
+  "?": {
+   "A straight river that is $264$ meters wide flows from west to east at a rate of $14$ meters per minute. Melanie and Sherry sit on the south bank of the river with Melanie a distance of $D$ meters downstream from Sherry. Relative to the water, Melanie swims at $80$ meters per minute, and Sherry swims at $60$ meters per minute. At the same time, Melanie and Sherry begin swimming in straight lines to a point on the north bank of the river that is equidistant from their starting positions. The two women arrive at this point simultaneously. Find $D.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $w_1$ and $w_2$ denote the circles $x^2+y^2+10x-24y-87=0$ and $x^2 +y^2-10x-24y+153=0,$ respectively. Let $m$ be the smallest positive value of $a$ for which the line $y=ax$ contains the center of a circle that is externally tangent to $w_2$ and internally tangent to $w_1.$ Given that $m^2=\\frac pq,$ where $p$ and $q$ are relatively prime integers, find $p+q.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "There are positive integers $x$ and $y$ that satisfy the system of equations \\[\\log_{10} x + 2 \\log_{10} (\\gcd(x,y)) = 60\\] \\[\\log_{10} y + 2 \\log_{10} (\\text{lcm}(x,y)) = 570.\\] Let $m$ be the number of (not necessarily distinct) prime factors in the prime factorization of $x$ , and let $n$ be the number of (not necessarily distinct) prime factors in the prime factorization of $y$ . Find $3m+2n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Circles $\\omega_1$ and $\\omega_2$ intersect at two points $P$ and $Q,$ and their common tangent line closer to $P$ intersects $\\omega_1$ and $\\omega_2$ at points $A$ and $B,$ respectively. The line parallel to $AB$ that passes through $P$ intersects $\\omega_1$ and $\\omega_2$ for the second time at points $X$ and $Y,$ respectively. Suppose $PX=10,$ $PY=14,$ and $PQ=5.$ Then the area of trapezoid $XABY$ is $m\\sqrt{n},$ where $m$ and $n$ are positive integers and $n$ is not divisible by the square of any prime. Find $m+n.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The polynomial $P(x)$ is cubic.  What is the largest value of $k$ for which the polynomials $Q_1(x) = x^2 + (k-29)x - k$ and $Q_2(x) = 2x^2+ (2k-43)x + k$ are both factors of $P(x)$ ?": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "The numbers in the sequence $101$ , $104$ , $109$ , $116$ , $\\ldots$ are of the form $a_n=100+n^2$ , where $n=1,2,3,\\ldots$ . For each $n$ , let $d_n$ be the greatest common divisor of $a_n$ and $a_{n+1}$ . Find the maximum value of $d_n$ as $n$ ranges through the positive integers .": {
+    "none": 0.5,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "The numbers 1, 2, 3, 4, 5, 6, 7, and 8 are randomly written on the faces of a regular octahedron so that each face contains a different number.  The probability that no two consecutive numbers, where 8 and 1 are considered to be consecutive, are written on faces that share an edge is $m/n,$ where $m$ and $n$ are relatively prime positive integers.  Find $m + n.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $N$ be the greatest integer multiple of $36$ all of whose digits are even and no two of whose digits are the same. Find the remainder when $N$ is divided by $1000$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Equilateral triangle $T$ is inscribed in circle $A$ , which has radius $10$ . Circle $B$ with radius $3$ is internally tangent to circle $A$ at one vertex of $T$ . Circles $C$ and $D$ , both with radius $2$ , are internally tangent to circle $A$ at the other two vertices of $T$ . Circles $B$ , $C$ , and $D$ are all externally tangent to circle $E$ , which has radius $\\dfrac mn$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ . [asy] unitsize(3mm); defaultpen(linewidth(.8pt)); dotfactor=4;  pair A=(0,0), D=8*dir(330), C=8*dir(210), B=7*dir(90); pair Ep=(0,4-27/5); pair[] dotted={A,B,C,D,Ep};  draw(Circle(A,10)); draw(Circle(B,3)); draw(Circle(C,2)); draw(Circle(D,2)); draw(Circle(Ep,27/5));  dot(dotted); label(\"$E$\",Ep,E); label(\"$A$\",A,W); label(\"$B$\",B,W); label(\"$C$\",C,W); label(\"$D$\",D,E); [/asy]": {
+    "none": 0.5,
+    "natural": 0.75,
+    "forced": 0.75
+   },
+   "Find the number of ordered pairs of positive integers $(a,b)$ such that $a+b=1000$ and neither $a$ nor $b$ has a zero digit.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A positive integer $N$ has base-eleven representation $\\underline{a}\\kern 0.1em\\underline{b}\\kern 0.1em\\underline{c}$ and base-eight representation $\\underline1\\kern 0.1em\\underline{b}\\kern 0.1em\\underline{c}\\kern 0.1em\\underline{a},$ where $a,b,$ and $c$ represent (not necessarily distinct) digits. Find the least such $N$ expressed in base ten.": {
+    "none": 0.75,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For positive real numbers $s$ , let $\\tau(s)$ denote the set of all obtuse triangles that have area $s$ and two sides with lengths $4$ and $10$ . The set of all $s$ for which $\\tau(s)$ is nonempty, but all triangles in $\\tau(s)$ are congruent, is an interval $[a,b)$ . Find $a^2+b^2$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let the set $\\mathcal{S} = \\{8, 5, 1, 13, 34, 3, 21, 2\\}.$ Susan makes a list as follows: for each two-element subset of $\\mathcal{S},$ she writes on her list the greater of the set's two elements. Find the sum of the numbers on the list.": {
+    "none": 0.5,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Consider the set of all triangles $OPQ$ where $O$ is the origin and $P$ and $Q$ are distinct points in the plane with nonnegative integer coordinates $(x,y)$ such that $41x + y = 2009$ . Find the number of such distinct triangles whose area is a positive integer.": {
+    "none": 0.75,
+    "natural": 0.75,
+    "forced": 0.5
+   },
+   "Six congruent circles form a ring with each circle externally tangent to two circles adjacent to it. All circles are internally tangent to a circle $C$ with radius 30. Let $K$ be the area of the region inside circle $C$ and outside of the six circles in the ring. Find $\\lfloor K \\rfloor.$": {
+    "none": 1.0,
+    "natural": 1.0,
+    "forced": 0.75
+   },
+   "The domain of the function $f(x) = \\arcsin(\\log_{m}(nx))$ is a closed interval of length $\\frac{1}{2013}$ , where $m$ and $n$ are positive integers and $m>1$ . Find the remainder when the smallest possible sum $m+n$ is divided by $1000$ .": {
+    "none": 0.5,
+    "natural": 0.5,
+    "forced": 0.5
+   },
+   "Consider the paper triangle whose vertices are $(0,0), (34,0),$ and $(16,24).$ The vertices of its midpoint triangle are the midpoints of its sides.  A triangular pyramid is formed by folding the triangle along the sides of its midpoint triangle.  What is the volume of this pyramid?": {
+    "none": 0.5,
+    "natural": 1.0,
+    "forced": 0.25
+   },
+   "Let $(a,b,c)$ be a real solution of the system of equations $x^3 - xyz = 2$ , $y^3 - xyz = 6$ , $z^3 - xyz = 20$ . The greatest possible value of $a^3 + b^3 + c^3$ can be written in the form $\\frac {m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m + n$ .": {
+    "none": 0.0,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "Let $\\overline{CH}$ be an altitude of $\\triangle ABC$ . Let $R\\,$ and $S\\,$ be the points where the circles inscribed in the triangles $ACH\\,$ and $BCH^{}_{}$ are tangent to $\\overline{CH}$ . If $AB = 1995\\,$ , $AC = 1994\\,$ , and $BC = 1993\\,$ , then $RS\\,$ can be expressed as $m/n\\,$ , where $m\\,$ and $n\\,$ are relatively prime integers. Find $m + n\\,$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Harold, Tanya, and Ulysses paint a very long picket fence. Harold starts with the first picket and paints every $h$ th picket; Tanya starts with the second picket and paints every $t$ th picket; and Ulysses starts with the third picket and paints every $u$ th picket. Call the positive integer $100h+10t+u$ $\\textit{paintable}$ when the triple $(h,t,u)$ of positive integers results in every picket being painted exactly once. Find the sum of all the paintable integers.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The increasing sequence $3, 15, 24, 48, \\ldots\\,$ consists of those positive multiples of 3 that are one less than a perfect square.  What is the remainder when the 1994th term of the sequence is divided by 1000?": {
+    "none": 0.75,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A soccer team has $22$ available players. A fixed set of $11$ players starts the game, while the other $11$ are available as substitutes. During the game, the coach may make as many as $3$ substitutions, where any one of the $11$ players in the game is replaced by one of the substitutes. No player removed from the game may reenter the game, although a substitute entering the game may be replaced later. No two substitutions can happen at the same time. The players involved and the order of the substitutions matter. Let $n$ be the number of ways the coach can make substitutions during the game (including the possibility of making no substitutions). Find the remainder when $n$ is divided by $1000$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A fair coin is to be tossed $10_{}^{}$ times. Let $i/j^{}_{}$ , in lowest terms, be the probability that heads never occur on consecutive tosses. Find $i+j_{}^{}$ .": {
+    "none": 1.0,
+    "natural": 0.75,
+    "forced": 0.0
+   },
+   "Let $m$ be the largest real solution to the equation \\[\\dfrac{3}{x-3} + \\dfrac{5}{x-5} + \\dfrac{17}{x-17} + \\dfrac{19}{x-19} = x^2 - 11x - 4\\] There are positive integers $a, b,$ and $c$ such that $m = a + \\sqrt{b + \\sqrt{c}}$ . Find $a+b+c$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Triangles $\\triangle ABC$ and $\\triangle A'B'C'$ lie in the coordinate plane with vertices $A(0,0)$ , $B(0,12)$ , $C(16,0)$ , $A'(24,18)$ , $B'(36,18)$ , $C'(24,2)$ . A rotation of $m$ degrees clockwise around the point $(x,y)$ where $0<m<180$ , will transform $\\triangle ABC$ to $\\triangle A'B'C'$ . Find $m+x+y$ .": {
+    "none": 0.5,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A fair die is rolled four times. The probability that each of the final three rolls is at least as large as the roll preceding it may be expressed in the form $m/n$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 1.0,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "Let $R$ be the set of all possible remainders when a number of the form $2^n$ , $n$ a nonnegative integer, is divided by 1000. Let $S$ be the sum of the elements in $R$ . Find the remainder when $S$ is divided by 1000.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "For every $m \\geq 2$ , let $Q(m)$ be the least positive integer with the following property: For every $n \\geq Q(m)$ , there is always a perfect cube $k^3$ in the range $n < k^3 \\leq mn$ . Find the remainder when \\[\\sum_{m = 2}^{2017} Q(m)\\] is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $\\triangle ABC$ be an acute scalene triangle with circumcircle $\\omega$ . The tangents to $\\omega$ at $B$ and $C$ intersect at $T$ . Let $X$ and $Y$ be the projections of $T$ onto lines $AB$ and $AC$ , respectively. Suppose $BT = CT = 16$ , $BC = 22$ , and $TX^2 + TY^2 + XY^2 = 1143$ . Find $XY^2$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $S$ be the set of all polynomials of the form $z^3 + az^2 + bz + c$ , where $a$ , $b$ , and $c$ are integers. Find the number of polynomials in $S$ such that each of its roots $z$ satisfies either $|z| = 20$ or $|z| = 13$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A beam of light strikes $\\overline{BC}\\,$ at point $C\\,$ with angle of incidence $\\alpha=19.94^\\circ\\,$ and reflects with an equal angle of reflection as shown.  The light beam continues its path, reflecting off line segments $\\overline{AB}\\,$ and $\\overline{BC}\\,$ according to the rule: angle of incidence equals angle of reflection.  Given that $\\beta=\\alpha/10=1.994^\\circ\\,$ and $AB=BC,\\,$ determine the number of times the light beam will bounce off the two line segments.  Include the first reflection at $C\\,$ in your count. AIME 1994 Problem 14.png": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Triangle $ABC$ is isosceles with $AC = BC$ and $\\angle ACB = 106^\\circ.$ Point $M$ is in the interior of the triangle so that $\\angle MAC = 7^\\circ$ and $\\angle MCA = 23^\\circ.$ Find the number of degrees in $\\angle CMB.$": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "The rectangle $ABCD^{}_{}$ below has dimensions $AB^{}_{} = 12 \\sqrt{3}$ and $BC^{}_{} = 13 \\sqrt{3}$ .  Diagonals $\\overline{AC}$ and $\\overline{BD}$ intersect at $P^{}_{}$ .  If triangle $ABP^{}_{}$ is cut out and removed, edges $\\overline{AP}$ and $\\overline{BP}$ are joined, and the figure is then creased along segments $\\overline{CP}$ and $\\overline{DP}$ , we obtain a triangular pyramid, all four of whose faces are isosceles triangles.  Find the volume of this pyramid. AIME 1990 Problem 14.png": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $ABCDEF$ be an equiangular hexagon such that $AB=6, BC=8, CD=10$ , and $DE=12$ . Denote $d$ the diameter of the largest circle that fits inside the hexagon. Find $d^2$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "In triangle $ABC$ , $\\tan \\angle CAB = 22/7$ , and the altitude from $A$ divides $BC$ into segments of length $3$ and $17$ . What is the area of triangle $ABC$ ?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $ABCD$ be a parallelogram with $\\angle BAD < 90^\\circ.$ A circle tangent to sides $\\overline{DA},$ $\\overline{AB},$ and $\\overline{BC}$ intersects diagonal $\\overline{AC}$ at points $P$ and $Q$ with $AP < AQ,$ as shown. Suppose that $AP=3,$ $PQ=9,$ and $QC=16.$ Then the area of $ABCD$ can be expressed in the form $m\\sqrt{n},$ where $m$ and $n$ are positive integers, and $n$ is not divisible by the square of any prime. Find $m+n.$ [asy] defaultpen(linewidth(0.6)+fontsize(11)); size(8cm); pair A,B,C,D,P,Q; A=(0,0); label(\"$A$\", A, SW); B=(6,15); label(\"$B$\", B, NW); C=(30,15); label(\"$C$\", C, NE); D=(24,0); label(\"$D$\", D, SE); P=(5.2,2.6); label(\"$P$\", (5.8,2.6), N); Q=(18.3,9.1); label(\"$Q$\", (18.1,9.7), W); draw(A--B--C--D--cycle); draw(C--A); draw(Circle((10.95,7.45), 7.45)); dot(A^^B^^C^^D^^P^^Q); [/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For polynomial $P(x)=1-\\dfrac{1}{3}x+\\dfrac{1}{6}x^{2}$ , define $Q(x)=P(x)P(x^{3})P(x^{5})P(x^{7})P(x^{9})=\\sum_{i=0}^{50} a_ix^{i}$ .\nThen $\\sum_{i=0}^{50} |a_i|=\\dfrac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Set $A$ consists of $m$ consecutive integers whose sum is $2m,$ and set $B$ consists of $2m$ consecutive integers whose sum is $m.$ The absolute value of the difference between the greatest element of $A$ and the greatest element of $B$ is 99. Find $m.$": {
+    "none": 0.5,
+    "natural": 0.75,
+    "forced": 0.25
+   },
+   "How many positive integers $N$ less than $1000$ are there such that the equation $x^{\\lfloor x\\rfloor} = N$ has a solution for $x$ ?": {
+    "none": 0.75,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "A frog begins at $P_0 = (0,0)$ and makes a sequence of jumps according to the following rule: from $P_n = (x_n, y_n),$ the frog jumps to $P_{n+1},$ which may be any of the points $(x_n + 7, y_n + 2),$ $(x_n + 2, y_n + 7),$ $(x_n - 5, y_n - 10),$ or $(x_n - 10, y_n - 5).$ There are $M$ points $(x, y)$ with $|x| + |y| \\le 100$ that can be reached by a sequence of such jumps. Find the remainder when $M$ is divided by $1000.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find $x^2+y^2_{}$ if $x_{}^{}$ and $y_{}^{}$ are positive integers such that \\begin{align*} xy+x+y&=71, \\\\ x^2y+xy^2&=880. \\end{align*}": {
+    "none": 1.0,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "Let $ABCD$ be an isosceles trapezoid, whose dimensions are $AB = 6, BC=5=DA,$ and $CD=4.$ Draw circles of radius 3 centered at $A$ and $B$ and circles of radius 2 centered at $C$ and $D.$ A circle contained within the trapezoid is tangent to all four of these circles. Its radius is $\\frac{-k+m\\sqrt{n}}p,$ where $k, m, n,$ and $p$ are positive integers, $n$ is not divisible by the square of any prime, and $k$ and $p$ are relatively prime. Find $k+m+n+p.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Rectangle $ABCD$ is given with $AB=63$ and $BC=448.$ Points $E$ and $F$ lie on $AD$ and $BC$ respectively, such that $AE=CF=84.$ The inscribed circle of triangle $BEF$ is tangent to $EF$ at point $P,$ and the inscribed circle of triangle $DEF$ is tangent to $EF$ at point $Q.$ Find $PQ.$": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "The product $N$ of three positive integers is 6 times their sum, and one of the integers is the sum of the other two. Find the sum of all possible values of $N$ .": {
+    "none": 1.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The graphs $y = 3(x-h)^2 + j$ and $y = 2(x-h)^2 + k$ have y-intercepts of $2013$ and $2014$ , respectively, and each graph has two positive integer x-intercepts. Find $h$ .": {
+    "none": 0.75,
+    "natural": 0.75,
+    "forced": 0.25
+   },
+   "Point $A,B,C,D,$ and $E$ are equally spaced on a minor arc of a circle. Points $E,F,G,H,I$ and $A$ are equally spaced on a minor arc of a second circle with center $C$ as shown in the figure below. The angle $\\angle ABD$ exceeds $\\angle AHG$ by $12^\\circ$ . Find the degree measure of $\\angle BAG$ . [asy] pair A,B,C,D,E,F,G,H,I,O; O=(0,0); C=dir(90); B=dir(70); A=dir(50); D=dir(110); E=dir(130); draw(arc(O,1,50,130)); real x=2*sin(20*pi/180); F=x*dir(228)+C; G=x*dir(256)+C; H=x*dir(284)+C; I=x*dir(312)+C; draw(arc(C,x,200,340)); label(\"$A$\",A,dir(0)); label(\"$B$\",B,dir(75)); label(\"$C$\",C,dir(90)); label(\"$D$\",D,dir(105)); label(\"$E$\",E,dir(180)); label(\"$F$\",F,dir(225)); label(\"$G$\",G,dir(260)); label(\"$H$\",H,dir(280)); label(\"$I$\",I,dir(315));[/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the smallest prime that is the fifth term of an increasing arithmetic sequence, all four preceding terms also being prime.": {
+    "none": 1.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the number of positive integers with three not necessarily distinct digits, $abc$ , with $a \\neq 0$ and $c \\neq 0$ such that both $abc$ and $cba$ are multiples of $4$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Recall that a palindrome is a number that reads the same forward and backward. Find the greatest integer less than $1000$ that is a palindrome both when written in base ten and when written in base eight, such as $292 = 444_{\\text{eight}}.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Ed and Sue bike at equal and constant rates.  Similarly, they jog at equal and constant rates, and they swim at equal and constant rates.  Ed covers $74$ kilometers after biking for $2$ hours, jogging for $3$ hours, and swimming for $4$ hours, while Sue covers $91$ kilometers after jogging for $2$ hours, swimming for $3$ hours, and biking for $4$ hours.  Their biking, jogging, and swimming rates are all whole numbers of kilometers per hour.  Find the sum of the squares of Ed's biking, jogging, and swimming rates.": {
+    "none": 0.5,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "The $52$ cards in a deck are numbered $1, 2, \\cdots, 52$ . Alex, Blair, Corey, and Dylan each pick a card from the deck randomly and without replacement. The two people with lower numbered cards form a team, and the two people with higher numbered cards form another team. Let $p(a)$ be the probability that Alex and Dylan are on the same team, given that Alex picks one of the cards $a$ and $a+9$ , and Dylan picks the other of these two cards. The minimum value of $p(a)$ for which $p(a)\\ge\\frac{1}{2}$ can be written as $\\frac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $N$ be the largest positive integer with the following property: reading from left to right, each pair of consecutive digits of $N$ forms a perfect square. What are the leftmost three digits of $N$ ?": {
+    "none": 0.5,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Rectangle $ABCD$ is divided into four parts of equal area by five segments as shown in the figure, where $XY = YB + BC + CZ = ZW = WD + DA + AX$ , and $PQ$ is parallel to $AB$ .  Find the length of $AB$ (in cm) if $BC = 19$ cm and $PQ = 87$ cm. AIME 1987 Problem 6.png": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the sum of all positive integers $n$ such that when $1^3+2^3+3^3+\\cdots +n^3$ is divided by $n+5$ , the remainder is $17$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Nine delegates, three each from three different countries, randomly select chairs at a round table that seats nine people. Let the probability that each delegate sits next to at least one delegate from another country be $\\frac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m + n$ .": {
+    "none": 0.25,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "The adjoining figure shows two intersecting chords in a circle, with $B$ on minor arc $AD$ . Suppose that the radius of the circle is $5$ , that $BC=6$ , and that $AD$ is bisected by $BC$ . Suppose further that $AD$ is the only chord starting at $A$ which is bisected by $BC$ . It follows that the sine of the central angle of minor arc $AB$ is a rational number. If this number is expressed as a fraction $\\frac{m}{n}$ in lowest terms, what is the product $mn$ ? [asy]size(140); defaultpen(linewidth(.8pt)+fontsize(11pt)); dotfactor=1; pair O1=(0,0); pair A=(-0.91,-0.41); pair B=(-0.99,0.13); pair C=(0.688,0.728); pair D=(-0.25,0.97); path C1=Circle(O1,1); draw(C1); label(\"$A$\",A,W); label(\"$B$\",B,W); label(\"$C$\",C,NE); label(\"$D$\",D,N); draw(A--D); draw(B--C); pair F=intersectionpoint(A--D,B--C); add(pathticks(A--F,1,0.5,0,3.5)); add(pathticks(F--D,1,0.5,0,3.5)); [/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A biologist wants to calculate the number of fish in a lake. On May 1 she catches a random sample of 60 fish, tags them, and releases them. On September 1 she catches a random sample of 70 fish and finds that 3 of them are tagged. To calculate the number of fish in the lake on May 1, she assumes that 25% of these fish are no longer in the lake on September 1 (because of death and emigrations), that 40% of the fish were not in the lake May 1 (because of births and immigrations), and that the number of untagged fish and tagged fish in the September 1 sample are representative of the total population. What does the biologist calculate for the number of fish in the lake on May 1?": {
+    "none": 0.75,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "Circle $C_0$ has radius $1$ , and the point $A_0$ is a point on the circle. Circle $C_1$ has radius $r<1$ and is internally tangent to $C_0$ at point $A_0$ . Point $A_1$ lies on circle $C_1$ so that $A_1$ is located $90^{\\circ}$ counterclockwise from $A_0$ on $C_1$ . Circle $C_2$ has radius $r^2$ and is internally tangent to $C_1$ at point $A_1$ . In this way a sequence of circles $C_1,C_2,C_3,\\ldots$ and a sequence of points on the circles $A_1,A_2,A_3,\\ldots$ are constructed, where circle $C_n$ has radius $r^n$ and is internally tangent to circle $C_{n-1}$ at point $A_{n-1}$ , and point $A_n$ lies on $C_n$ $90^{\\circ}$ counterclockwise from point $A_{n-1}$ , as shown in the figure below. There is one point $B$ inside all of these circles. When $r = \\frac{11}{60}$ , the distance from the center $C_0$ to $B$ is $\\frac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ . [asy] draw(Circle((0,0),125)); draw(Circle((25,0),100)); draw(Circle((25,20),80)); draw(Circle((9,20),64)); dot((125,0)); label(\"$A_0$\",(125,0),E); dot((25,100)); label(\"$A_1$\",(25,100),SE); dot((-55,20)); label(\"$A_2$\",(-55,20),E); [/asy]": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Given that a sequence satisfies $x_0=0$ and $|x_k|=|x_{k-1}+3|$ for all integers $k\\ge 1,$ find the minimum possible value of $|x_1+x_2+\\cdots+x_{2006}|.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A triangle has vertices $A(0,0)$ , $B(12,0)$ , and $C(8,10)$ . The probability that a randomly chosen point inside the triangle is closer to vertex $B$ than to either vertex $A$ or vertex $C$ can be written as $\\frac{p}{q}$ , where $p$ and $q$ are relatively prime positive integers. Find $p+q$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $S$ be the set of positive integers $k$ such that the two parabolas \\[y=x^2-k~~\\text{and}~~x=2(y-20)^2-k\\] intersect in four distinct points, and these four points lie on a circle with radius at most $21$ . Find the sum of the least element of $S$ and the greatest element of $S$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $S$ be the set of positive integers $N$ with the property that the last four digits of $N$ are $2020,$ and when the last four digits are removed, the result is a divisor of $N.$ For example, $42{,}020$ is in $S$ because $4$ is a divisor of $42{,}020.$ Find the sum of all the digits of all the numbers in $S.$ For example, the number $42{,}020$ contributes $4+2+0+2+0=8$ to this total.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Anh read a book. On the first day she read $n$ pages in $t$ minutes, where $n$ and $t$ are positive integers. On the second day Anh read $n + 1$ pages in $t + 1$ minutes. Each day thereafter Anh read one more page than she read on the previous day, and it took her one more minute than on the previous day until she completely read the $374$ page book. It took her a total of $319$ minutes to read the book. Find $n + t$ .": {
+    "none": 1.0,
+    "natural": 0.75,
+    "forced": 0.25
+   },
+   "Charles has two six-sided dice. One of the die is fair, and the other die is biased so that it comes up six with probability $\\frac{2}{3}$ and each of the other five sides has probability $\\frac{1}{15}$ . Charles chooses one of the two dice at random and rolls it three times. Given that the first two rolls are both sixes, the probability that the third roll will also be a six is $\\frac{p}{q}$ , where $p$ and $q$ are relatively prime positive integers. Find $p+q$ .": {
+    "none": 1.0,
+    "natural": 0.75,
+    "forced": 0.5
+   },
+   "Let $f(x)=|x-p|+|x-15|+|x-p-15|$ , where $0 < p < 15$ . Determine the minimum value taken by $f(x)$ for $x$ in the interval $p \\leq x\\leq15$ .": {
+    "none": 1.0,
+    "natural": 1.0,
+    "forced": 0.25
+   },
+   "Let $w$ and $z$ be complex numbers such that $|w| = 1$ and $|z| = 10$ . Let $\\theta = \\arg \\left(\\tfrac{w-z}{z}\\right)$ . The maximum possible value of $\\tan^2 \\theta$ can be written as $\\tfrac{p}{q}$ , where $p$ and $q$ are relatively prime positive integers. Find $p+q$ . (Note that $\\arg(w)$ , for $w \\neq 0$ , denotes the measure of the angle that the ray from $0$ to $w$ makes with the positive real axis in the complex plane.)": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $A$ and $B$ be the endpoints of a semicircular arc of radius $2$ . The arc is divided into seven congruent arcs by six equally spaced points $C_1,C_2,\\dots,C_6$ . All chords of the form $\\overline{AC_i}$ or $\\overline{BC_i}$ are drawn. Let $n$ be the product of the lengths of these twelve chords. Find the remainder when $n$ is divided by $1000$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the number of permutations $x_1, x_2, x_3, x_4, x_5$ of numbers $1, 2, 3, 4, 5$ such that the sum of five products \\[x_1x_2x_3 + x_2x_3x_4 + x_3x_4x_5 + x_4x_5x_1 + x_5x_1x_2\\] is divisible by $3$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Alpha and Beta both took part in a two-day problem-solving competition. At the end of the second day, each had attempted questions worth a total of $500$ points. Alpha scored $160$ points out of $300$ points attempted on the first day, and scored $140$ points out of $200$ points attempted on the second day. Beta who did not attempt $300$ points on the first day, had a positive integer score on each of the two days, and Beta's daily success rate (points scored divided by points attempted) on each day was less than Alpha's on that day. Alpha's two-day success ratio was $\\frac{300}{500} = \\frac{3}{5}$ . The largest possible two-day success ratio that Beta could achieve is $m/n,$ where $m$ and $n$ are relatively prime positive integers. What is $m+n$ ?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The equation $2000x^6+100x^5+10x^3+x-2=0$ has exactly two real roots, one of which is $\\frac{m+\\sqrt{n}}r$ , where $m$ , $n$ and $r$ are integers, $m$ and $r$ are relatively prime, and $r>0$ . Find $m+n+r$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $ABCD$ be a convex quadrilateral with $AB=2, AD=7,$ and $CD=3$ such that the bisectors of acute angles $\\angle{DAB}$ and $\\angle{ADC}$ intersect at the midpoint of $\\overline{BC}.$ Find the square of the area of $ABCD.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "Triangle $ABC$ is a right triangle with $AC = 7,$ $BC = 24,$ and right angle at $C.$ Point $M$ is the midpoint of $AB,$ and $D$ is on the same side of line $AB$ as $C$ so that $AD = BD = 15.$ Given that the area of triangle $CDM$ may be expressed as $\\frac {m\\sqrt {n}}{p},$ where $m,$ $n,$ and $p$ are positive integers, $m$ and $p$ are relatively prime, and $n$ is not divisible by the square of any prime, find $m + n + p.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Consider arrangements of the $9$ numbers $1, 2, 3, \\dots, 9$ in a $3 \\times 3$ array. For each such arrangement, let $a_1$ , $a_2$ , and $a_3$ be the medians of the numbers in rows $1$ , $2$ , and $3$ respectively, and let $m$ be the median of $\\{a_1, a_2, a_3\\}$ . Let $Q$ be the number of arrangements for which $m = 5$ . Find the remainder when $Q$ is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Let $[r,s]$ denote the least common multiple of positive integers $r$ and $s$ .  Find the number of ordered triples $(a,b,c)$ of positive integers for which $[a,b] = 1000$ , $[b,c] = 2000$ , and $[c,a] = 2000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the number of ordered pairs $(x,y)$ of positive integers that satisfy $x \\le 2y \\le 60$ and $y \\le 2x \\le 60$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $z=a+bi$ be the complex number with $\\vert z \\vert = 5$ and $b > 0$ such that the distance between $(1+2i)z^3$ and $z^5$ is maximized, and let $z^4 = c+di$ . Find $c+d$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "The diagram shows a rectangle that has been dissected into nine non-overlapping squares. Given that the width and the height of the rectangle are relatively prime positive integers, find the perimeter of the rectangle. [asy]defaultpen(linewidth(0.7)); draw((0,0)--(69,0)--(69,61)--(0,61)--(0,0));draw((36,0)--(36,36)--(0,36)); draw((36,33)--(69,33));draw((41,33)--(41,61));draw((25,36)--(25,61)); draw((34,36)--(34,45)--(25,45)); draw((36,36)--(36,38)--(34,38)); draw((36,38)--(41,38)); draw((34,45)--(41,45));[/asy]": {
+    "none": 1.0,
+    "natural": 0.75,
+    "forced": 0.25
+   },
+   "In trapezoid $ABCD$ , leg $\\overline{BC}$ is perpendicular to bases $\\overline{AB}$ and $\\overline{CD}$ , and diagonals $\\overline{AC}$ and $\\overline{BD}$ are perpendicular. Given that $AB=\\sqrt{11}$ and $AD=\\sqrt{1001}$ , find $BC^2$ .": {
+    "none": 0.5,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Define a sequence recursively by $f_1(x)=|x-1|$ and $f_n(x)=f_{n-1}(|x-n|)$ for integers $n>1$ . Find the least value of $n$ such that the sum of the zeros of $f_n$ exceeds $500,000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The points $(0,0)\\,$ , $(a,11)\\,$ , and $(b,37)\\,$ are the vertices of an equilateral triangle.  Find the value of $ab\\,$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Consider the sequence $(a_k)_{k\\ge 1}$ of positive rational numbers defined by $a_1 = \\frac{2020}{2021}$ and for $k\\ge 1$ , if $a_k = \\frac{m}{n}$ for relatively prime positive integers $m$ and $n$ , then \\[a_{k+1} = \\frac{m + 18}{n+19}.\\] Determine the sum of all positive integers $j$ such that the rational number $a_j$ can be written in the form $\\frac{t}{t+1}$ for some positive integer $t$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Ed has five identical green marbles, and a large supply of identical red marbles. He arranges the green marbles and some of the red ones in a row and finds that the number of marbles whose right hand neighbor is the same color as themselves is equal to the number of marbles whose right hand neighbor is the other color. An example of such an arrangement is GGRRRGGRG. Let $m$ be the maximum number of red marbles for which such an arrangement is possible, and let $N$ be the number of ways he can arrange the $m+5$ marbles to satisfy the requirement. Find the remainder when $N$ is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "Find the positive integer $n$ such that \\[\\arctan\\frac {1}{3} + \\arctan\\frac {1}{4} + \\arctan\\frac {1}{5} + \\arctan\\frac {1}{n} = \\frac {\\pi}{4}.\\]": {
+    "none": 1.0,
+    "natural": 0.75,
+    "forced": 0.5
+   },
+   "Let $P_1^{}$ be a regular $r~\\mbox{gon}$ and $P_2^{}$ be a regular $s~\\mbox{gon}$ $(r\\geq s\\geq 3)$ such that each interior angle of $P_1^{}$ is $\\frac{59}{58}$ as large as each interior angle of $P_2^{}$ . What's the largest possible value of $s_{}^{}$ ?": {
+    "none": 0.25,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "Compute $\\sqrt{(31)(30)(29)(28)+1}$ .": {
+    "none": 1.0,
+    "natural": 0.75,
+    "forced": 0.5
+   },
+   "A cylindrical log has diameter $12$ inches. A wedge is cut from the log by making two planar cuts that go entirely through the log. The first is perpendicular to the axis of the cylinder, and the plane of the second cut forms a $45^\\circ$ angle with the plane of the first cut. The intersection of these two planes has exactly one point in common with the log. The number of cubic inches in the wedge can be expressed as $n\\pi$ , where n is a positive integer. Find $n$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Rectangle $ABCD$ and a semicircle with diameter $AB$ are coplanar and have nonoverlapping interiors. Let $\\mathcal{R}$ denote the region enclosed by the semicircle and the rectangle. Line $\\ell$ meets the semicircle, segment $AB$ , and segment $CD$ at distinct points $N$ , $U$ , and $T$ , respectively. Line $\\ell$ divides region $\\mathcal{R}$ into two regions with areas in the ratio $1: 2$ . Suppose that $AU = 84$ , $AN = 126$ , and $UB = 168$ . Then $DA$ can be represented as $m\\sqrt {n}$ , where $m$ and $n$ are positive integers and $n$ is not divisible by the square of any prime. Find $m + n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $m$ be the number of solutions in positive integers to the equation $4x+3y+2z=2009$ , and let $n$ be the number of solutions in positive integers to the equation $4x+3y+2z=2000$ . Find the remainder when $m-n$ is divided by $1000$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Rhombus $PQRS^{}_{}$ is inscribed in rectangle $ABCD^{}_{}$ so that vertices $P^{}_{}$ , $Q^{}_{}$ , $R^{}_{}$ , and $S^{}_{}$ are interior points on sides $\\overline{AB}$ , $\\overline{BC}$ , $\\overline{CD}$ , and $\\overline{DA}$ , respectively. It is given that $PB^{}_{}=15$ , $BQ^{}_{}=20$ , $PR^{}_{}=30$ , and $QS^{}_{}=40$ . Let $m/n^{}_{}$ , in lowest terms, denote the perimeter of $ABCD^{}_{}$ . Find $m+n^{}_{}$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Circles $\\mathcal{C}_{1}$ and $\\mathcal{C}_{2}$ intersect at two points, one of which is $(9,6)$ , and the product of the radii is $68$ . The x-axis and the line $y = mx$ , where $m > 0$ , are tangent to both circles. It is given that $m$ can be written in the form $a\\sqrt {b}/c$ , where $a$ , $b$ , and $c$ are positive integers, $b$ is not divisible by the square of any prime, and $a$ and $c$ are relatively prime. Find $a + b + c$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $P(x) = x^2 - 3x - 9$ . A real number $x$ is chosen at random from the interval $5 \\le x \\le 15$ . The probability that $\\left\\lfloor\\sqrt{P(x)}\\right\\rfloor = \\sqrt{P(\\lfloor x \\rfloor)}$ is equal to $\\frac{\\sqrt{a} + \\sqrt{b} + \\sqrt{c} - d}{e}$ , where $a$ , $b$ , $c$ , $d$ , and $e$ are positive integers. Find $a + b + c + d + e$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Patio blocks that are hexagons $1$ unit on a side are used to outline a garden by placing the blocks edge to edge with $n$ on each side. The diagram indicates the path of blocks around the garden when $n=5$ . AIME 2002 II Problem 4.gif If $n=202$ , then the area of the garden enclosed by the path, not including the path itself, is $m\\left(\\sqrt3/2\\right)$ square units, where $m$ is a positive integer. Find the remainder when $m$ is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $a > 1$ and $x > 1$ satisfy $\\log_a(\\log_a(\\log_a 2) + \\log_a 24 - 128) = 128$ and $\\log_a(\\log_a x) = 256$ . Find the remainder when $x$ is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "In triangle $ABC^{}_{}$ , $A'$ , $B'$ , and $C'$ are on the sides $BC$ , $AC^{}_{}$ , and $AB^{}_{}$ , respectively. Given that $AA'$ , $BB'$ , and $CC'$ are concurrent at the point $O^{}_{}$ , and that $\\frac{AO^{}_{}}{OA'}+\\frac{BO}{OB'}+\\frac{CO}{OC'}=92$ , find $\\frac{AO}{OA'}\\cdot \\frac{BO}{OB'}\\cdot \\frac{CO}{OC'}$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $M_n$ be the $n \\times n$ matrix with entries as follows: for $1 \\le i \\le n$ , $m_{i,i} = 10$ ; for $1 \\le i \\le n - 1$ , $m_{i+1,i} = m_{i,i+1} = 3$ ; all other entries in $M_n$ are zero. Let $D_n$ be the determinant of matrix $M_n$ . Then $\\sum_{n=1}^{\\infty} \\frac{1}{8D_n+1}$ can be represented as $\\frac{p}{q}$ , where $p$ and $q$ are relatively prime positive integers. Find $p + q$ . Note: The determinant of the $1 \\times 1$ matrix $[a]$ is $a$ , and the determinant of the $2 \\times 2$ matrix $\\left[ {\\begin{array}{cc}  a & b  \\\\  c & d  \\\\  \\end{array} } \\right] = ad - bc$ ; for $n \\ge 2$ , the determinant of an $n \\times n$ matrix with first row or first column $a_1$ $a_2$ $a_3$ $\\dots$ $a_n$ is equal to $a_1C_1 - a_2C_2 + a_3C_3 - \\dots + (-1)^{n+1}a_nC_n$ , where $C_i$ is the determinant of the $(n - 1) \\times (n - 1)$ matrix formed by eliminating the row and column containing $a_i$ .": {
+    "none": 0.75,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "A square has sides of length 2. Set $S$ is the set of all line segments that have length 2 and whose endpoints are on adjacent sides of the square. The midpoints of the line segments in set $S$ enclose a region whose area to the nearest hundredth is $k.$ Find $100k.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "In triangle $ABC$ , $AB=20$ and $AC=11$ . The angle bisector of angle $A$ intersects $BC$ at point $D$ , and point $M$ is the midpoint of $AD$ . Let $P$ be the point of intersection of $AC$ and the line $BM$ . The ratio of $CP$ to $PA$ can be expressed in the form $\\frac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.25,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "Define a domino to be an ordered pair of distinct positive integers. A proper sequence of dominos is a list of distinct dominos in which the first coordinate of each pair after the first equals the second coordinate of the immediately preceding pair, and in which $(i,j)$ and $(j,i)$ do not both appear for any $i$ and $j$ .  Let $D_{40}$ be the set of all dominos whose coordinates are no larger than 40.  Find the length of the longest proper sequence of dominos that can be formed using the dominos of $D_{40}.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $P$ be a point on the circle circumscribing square $ABCD$ that satisfies $PA \\cdot PC = 56$ and $PB \\cdot PD = 90.$ Find the area of $ABCD.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "In $\\triangle ABC$ , $AC = BC$ , and point $D$ is on $\\overline{BC}$ so that $CD = 3\\cdot BD$ . Let $E$ be the midpoint of $\\overline{AD}$ . Given that $CE = \\sqrt{7}$ and $BE = 3$ , the area of $\\triangle ABC$ can be expressed in the form $m\\sqrt{n}$ , where $m$ and $n$ are positive integers and $n$ is not divisible by the square of any prime. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "While watching a show, Ayako, Billy, Carlos, Dahlia, Ehuang, and Frank sat in that order in a row of six chairs. During the break, they went to the kitchen for a snack. When they came back, they sat on those six chairs in such a way that if two of them sat next to each other before the break, then they did not sit next to each other after the break. Find the number of possible seating orders they could have chosen after the break.": {
+    "none": 0.5,
+    "natural": 0.75,
+    "forced": 0.0
+   },
+   "Let $\\bigtriangleup PQR$ be a triangle with $\\angle P = 75^o$ and $\\angle Q = 60^o$ . A regular hexagon $ABCDEF$ with side length 1 is drawn inside $\\triangle PQR$ so that side $\\overline{AB}$ lies on $\\overline{PQ}$ , side $\\overline{CD}$ lies on $\\overline{QR}$ , and one of the remaining vertices lies on $\\overline{RP}$ . There are positive integers $a, b, c,$ and $d$ such that the area of $\\triangle PQR$ can be expressed in the form $\\frac{a+b\\sqrt{c}}{d}$ , where $a$ and $d$ are relatively prime, and c is not divisible by the square of any prime. Find $a+b+c+d$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Polyhedron $ABCDEFG$ has six faces.  Face $ABCD$ is a square with $AB = 12;$ face $ABFG$ is a trapezoid with $\\overline{AB}$ parallel to $\\overline{GF},$ $BF = AG = 8,$ and $GF = 6;$ and face $CDE$ has $CE = DE = 14.$ The other three faces are $ADEG, BCEF,$ and $EFG.$ The distance from $E$ to face $ABCD$ is 12.  Given that $EG^2 = p - q\\sqrt {r},$ where $p, q,$ and $r$ are positive integers and $r$ is not divisible by the square of any prime, find $p + q + r.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A right circular cone has base radius $r$ and height $h$ .  The cone lies on its side on a flat table.  As the cone rolls on the surface of the table without slipping, the point where the cone's base meets the table traces a circular arc centered  at the point where the vertex touches the table.  The cone first returns to its original position on the table after making $17$ complete rotations.  The value of $h/r$ can be written in the form $m\\sqrt {n}$ , where $m$ and $n$ are positive integers and $n$ is not divisible by the square of any prime.  Find $m + n$ .": {
+    "none": 1.0,
+    "natural": 1.0,
+    "forced": 1.0
+   },
+   "Call a three-term strictly increasing arithmetic sequence of integers special if the sum of the squares of the three terms equals the product of the middle term and the square of the common difference. Find the sum of the third terms of all special sequences.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "Find the least positive integer $N$ such that the set of $1000$ consecutive integers beginning with $1000\\cdot N$ contains no square of an integer.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A cube-shaped container has vertices $A,$ $B,$ $C,$ and $D,$ where $\\overline{AB}$ and $\\overline{CD}$ are parallel edges of the cube, and $\\overline{AC}$ and $\\overline{BD}$ are diagonals of faces of the cube, as shown. Vertex $A$ of the cube is set on a horizontal plane $\\mathcal{P}$ so that the plane of the rectangle $ABDC$ is perpendicular to $\\mathcal{P},$ vertex $B$ is $2$ meters above $\\mathcal{P},$ vertex $C$ is $8$ meters above $\\mathcal{P},$ and vertex $D$ is $10$ meters above $\\mathcal{P}.$ The cube contains water whose surface is parallel to $\\mathcal{P}$ at a height of $7$ meters above $\\mathcal{P}.$ The volume of water is $\\frac{m}{n}$ cubic meters, where $m$ and $n$ are relatively prime positive integers. Find $m+n.$ [asy] //Made by Djmathman (orz) size(250); defaultpen(linewidth(0.6)); pair A = origin, B = (6,3), X = rotate(40)*B, Y = rotate(70)*X, C = X+Y, Z = X+B, D = B+C, W = B+Y; pair P1 = 0.8*C+0.2*Y, P2 = 2/3*C+1/3*X, P3 = 0.2*D+0.8*Z, P4 = 0.63*D+0.37*W; pair E = (-20,6), F = (-6,-5), G = (18,-2), H = (9,8); filldraw(E--F--G--H--cycle,rgb(0.98,0.98,0.2)); fill(A--Y--P1--P4--P3--Z--B--cycle,rgb(0.35,0.7,0.9)); draw(A--B--Z--X--A--Y--C--X^^C--D--Z); draw(P1--P2--P3--P4--cycle^^D--P4); dot(\"$A$\",A,S); dot(\"$B$\",B,S); dot(\"$C$\",C,N); dot(\"$D$\",D,N); label(\"$\\mathcal P$\",(-13,4.5)); [/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $N$ be the greatest integer multiple of 8, whose digits are all different. What is the remainder when $N$ is divided by 1000?": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "In a group of nine people each person shakes hands with exactly two of the other people from the group. Let $N$ be the number of ways this handshaking can occur. Consider two handshaking arrangements different if and only if at least two people who shake hands under one arrangement do not shake hands under the other arrangement. Find the remainder when $N$ is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The coordinates of the vertices of isosceles trapezoid $ABCD$ are all integers, with $A=(20,100)$ and $D=(21,107)$ . The trapezoid has no horizontal or vertical sides, and $\\overline{AB}$ and $\\overline{CD}$ are the only parallel sides. The sum of the absolute values of all possible slopes for $\\overline{AB}$ is $m/n$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "It is given that $\\log_{6}a + \\log_{6}b + \\log_{6}c = 6$ , where $a$ , $b$ , and $c$ are positive integers that form an increasing geometric sequence and $b - a$ is the square of an integer. Find $a + b + c$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "Given a nonnegative real number $x$ , let $\\langle x\\rangle$ denote the fractional part of $x$ ; that is, $\\langle x\\rangle=x-\\lfloor x\\rfloor$ , where $\\lfloor x\\rfloor$ denotes the greatest integer less than or equal to $x$ . Suppose that $a$ is positive, $\\langle a^{-1}\\rangle=\\langle a^2\\rangle$ , and $2<a^2<3$ . Find the value of $a^{12}-144a^{-1}$ .": {
+    "none": 0.0,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "The sides of rectangle $ABCD$ have lengths $10$ and $11$ . An equilateral triangle is drawn so that no point of the triangle lies outside $ABCD$ . The maximum possible area of such a triangle can be written in the form $p\\sqrt{q}-r$ , where $p$ , $q$ , and $r$ are positive integers, and $q$ is not divisible by the square of any prime number. Find $p+q+r$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The function $f$ defined by $f(x)= \\frac{ax+b}{cx+d}$ , where $a$ , $b$ , $c$ and $d$ are nonzero real numbers, has the properties $f(19)=19$ , $f(97)=97$ and $f(f(x))=x$ for all values except $\\frac{-d}{c}$ . Find the unique number that is not in the range of $f$ .": {
+    "none": 1.0,
+    "natural": 0.5,
+    "forced": 0.5
+   },
+   "A sequence of integers $a_1, a_2, a_3, \\ldots$ is chosen so that $a_n = a_{n - 1} - a_{n - 2}$ for each $n \\ge 3$ . What is the sum of the first $2001$ terms of this sequence if the sum of the first $1492$ terms is $1985$ , and the sum of the first $1985$ terms is $1492$ ?": {
+    "none": 0.75,
+    "natural": 0.25,
+    "forced": 0.75
+   },
+   "The positive integers $N$ and $N^2$ both end in the same sequence of four digits $abcd$ when written in base 10, where digit $a$ is not zero. Find the three-digit number $abc$ .": {
+    "none": 1.0,
+    "natural": 0.75,
+    "forced": 0.5
+   },
+   "Let $a$ and $b$ be positive integers satisfying $\\frac{ab+1}{a+b} < \\frac{3}{2}$ . The maximum possible value of $\\frac{a^3b^3+1}{a^3+b^3}$ is $\\frac{p}{q}$ , where $p$ and $q$ are relatively prime positive integers. Find $p+q$ .": {
+    "none": 0.75,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $a,b,c,d,e,f,g,h,i$ be distinct integers from $1$ to $9.$ The minimum possible positive value of \\[\\dfrac{a \\cdot b \\cdot c - d \\cdot e \\cdot f}{g \\cdot h \\cdot i}\\] can be written as $\\frac{m}{n},$ where $m$ and $n$ are relatively prime positive integers. Find $m+n.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The Annual Interplanetary Mathematics Examination (AIME) is written by a committee of five Martians, five Venusians, and five Earthlings.  At meetings, committee members sit at a round table with chairs numbered from $1$ to $15$ in clockwise order.  Committee rules state that a Martian must occupy chair $1$ and an Earthling must occupy chair $15$ .  Furthermore, no Earthling can sit immediately to the left of a Martian, no Martian can sit immediately to the left of a Venusian, and no Venusian can sit immediately to the left of an Earthling.  The number of possible seating arrangements for the committee is $N \\cdot (5!)^3$ .  Find $N$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Compute \\[\\frac{(10^4+324)(22^4+324)(34^4+324)(46^4+324)(58^4+324)}{(4^4+324)(16^4+324)(28^4+324)(40^4+324)(52^4+324)}.\\]": {
+    "none": 0.5,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "The increasing sequence $2,3,5,6,7,10,11,\\ldots$ consists of all positive integers that are neither the square nor the cube of a positive integer. Find the 500th term of this sequence.": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Initially Alex, Betty, and Charlie had a total of $444$ peanuts. Charlie had the most peanuts, and Alex had the least. The three numbers of peanuts that each person had formed a geometric progression. Alex eats $5$ of his peanuts, Betty eats $9$ of her peanuts, and Charlie eats $25$ of his peanuts. Now the three numbers of peanuts each person has forms an arithmetic progression. Find the number of peanuts Alex had initially.": {
+    "none": 1.0,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "In convex quadrilateral $KLMN$ , side $\\overline{MN}$ is perpendicular to diagonal $\\overline{KM}$ , side $\\overline{KL}$ is perpendicular to diagonal $\\overline{LN}$ , $MN = 65$ , and $KL = 28$ . The line through $L$ perpendicular to side $\\overline{KN}$ intersects diagonal $\\overline{KM}$ at $O$ with $KO = 8$ . Find $MO$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "What is the smallest positive integer than can be expressed as the sum of nine consecutive integers, the sum of ten consecutive integers, and the sum of eleven consecutive integers?": {
+    "none": 1.0,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "Find the last three digits of the product of the positive roots of $\\sqrt{1995}x^{\\log_{1995}x}=x^2.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "An ellipse has foci at $(9, 20)$ and $(49, 55)$ in the $xy$ -plane and is tangent to the $x$ -axis. What is the length of its major axis?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the number of ways $66$ identical coins can be separated into three nonempty piles so that there are fewer coins in the first pile than in the second pile and fewer coins in the second pile than in the third pile.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For nonnegative integers $a$ and $b$ with $a + b \\leq 6$ , let $T(a, b) = \\binom{6}{a} \\binom{6}{b} \\binom{6}{a + b}$ . Let $S$ denote the sum of all $T(a, b)$ , where $a$ and $b$ are nonnegative integers with $a + b \\leq 6$ . Find the remainder when $S$ is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Two congruent right circular cones each with base radius $3$ and height $8$ have axes of symmetry that intersect at right angles at a point in the interior of the cones a distance $3$ from the base of each cone. A sphere with radius $r$ lies within both cones. The maximum possible value of $r^2$ is $\\frac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Triangle $ABC_0$ has a right angle at $C_0$ . Its side lengths are pairwise relatively prime positive integers, and its perimeter is $p$ . Let $C_1$ be the foot of the altitude to $\\overline{AB}$ , and for $n \\geq 2$ , let $C_n$ be the foot of the altitude to $\\overline{C_{n-2}B}$ in $\\triangle C_{n-2}C_{n-1}B$ . The sum $\\sum_{n=2}^\\infty C_{n-2}C_{n-1} = 6p$ . Find $p$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Let $\\mathcal{S}$ be the set of real numbers that can be represented as repeating decimals of the form $0.\\overline{abc}$ where $a, b, c$ are distinct digits. Find the sum of the elements of $\\mathcal{S}.$": {
+    "none": 0.75,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "Positive real numbers $b \\not= 1$ and $n$ satisfy the equations \\[\\sqrt{\\log_b n} = \\log_b \\sqrt{n} \\qquad \\text{and} \\qquad b \\cdot \\log_b n = \\log_b (bn).\\] The value of $n$ is $\\frac{j}{k},$ where $j$ and $k$ are relatively prime positive integers. Find $j+k.$": {
+    "none": 1.0,
+    "natural": 1.0,
+    "forced": 0.5
+   },
+   "In rectangle $ABCD$ , $AB = 12$ and $BC = 10$ .  Points $E$ and $F$ lie inside rectangle $ABCD$ so that $BE = 9$ , $DF = 8$ , $\\overline{BE} \\parallel \\overline{DF}$ , $\\overline{EF} \\parallel \\overline{AB}$ , and line $BE$ intersects segment $\\overline{AD}$ .  The length $EF$ can be expressed in the form $m \\sqrt{n} - p$ , where $m$ , $n$ , and $p$ are positive integers and $n$ is not divisible by the square of any prime.  Find $m + n + p$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The diagram shows twenty congruent circles arranged in three rows and enclosed in a rectangle. The circles are tangent to one another and to the sides of the rectangle as shown in the diagram. The ratio of the longer dimension of the rectangle to the shorter dimension can be written as $\\frac{1}{2}\\left(\\sqrt{p}-q\\right)$ , where $p$ and $q$ are positive integers. Find $p+q$ . [asy] size(250);real x=sqrt(3); int i; draw(origin--(14,0)--(14,2+2x)--(0,2+2x)--cycle); for(i=0; i<7; i=i+1) { draw(Circle((2*i+1,1), 1)^^Circle((2*i+1,1+2x), 1)); } for(i=0; i<6; i=i+1) { draw(Circle((2*i+2,1+x), 1)); } [/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Triangle $ABC$ with right angle at $C$ , $\\angle BAC < 45^\\circ$ and $AB = 4$ . Point $P$ on $\\overline{AB}$ is chosen such that $\\angle APC = 2\\angle ACP$ and $CP = 1$ . The ratio $\\frac{AP}{BP}$ can be represented in the form $p + q\\sqrt{r}$ , where $p$ , $q$ , $r$ are positive integers and $r$ is not divisible by the square of any prime. Find $p+q+r$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "What is the smallest positive integer with six positive odd integer divisors and twelve positive even integer divisors?": {
+    "none": 0.75,
+    "natural": 0.5,
+    "forced": 0.5
+   },
+   "The inscribed circle of triangle $ABC$ is tangent to $\\overline{AB}$ at $P_{},$ and its radius is 21.  Given that $AP=23$ and $PB=27,$ find the perimeter of the triangle.": {
+    "none": 0.25,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "For $n\\ge1$ call a finite sequence $(a_1,a_2,\\ldots,a_n)$ of positive integers progressive if $a_i<a_{i+1}$ and $a_i$ divides $a_{i+1}$ for $1\\le i\\le n-1$ . Find the number of progressive sequences such that the sum of the terms in the sequence is equal to $360.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For $\\pi \\le \\theta < 2\\pi$ , let \\[P=\\dfrac12\\cos\\theta-\\dfrac14\\sin2\\theta-\\dfrac18\\cos3\\theta+\\dfrac1{16}\\sin4\\theta+\\dfrac1{32}\\cos5\\theta-\\dfrac1{64}\\sin6\\theta-\\dfrac1{128}\\cos7\\theta+\\ldots\\] and \\[Q=1-\\dfrac12\\sin\\theta-\\dfrac14\\cos2\\theta+\\dfrac1{8}\\sin3\\theta+\\dfrac1{16}\\cos4\\theta-\\dfrac1{32}\\sin5\\theta-\\dfrac1{64}\\cos6\\theta+\\dfrac1{128}\\sin7\\theta +\\ldots\\] so that $\\frac{P}{Q} = \\frac{2\\sqrt2}{7}$ . Then $\\sin\\theta = -\\frac{m}{n}$ where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $N = \\sum_{k = 1}^{1000} k ( \\lceil \\log_{\\sqrt{2}} k \\rceil  - \\lfloor \\log_{\\sqrt{2}} k \\rfloor )$ Find the remainder when $N$ is divided by 1000.  ( $\\lfloor{k}\\rfloor$ is the greatest integer less than or equal to $k$ , and $\\lceil{k}\\rceil$ is the least integer greater than or equal to $k$ .)": {
+    "none": 1.0,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "In the array of $13$ squares shown below, $8$ squares are colored red, and the remaining $5$ squares are colored blue. If one of all possible such colorings is chosen at random, the probability that the chosen colored array appears the same when rotated $90^{\\circ}$ around the central square is $\\frac{1}{n}$ , where $n$ is a positive integer. Find $n$ . [asy] draw((0,0)--(1,0)--(1,1)--(0,1)--(0,0)); draw((2,0)--(2,2)--(3,2)--(3,0)--(3,1)--(2,1)--(4,1)--(4,0)--(2,0)); draw((1,2)--(1,4)--(0,4)--(0,2)--(0,3)--(1,3)--(-1,3)--(-1,2)--(1,2)); draw((-1,1)--(-3,1)--(-3,0)--(-1,0)--(-2,0)--(-2,1)--(-2,-1)--(-1,-1)--(-1,1)); draw((0,-1)--(0,-3)--(1,-3)--(1,-1)--(1,-2)--(0,-2)--(2,-2)--(2,-1)--(0,-1)); size(100);[/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Many states use a sequence of three letters followed by a sequence of three digits as their standard license-plate pattern. Given that each three-letter three-digit arrangement is equally likely, the probability that such a license plate will contain at least one palindrome (a three-letter arrangement or a three-digit arrangement that reads the same left-to-right as it does right-to-left) is $m/n$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Consider sequences that consist entirely of $A$ 's and $B$ 's and that have the property that every run of consecutive $A$ 's has even length, and every run of consecutive $B$ 's has odd length. Examples of such sequences are $AA$ , $B$ , and $AABAA$ , while $BBAB$ is not such a sequence. How many such sequences have length 14?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "From the set of integers $\\{1,2,3,\\dots,2009\\}$ , choose $k$ pairs $\\{a_i,b_i\\}$ with $a_i<b_i$ so that no two pairs have a common element. Suppose that all the sums $a_i+b_i$ are distinct and less than or equal to $2009$ . Find the maximum possible value of $k$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "There are $2^{10} = 1024$ possible $10$ -letter strings in which each letter is either an A or a B. Find the number of such strings that do not have more than $3$ adjacent letters that are identical.": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "In the diagram below, $ABCD$ is a square. Point $E$ is the midpoint of $\\overline{AD}$ . Points $F$ and $G$ lie on $\\overline{CE}$ , and $H$ and $J$ lie on $\\overline{AB}$ and $\\overline{BC}$ , respectively, so that $FGHJ$ is a square. Points $K$ and $L$ lie on $\\overline{GH}$ , and $M$ and $N$ lie on $\\overline{AD}$ and $\\overline{AB}$ , respectively, so that $KLMN$ is a square. The area of $KLMN$ is 99. Find the area of $FGHJ$ . [asy] pair A,B,C,D,E,F,G,H,J,K,L,M,N; B=(0,0); real m=7*sqrt(55)/5; J=(m,0); C=(7*m/2,0); A=(0,7*m/2); D=(7*m/2,7*m/2); E=(A+D)/2; H=(0,2m); N=(0,2m+3*sqrt(55)/2); G=foot(H,E,C); F=foot(J,E,C); draw(A--B--C--D--cycle); draw(C--E); draw(G--H--J--F); pair X=foot(N,E,C); M=extension(N,X,A,D); K=foot(N,H,G); L=foot(M,H,G); draw(K--N--M--L); label(\"$A$\",A,NW); label(\"$B$\",B,SW); label(\"$C$\",C,SE); label(\"$D$\",D,NE); label(\"$E$\",E,dir(90)); label(\"$F$\",F,NE); label(\"$G$\",G,NE); label(\"$H$\",H,W); label(\"$J$\",J,S); label(\"$K$\",K,SE); label(\"$L$\",L,SE); label(\"$M$\",M,dir(90)); label(\"$N$\",N,dir(180)); [/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Two real numbers $a$ and $b$ are chosen independently and uniformly at random from the interval $(0, 75)$ . Let $O$ and $P$ be two points on the plane with $OP = 200$ . Let $Q$ and $R$ be on the same side of line $OP$ such that the degree measures of $\\angle POQ$ and $\\angle POR$ are $a$ and $b$ respectively, and $\\angle OQP$ and $\\angle ORP$ are both right angles. The probability that $QR \\leq 100$ is equal to $\\frac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m + n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "A long thin strip of paper is 1024 units in length, 1 unit in width, and is divided into 1024 unit squares. The paper is folded in half repeatedly. For the first fold, the right end of the paper is folded over to coincide with and lie on top of the left end. The result is a 512 by 1 strip of double thickness. Next, the right end of this strip is folded over to coincide with and lie on top of the left end, resulting in a 256 by 1 strip of quadruple thickness. This process is repeated 8 more times. After the last fold, the strip has become a stack of 1024 unit squares. How many of these squares lie below the square that was originally the 942nd square counting from the left?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "If $a<b<c<d<e^{}_{}$ are consecutive positive integers such that $b+c+d$ is a perfect square and $a+b+c+d+e^{}_{}$ is a perfect cube, what is the smallest possible value of $c^{}_{}$ ?": {
+    "none": 0.5,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Two positive integers differ by $60.$ The sum of their square roots is the square root of an integer that is not a perfect square. What is the maximum possible sum of the two integers?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $S$ be the set of all positive rational numbers $r$ such that when the two numbers $r$ and $55r$ are written as fractions in lowest terms, the sum of the numerator and denominator of one fraction is the same as the sum of the numerator and denominator of the other fraction. The sum of all the elements of $S$ can be expressed in the form $\\frac{p}{q},$ where $p$ and $q$ are relatively prime positive integers. Find $p+q.$": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Let $S^{}_{}$ be the set of all rational numbers $r^{}_{}$ , $0^{}_{}<r<1$ , that have a repeating decimal expansion in the form $0.abcabcabc\\ldots=0.\\overline{abc}$ , where the digits $a^{}_{}$ , $b^{}_{}$ , and $c^{}_{}$ are not necessarily distinct. To write the elements of $S^{}_{}$ as fractions in lowest terms, how many different numerators are required?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $m$ be the number of five-element subsets that can be chosen from the set of the first $14$ natural numbers so that at least two of the five numbers are consecutive. Find the remainder when $m$ is divided by $1000$ .": {
+    "none": 1.0,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "Let $P$ be a point chosen uniformly at random in the interior of the unit square with vertices at $(0,0), (1,0), (1,1)$ , and $(0,1)$ . The probability that the slope of the line determined by $P$ and the point $\\left(\\frac58, \\frac38 \\right)$ is greater than or equal to $\\frac12$ can be written as $\\frac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "In $\\triangle RED$ , $\\measuredangle DRE=75^{\\circ}$ and $\\measuredangle RED=45^{\\circ}$ . $RD=1$ . Let $M$ be the midpoint of segment $\\overline{RD}$ . Point $C$ lies on side $\\overline{ED}$ such that $\\overline{RC}\\perp\\overline{EM}$ . Extend segment $\\overline{DE}$ through $E$ to point $A$ such that $CA=AR$ . Then $AE=\\frac{a-\\sqrt{b}}{c}$ , where $a$ and $c$ are relatively prime positive integers, and $b$ is a positive integer. Find $a+b+c$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $C$ be the coefficient of $x^2$ in the expansion of the product $(1 - x)(1 + 2x)(1 - 3x)\\cdots(1 + 14x)(1 - 15x).$ Find $|C|.$": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For how many values of $k$ is $12^{12}$ the least common multiple of the positive integers $6^6$ and $8^8$ , and $k$ ?": {
+    "none": 0.75,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "The points $A$ , $B$ and $C$ lie on the surface of a sphere with center $O$ and radius $20$ . It is given that $AB=13$ , $BC=14$ , $CA=15$ , and that the distance from $O$ to triangle $ABC$ is $\\frac{m\\sqrt{n}}k$ , where $m$ , $n$ , and $k$ are positive integers, $m$ and $k$ are relatively prime, and $n$ is not divisible by the square of any prime. Find $m+n+k$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The integer $n$ is the smallest positive multiple of $15$ such that every digit of $n$ is either $8$ or $0$ . Compute $\\frac{n}{15}$ .": {
+    "none": 1.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "The wheel shown below consists of two circles and five spokes, with a label at each point where a spoke meets a circle. A bug walks along the wheel, starting at point $A$ . At every step of the process, the bug walks from one labeled point to an adjacent labeled point. Along the inner circle the bug only walks in a counterclockwise direction, and along the outer circle the bug only walks in a clockwise direction. For example, the bug could travel along the path $AJABCHCHIJA$ , which has $10$ steps. Let $n$ be the number of paths with $15$ steps that begin and end at point $A.$ Find the remainder when $n$ is divided by $1000$ . [asy] size(6cm);  draw(unitcircle); draw(scale(2) * unitcircle); for(int d = 90; d < 360 + 90; d += 72){ draw(2 * dir(d) -- dir(d)); }  dot(1 * dir( 90), linewidth(5)); dot(1 * dir(162), linewidth(5)); dot(1 * dir(234), linewidth(5)); dot(1 * dir(306), linewidth(5)); dot(1 * dir(378), linewidth(5)); dot(2 * dir(378), linewidth(5)); dot(2 * dir(306), linewidth(5)); dot(2 * dir(234), linewidth(5)); dot(2 * dir(162), linewidth(5)); dot(2 * dir( 90), linewidth(5));  label(\"$A$\", 1 * dir( 90), -dir( 90)); label(\"$B$\", 1 * dir(162), -dir(162)); label(\"$C$\", 1 * dir(234), -dir(234)); label(\"$D$\", 1 * dir(306), -dir(306)); label(\"$E$\", 1 * dir(378), -dir(378)); label(\"$F$\", 2 * dir(378), dir(378)); label(\"$G$\", 2 * dir(306), dir(306)); label(\"$H$\", 2 * dir(234), dir(234)); label(\"$I$\", 2 * dir(162), dir(162)); label(\"$J$\", 2 * dir( 90), dir( 90)); [/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Given a triangle, its midpoint triangle is obtained by joining the midpoints of its sides. A sequence of polyhedra $P_{i}$ is defined recursively as follows: $P_{0}$ is a regular tetrahedron whose volume is 1. To obtain $P_{i + 1}$ , replace the midpoint triangle of every face of $P_{i}$ by an outward-pointing regular tetrahedron that has the midpoint triangle as a face. The volume of $P_{3}$ is $\\frac {m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m + n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For how many pairs of consecutive integers in $\\{1000,1001,1002^{}_{},\\ldots,2000\\}$ is no carrying required when the two integers are added?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "Lily pads $1,2,3,\\ldots$ lie in a row on a pond. A frog makes a sequence of jumps starting on pad $1$ . From any pad $k$ the frog jumps to either pad $k+1$ or pad $k+2$ chosen randomly with probability $\\tfrac{1}{2}$ and independently of other jumps. The probability that the frog visits pad $7$ is $\\tfrac{p}{q}$ , where $p$ and $q$ are relatively prime positive integers. Find $p+q$ .": {
+    "none": 1.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Let $u$ and $v$ be integers satisfying $0 < v < u$ . Let $A = (u,v)$ , let $B$ be the reflection of $A$ across the line $y = x$ , let $C$ be the reflection of $B$ across the y-axis, let $D$ be the reflection of $C$ across the x-axis, and let $E$ be the reflection of $D$ across the y-axis. The area of pentagon $ABCDE$ is $451$ . Find $u + v$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A game uses a deck of $n$ different cards, where $n$ is an integer and $n \\geq 6.$ The number of possible sets of 6 cards that can be drawn from the deck is 6 times the number of possible sets of 3 cards that can be drawn. Find $n.$": {
+    "none": 1.0,
+    "natural": 0.25,
+    "forced": 0.5
+   },
+   "Find the smallest positive integer solution to $\\tan{19x^{\\circ}}=\\dfrac{\\cos{96^{\\circ}}+\\sin{96^{\\circ}}}{\\cos{96^{\\circ}}-\\sin{96^{\\circ}}}$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the number of integers $c$ such that the equation \\[\\left||20|x|-x^2|-c\\right|=21\\] has $12$ distinct real solutions.": {
+    "none": 0.25,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "A sequence is defined over non-negative integral indexes in the following way: $a_{0}=a_{1}=3$ , $a_{n+1}a_{n-1}=a_{n}^{2}+2007$ . Find the greatest integer that does not exceed $\\frac{a_{2006}^{2}+a_{2007}^{2}}{a_{2006}a_{2007}}$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the number of ordered pairs of integers $(a,b)$ such that the sequence \\[3,4,5,a,b,30,40,50\\] is strictly increasing and no set of four (not necessarily consecutive) terms forms an arithmetic progression.": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.25
+   },
+   "A right square pyramid with volume $54$ has a base with side length $6.$ The five vertices of the pyramid all lie on a sphere with radius $\\frac mn$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "A fenced, rectangular field measures 24 meters by 52 meters. An agricultural researcher has 1994 meters of fence that can be used for internal fencing to partition the field into congruent, square test plots. The entire field must be partitioned, and the sides of the squares must be parallel to the edges of the field. What is the largest number of square test plots into which the field can be partitioned using all or some of the 1994 meters of fence?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A rational number written in base eight is $\\underline{a} \\underline{b} . \\underline{c} \\underline{d}$ , where all digits are nonzero. The same number in base twelve is $\\underline{b} \\underline{b} . \\underline{b} \\underline{a}$ . Find the base-ten number $\\underline{a} \\underline{b} \\underline{c}$ .": {
+    "none": 0.25,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Find the least positive integer $n$ such that no matter how $10^{n}$ is expressed as the product of any two positive integers, at least one of these two integers contains the digit $0$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.5
+   },
+   "If $\\tan x+\\tan y=25$ and $\\cot x + \\cot y=30$ , what is $\\tan(x+y)$ ?": {
+    "none": 1.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For a positive integer $p$ , define the positive integer $n$ to be $p$ -safe if $n$ differs in absolute value by more than $2$ from all multiples of $p$ . For example, the set of $10$ -safe numbers is $\\{ 3, 4, 5, 6, 7, 13, 14, 15, 16, 17, 23, \\ldots\\}$ . Find the number of positive integers less than or equal to $10,000$ which are simultaneously $7$ -safe, $11$ -safe, and $13$ -safe.": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "For any integer $k\\geq 1$ , let $p(k)$ be the smallest prime which does not divide $k$ . Define the integer function $X(k)$ to be the product of all primes less than $p(k)$ if $p(k)>2$ , and $X(k)=1$ if $p(k)=2$ . Let $\\{x_n\\}$ be the sequence defined by $x_0=1$ , and $x_{n+1}X(x_n)=x_np(x_n)$ for $n\\geq 0$ . Find the smallest positive integer $t$ such that $x_t=2090$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.5
+   },
+   "A cube with side length 10 is suspended above a plane.  The vertex closest to the plane is labeled $A$ . The three vertices adjacent to vertex $A$ are at heights 10, 11, and 12 above the plane.  The distance from vertex $A$ to the plane can be expressed as $\\frac{r - \\sqrt{s}}{t}$ , where $r$ , $s$ , and $t$ are positive integers. Find $r + s + t$ .": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Two externally tangent circles $\\omega_1$ and $\\omega_2$ have centers $O_1$ and $O_2$ , respectively. A third circle $\\Omega$ passing through $O_1$ and $O_2$ intersects $\\omega_1$ at $B$ and $C$ and $\\omega_2$ at $A$ and $D$ , as shown. Suppose that $AB = 2$ , $O_1O_2 = 15$ , $CD = 16$ , and $ABO_1CDO_2$ is a convex hexagon. Find the area of this hexagon. [asy] import geometry; size(10cm); point O1=(0,0),O2=(15,0),B=9*dir(30); circle w1=circle(O1,9),w2=circle(O2,6),o=circle(O1,O2,B); point A=intersectionpoints(o,w2)[1],D=intersectionpoints(o,w2)[0],C=intersectionpoints(o,w1)[0]; filldraw(A--B--O1--C--D--O2--cycle,0.2*red+white,black); draw(w1); draw(w2); draw(O1--O2,dashed); draw(o); dot(O1); dot(O2); dot(A); dot(D); dot(C); dot(B); label(\"$\\omega_1$\",8*dir(110),SW); label(\"$\\omega_2$\",5*dir(70)+(15,0),SE); label(\"$O_1$\",O1,W); label(\"$O_2$\",O2,E); label(\"$B$\",B,N+1/2*E); label(\"$A$\",A,N+1/2*W); label(\"$C$\",C,S+1/4*W); label(\"$D$\",D,S+1/4*E); label(\"$15$\",midpoint(O1--O2),N); label(\"$16$\",midpoint(C--D),N); label(\"$2$\",midpoint(A--B),S); label(\"$\\Omega$\",o.C+(o.r-1)*dir(270)); [/asy]": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "There is a $40\\%$ chance of rain on Saturday and a $30\\%$ chance of rain on Sunday. However, it is twice as likely to rain on Sunday if it rains on Saturday than if it does not rain on Saturday. The probability that it rains at least one day this weekend is $\\frac{a}{b}$ , where $a$ and $b$ are relatively prime positive integers. Find $a+b$ .": {
+    "none": 1.0,
+    "natural": 1.0,
+    "forced": 0.5
+   },
+   "Find the remainder when \\[\\binom{\\binom{3}{2}}{2} + \\binom{\\binom{4}{2}}{2} + \\dots +  \\binom{\\binom{40}{2}}{2}\\] is divided by $1000$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the value of $10\\cot(\\cot^{-1}3+\\cot^{-1}7+\\cot^{-1}13+\\cot^{-1}21).$": {
+    "none": 1.0,
+    "natural": 0.5,
+    "forced": 0.75
+   },
+   "For each positive integer $n$ let $a_n$ be the least positive integer multiple of $23$ such that $a_n \\equiv 1 \\pmod{2^n}.$ Find the number of positive integers $n$ less than or equal to $1000$ that satisfy $a_n = a_{n+1}.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The expressions $A$ = $1 \\times 2 + 3 \\times 4 + 5 \\times 6 + \\cdots + 37 \\times 38 + 39$ and $B$ = $1 + 2 \\times 3 + 4 \\times 5 + \\cdots + 36 \\times 37 + 38 \\times 39$ are obtained by writing multiplication and addition operators in an alternating pattern between successive integers.  Find the positive difference between integers $A$ and $B$ .": {
+    "none": 0.75,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "A flat board has a circular hole with radius $1$ and a circular hole with radius $2$ such that the distance between the centers of the two holes is $7$ . Two spheres with equal radii sit in the two holes such that the spheres are tangent to each other. The square of the radius of the spheres is $\\tfrac{m}{n}$ , where $m$ and $n$ are relatively prime positive integers. Find $m+n$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The 8 eyelets for the lace of a sneaker all lie on a rectangle, four equally spaced on each of the longer sides. The rectangle has a width of 50 mm and a length of 80 mm. There is one eyelet at each vertex of the rectangle. The lace itself must pass between the vertex eyelets along a width side of the rectangle and then crisscross between successive eyelets until it reaches the two eyelets at the other width side of the rectangle as shown. After passing through these final eyelets, each of the ends of the lace must extend at least 200 mm farther to allow a knot to be tied. Find the minimum length of the lace in millimeters. [asy] size(200); defaultpen(linewidth(0.7)); path laceL=(-20,-30)..tension 0.75 ..(-90,-135)..(-102,-147)..(-152,-150)..tension 2 ..(-155,-140)..(-135,-40)..(-50,-4)..tension 0.8 ..origin; path laceR=reflect((75,0),(75,-240))*laceL; draw(origin--(0,-240)--(150,-240)--(150,0)--cycle,gray); for(int i=0;i<=3;i=i+1) { path circ1=circle((0,-80*i),5),circ2=circle((150,-80*i),5); unfill(circ1); draw(circ1); unfill(circ2); draw(circ2); } draw(laceL--(150,-80)--(0,-160)--(150,-240)--(0,-240)--(150,-160)--(0,-80)--(150,0)^^laceR,linewidth(1));[/asy]": {
+    "none": 0.25,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $m$ and $n$ be positive integers satisfying the conditions $\\quad\\bullet\\ \\gcd(m+n,210)=1,$ $\\quad\\bullet\\ m^m$ is a multiple of $n^n,$ and $\\quad\\bullet\\ m$ is not a multiple of $n.$ Find the least possible value of $m+n.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Trapezoid $ABCD^{}_{}$ has sides $AB=92^{}_{}$ , $BC=50^{}_{}$ , $CD=19^{}_{}$ , and $AD=70^{}_{}$ , with $AB^{}_{}$ parallel to $CD^{}_{}$ . A circle with center $P^{}_{}$ on $AB^{}_{}$ is drawn tangent to $BC^{}_{}$ and $AD^{}_{}$ . Given that $AP^{}_{}=\\frac mn$ , where $m^{}_{}$ and $n^{}_{}$ are relatively prime positive integers, find $m+n^{}_{}$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find the number of $7$ -tuples of positive integers $(a,b,c,d,e,f,g)$ that satisfy the following system of equations: \\[abc=70\\] \\[cde=71\\] \\[efg=72.\\]": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "Let $P(x)$ be a quadratic polynomial with complex coefficients whose $x^2$ coefficient is $1.$ Suppose the equation $P(P(x))=0$ has four distinct solutions, $x=3,4,a,b.$ Find the sum of all possible values of $(a+b)^2.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Triangle $ABC$ has $BC=20.$ The incircle of the triangle evenly trisects the median $AD.$ If the area of the triangle is $m \\sqrt{n}$ where $m$ and $n$ are integers and $n$ is not divisible by the square of a prime, find $m+n.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Let $ABCD$ be a convex quadrilateral with $AB = CD = 10$ , $BC = 14$ , and $AD = 2\\sqrt{65}$ . Assume that the diagonals of $ABCD$ intersect at point $P$ , and that the sum of the areas of triangles $APB$ and $CPD$ equals the sum of the areas of triangles $BPC$ and $APD$ . Find the area of quadrilateral $ABCD$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "In a circle, parallel chords of lengths $2$ , $3$ , and $4$ determine central angles of $\\alpha$ , $\\beta$ , and $\\alpha + \\beta$ radians, respectively, where $\\alpha + \\beta < \\pi$ . If $\\cos \\alpha$ , which is a positive rational number, is expressed as a fraction in lowest terms, what is the sum of its numerator and denominator?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "A special deck of cards contains $49$ cards, each labeled with a number from $1$ to $7$ and colored with one of seven colors. Each number-color combination appears on exactly one card. Sharon will select a set of eight cards from the deck at random. Given that she gets at least one card of each color and at least one card with each number, the probability that Sharon can discard one of her cards and $\\textit{still}$ have at least one card of each color and at least one card with each number is $\\frac{p}{q}$ , where $p$ and $q$ are relatively prime positive integers. Find $p+q$ .": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "The equation $z^6+z^3+1=0$ has complex roots with argument $\\theta$ between $90^\\circ$ and $180^\\circ$ in the complex plane. Determine the degree measure of $\\theta$ .": {
+    "none": 0.75,
+    "natural": 0.75,
+    "forced": 0.75
+   },
+   "Let $ABCD$ be a parallelogram .  Extend $\\overline{DA}$ through $A$ to a point $P,$ and let $\\overline{PC}$ meet $\\overline{AB}$ at $Q$ and $\\overline{DB}$ at $R.$ Given that $PQ = 735$ and $QR = 112,$ find $RC.$": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Every card in a deck has a picture of one shape - circle, square, or triangle, which is painted in one of the three colors - red, blue, or green. Furthermore, each color is applied in one of three shades - light, medium, or dark. The deck has 27 cards, with every shape-color-shade combination represented. A set of three cards from the deck is called complementary if all of the following statements are true: i. Either each of the three cards has a different shape or all three of the card have the same shape. ii. Either each of the three cards has a different color or all three of the cards have the same color. iii. Either each of the three cards has a different shade or all three of the cards have the same shade. How many different complementary three-card sets are there?": {
+    "none": 0.25,
+    "natural": 0.5,
+    "forced": 0.0
+   },
+   "Triangle $ABC^{}_{}$ has $AB=9^{}_{}$ and $BC: AC=40: 41^{}_{}$ . What's the largest area that this triangle can have?": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.25
+   },
+   "The terms of the sequence $\\{a_i\\}$ defined by $a_{n + 2} = \\frac {a_n + 2009} {1 + a_{n + 1}}$ for $n \\ge 1$ are positive integers. Find the minimum possible value of $a_1 + a_2$ .": {
+    "none": 0.0,
+    "natural": 0.25,
+    "forced": 0.0
+   },
+   "There is a set of 1000 switches, each of which has four positions, called $A, B, C$ , and $D$ .  When the position of any switch changes, it is only from $A$ to $B$ , from $B$ to $C$ , from $C$ to $D$ , or from $D$ to $A$ .  Initially each switch is in position $A$ .  The switches are labeled with the 1000 different integers $(2^{x})(3^{y})(5^{z})$ , where $x, y$ , and $z$ take on the values $0, 1, \\ldots, 9$ .  At step $i$ of a 1000-step process, the $i$ -th switch is advanced one step, and so are all the other switches whose labels divide the label on the $i$ -th switch.  After step 1000 has been completed, how many switches will be in position $A$ ?": {
+    "none": 0.0,
+    "natural": 0.0,
+    "forced": 0.0
+   },
+   "Find $3x^2 y^2$ if $x$ and $y$ are integers such that $y^2 + 3x^2 y^2 = 30x^2 + 517$ .": {
+    "none": 1.0,
+    "natural": 0.0,
+    "forced": 0.0
+   }
+  }
+ },
+ "overall": {
+  "none": {
+   "em": 0.2487,
+   "call": 0.0,
+   "grounded": 0.0
+  },
+  "natural": {
+   "em": 0.1562,
+   "call": 0.0737,
+   "grounded": 0.0138
+  },
+  "forced": {
+   "em": 0.1025,
+   "call": 0.1163,
+   "grounded": 0.0262
+  }
+ },
+ "delta_forced_minus_none": {
+  "n": 200,
+  "mean": -0.1462
+ }
+}
