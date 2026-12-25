@@ -13,6 +13,20 @@
   2. **多教师离线蒸馏（A3，3089 ep）** 把代价补回来并让工具在 GSM 上有益：**gsm500 72.0**（`calls≥1` EM 75.2 > `calls=0` 70.7）、**l13 75.5**、**l45 62.5**、mid 91.5（不调）、**easy 100 / 0% 调用**、arith/hard 100%。
   3. AIME：教师上限 ~25%、1.5B 0–2.4% → 不进 SFT/RL/评测。
 
+## 0. 版本演进（每一步由上一步暴露的问题驱动）
+
+| 版本 | 做了什么 | 关键数字 | 暴露的问题 → 下一步 |
+|---|---|---|---|
+| v11–v12（前期探索，不主推） | 工具生态演化（sympy / z3、calc / python） | 工具可被心算替代（L13 Δ≈0） | 工具“必要性”不可控 → 要一个可标定必要性的测试床 |
+| v13 | 数据配比 3 seeds × 扩池 | 配比 0 效应（p≥0.25）；撤回“倒 U 甜点”；AIME42 0–2.4% 无检验力 | 换更强的工具必需题族 + 统一工具协议 |
+| v14 | full-python 沙箱（sympy/numpy）+ 合成题三族探针 | arith_chain none 0 → forced 49% PASS；enum 0.06 FAIL；lin 心算 79% 非必需 | 只留 arith_chain 族 → 造冷启动 SFT 数据 |
+| v15 | 冷启动三臂 SFT（T1/T2/T3，789 ep） | arith test 0% → 97–100%；T1 遗忘；T2/T3 保持但 easy call 98% | 暴露“过度调用”（同格式 easy 也调 98%）→ 需要负样本学路由 |
+| v16 | 同格式 easy 心算负样本（T2e/T3e） | easy call 98% → 0%、EM 100%、mid 心算 89–93%；跨域 −4pp | 路由学会但跨域回落、GSM 白调；边界探针：自然域弱题上工具不赚 |
+| v17 | 多教师离线蒸馏（TIR-SFT）：7B+fs 工具轨迹 + Math-7B mental + T2e → A3 3089 ep | gsm 72.0（+9.8；calls≥1 75.2 > calls=0 70.7）、l13 75.5、l45 62.5、easy 0% 调用 | 进入 RL：A3 起点 + frontier pool（700 题）+ cost-aware GRPO（进行中） |
+| RL（进行中） | grpo_multiturn：λ=0 vs 0.05 | — | — |
+
+> 每条都对应可追溯文件：`LOG.md`（本地日志）、`RESULTS_v16_SFT.md`（v14–v16）、`RESULTS_v17_SFT2.md`（v17）、`results/*_stats.json`（采样统计）。
+
 ## 1. 任务与测试床
 
 **工具协议（V3 = full-python）**：`code_runner(CODE)`，白名单 `math,re,statistics,itertools,fractions,decimal,collections` + `sympy,numpy`，timeout 8s / mem 1536MB；工具文档 `math_py_full`（约 350 token）；调用格式 `<tool_call>...</tool_call>`，结果回填 `<tool_result>...</tool_result>`，`MAX_TURNS=4`，答案契约 `\boxed{}`。
