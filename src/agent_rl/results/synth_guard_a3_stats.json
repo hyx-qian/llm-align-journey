@@ -1,0 +1,1528 @@
+{
+ "n_rows": 4000,
+ "modes": [
+  "natural"
+ ],
+ "by_mode": {
+  "natural": {
+   "?": {
+    "n": 4000,
+    "em": 0.814,
+    "call": 0.456,
+    "grounded": 0.439,
+    "bridge": 0.8133
+   }
+  }
+ },
+ "per_question": {
+  "?": {
+   "Compute the exact value of $900 \\times 98 + 2311$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $993 \\times 84 + 9744$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $602 \\times 73 + 3163$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $999 \\times 94 + 6212$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $759 \\times 94 + 2596$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $761 \\times 36 + 3443$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $370 \\times 85 + 1870$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $818 \\times 44 + 7521$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $902 \\times 41 + 7591$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $176 \\times 46 + 1385$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $304 \\times 94 + 9196$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $313 \\times 35 + 6418$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $268 \\times 23 + 8638$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $813 \\times 59 + 3125$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $777 \\times 95 + 9186$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $576 \\times 13 + 1902$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $348 \\times 26 + 4786$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $513 \\times 47 + 9216$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $465 \\times 17 + 3692$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $564 \\times 25 + 7985$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $726 \\times 82 + 3811$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $314 \\times 41 + 2672$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $914 \\times 19 + 4401$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $116 \\times 78 + 5616$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $251 \\times 43 + 8687$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $704 \\times 55 + 8650$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $201 \\times 16 + 7713$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $636 \\times 22 + 7181$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $681 \\times 24 + 1939$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $384 \\times 60 + 9585$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $417 \\times 75 + 1837$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $733 \\times 71 + 1737$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $152 \\times 70 + 2653$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $771 \\times 25 + 5118$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $955 \\times 22 + 2635$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $675 \\times 74 + 6132$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $245 \\times 67 + 7628$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $271 \\times 69 + 9811$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $140 \\times 76 + 5919$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $729 \\times 79 + 2745$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $885 \\times 51 + 8408$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $149 \\times 29 + 9030$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $694 \\times 47 + 4689$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $461 \\times 16 + 9011$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $642 \\times 13 + 7395$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $524 \\times 69 + 9209$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $454 \\times 90 + 3213$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $457 \\times 18 + 4540$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $556 \\times 48 + 6799$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $347 \\times 13 + 9819$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $839 \\times 57 + 9073$.": {
+    "natural": 0.25
+   },
+   "Compute the exact value of $140 \\times 56 + 5582$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $376 \\times 63 + 2742$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $444 \\times 64 + 1667$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $895 \\times 60 + 7424$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $372 \\times 63 + 6284$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $283 \\times 18 + 5008$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $795 \\times 98 + 1449$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $994 \\times 88 + 7543$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $400 \\times 77 + 7477$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $846 \\times 53 + 3773$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $899 \\times 85 + 6628$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $986 \\times 40 + 2784$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $655 \\times 46 + 4042$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $428 \\times 12 + 7335$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $916 \\times 91 + 4529$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $236 \\times 47 + 8680$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $698 \\times 91 + 3985$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $445 \\times 97 + 5305$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $514 \\times 29 + 1901$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $872 \\times 66 + 7987$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $262 \\times 18 + 7486$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $699 \\times 47 + 8096$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $920 \\times 91 + 2957$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $172 \\times 30 + 7273$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $994 \\times 84 + 9961$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $369 \\times 19 + 4396$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $855 \\times 27 + 1797$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $468 \\times 68 + 3177$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $933 \\times 62 + 3681$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $225 \\times 31 + 5080$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $625 \\times 15 + 2929$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $159 \\times 80 + 8011$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $383 \\times 78 + 6919$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $893 \\times 65 + 9083$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $914 \\times 22 + 4860$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $883 \\times 40 + 5201$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $497 \\times 76 + 5838$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $828 \\times 71 + 8889$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $240 \\times 96 + 8199$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $268 \\times 12 + 2771$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $388 \\times 66 + 9536$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $116 \\times 78 + 3733$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $611 \\times 21 + 6083$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $631 \\times 91 + 2705$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $412 \\times 82 + 7688$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $104 \\times 94 + 5925$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $440 \\times 25 + 5657$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $451 \\times 49 + 8777$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $304 \\times 94 + 8557$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $915 \\times 45 + 2187$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $231 \\times 94 + 5042$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $401 \\times 33 + 3827$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $421 \\times 91 + 4435$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $602 \\times 12 + 8283$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $322 \\times 21 + 7194$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $353 \\times 23 + 1784$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $349 \\times 13 + 4264$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $388 \\times 49 + 4637$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $198 \\times 48 + 8110$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $549 \\times 96 + 9439$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $709 \\times 59 + 9438$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $113 \\times 87 + 5429$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $867 \\times 47 + 8314$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $464 \\times 51 + 6624$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $863 \\times 95 + 2680$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $606 \\times 31 + 6456$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $808 \\times 91 + 7619$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $670 \\times 21 + 7045$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $965 \\times 67 + 9660$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $232 \\times 42 + 6050$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $212 \\times 68 + 9442$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $837 \\times 40 + 2133$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $623 \\times 89 + 2837$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $409 \\times 87 + 9163$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $586 \\times 37 + 9396$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $206 \\times 53 + 5192$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $743 \\times 88 + 8634$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $942 \\times 36 + 6078$.": {
+    "natural": 0.125
+   },
+   "Compute the exact value of $420 \\times 39 + 2487$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $332 \\times 83 + 5837$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $436 \\times 23 + 5569$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $648 \\times 83 + 3377$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $683 \\times 87 + 1509$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $680 \\times 16 + 9879$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $173 \\times 38 + 4301$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $616 \\times 35 + 3758$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $930 \\times 99 + 3673$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $776 \\times 70 + 8197$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $228 \\times 42 + 5203$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $885 \\times 59 + 1212$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $456 \\times 79 + 2685$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $597 \\times 64 + 7107$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $585 \\times 94 + 1742$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $288 \\times 34 + 8906$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $568 \\times 30 + 7517$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $708 \\times 18 + 2538$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $792 \\times 78 + 7463$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $497 \\times 26 + 7407$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $107 \\times 57 + 6098$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $266 \\times 18 + 7752$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $640 \\times 98 + 6599$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $505 \\times 41 + 3987$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $828 \\times 76 + 2543$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $229 \\times 16 + 1526$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $786 \\times 47 + 6720$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $168 \\times 20 + 8315$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $593 \\times 44 + 4001$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $681 \\times 72 + 5973$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $438 \\times 98 + 4884$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $627 \\times 19 + 3867$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $421 \\times 13 + 3592$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $595 \\times 42 + 6984$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $599 \\times 78 + 1351$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $416 \\times 90 + 7511$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $489 \\times 23 + 8015$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $105 \\times 36 + 4465$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $942 \\times 13 + 3700$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $966 \\times 19 + 2967$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $827 \\times 19 + 2185$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $310 \\times 35 + 2783$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $122 \\times 84 + 4653$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $155 \\times 29 + 4505$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $417 \\times 49 + 1091$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $213 \\times 99 + 7641$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $414 \\times 83 + 4002$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $981 \\times 89 + 1006$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $584 \\times 24 + 8891$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $115 \\times 74 + 4377$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $654 \\times 27 + 2894$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $936 \\times 68 + 8563$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $433 \\times 66 + 8386$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $366 \\times 89 + 2602$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $895 \\times 23 + 1581$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $215 \\times 59 + 5716$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $147 \\times 29 + 7369$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $254 \\times 20 + 7504$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $353 \\times 54 + 3734$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $356 \\times 68 + 3520$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $887 \\times 79 + 6033$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $386 \\times 63 + 4333$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $947 \\times 54 + 3940$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $182 \\times 21 + 3249$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $286 \\times 60 + 6834$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $507 \\times 87 + 9155$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $194 \\times 98 + 7597$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $590 \\times 13 + 1062$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $943 \\times 29 + 8481$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $313 \\times 18 + 2884$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $149 \\times 57 + 1786$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $234 \\times 93 + 3982$.": {
+    "natural": 0.125
+   },
+   "Compute the exact value of $464 \\times 90 + 9002$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $417 \\times 55 + 2797$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $586 \\times 60 + 9151$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $815 \\times 24 + 9819$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $402 \\times 42 + 2777$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $182 \\times 49 + 8767$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $172 \\times 30 + 7621$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $654 \\times 65 + 1416$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $753 \\times 40 + 7349$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $107 \\times 47 + 4013$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $608 \\times 36 + 9761$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $789 \\times 98 + 3417$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $158 \\times 39 + 9000$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $139 \\times 34 + 6414$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $237 \\times 94 + 2483$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $465 \\times 24 + 8232$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $707 \\times 49 + 6247$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $906 \\times 73 + 9437$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $125 \\times 59 + 1940$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $464 \\times 71 + 7406$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $757 \\times 96 + 4368$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $966 \\times 97 + 8301$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $288 \\times 65 + 2782$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $523 \\times 68 + 6397$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $651 \\times 26 + 2099$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $369 \\times 93 + 4805$.": {
+    "natural": 0.25
+   },
+   "Compute the exact value of $817 \\times 90 + 5799$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $491 \\times 83 + 7053$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $587 \\times 35 + 2714$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $885 \\times 49 + 7364$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $222 \\times 48 + 8119$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $638 \\times 39 + 6446$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $183 \\times 35 + 2264$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $953 \\times 84 + 2264$.": {
+    "natural": 0.125
+   },
+   "Compute the exact value of $122 \\times 37 + 4606$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $836 \\times 30 + 3194$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $809 \\times 53 + 7558$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $684 \\times 76 + 3914$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $935 \\times 14 + 9786$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $570 \\times 89 + 2804$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $560 \\times 14 + 6037$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $324 \\times 69 + 4781$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $870 \\times 33 + 9492$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $739 \\times 89 + 9893$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $771 \\times 26 + 9349$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $773 \\times 52 + 6437$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $283 \\times 73 + 5264$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $314 \\times 18 + 1364$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $419 \\times 19 + 5878$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $855 \\times 47 + 2826$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $876 \\times 50 + 2731$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $137 \\times 45 + 3165$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $148 \\times 97 + 1563$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $520 \\times 50 + 2543$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $970 \\times 75 + 2391$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $446 \\times 80 + 1939$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $552 \\times 73 + 6167$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $544 \\times 32 + 9180$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $499 \\times 31 + 1808$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $590 \\times 14 + 6627$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $578 \\times 27 + 8392$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $195 \\times 24 + 2676$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $176 \\times 48 + 6011$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $716 \\times 80 + 5755$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $118 \\times 36 + 9487$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $213 \\times 41 + 2016$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $131 \\times 41 + 6103$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $683 \\times 73 + 3724$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $192 \\times 58 + 7560$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $365 \\times 71 + 1768$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $631 \\times 45 + 8513$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $393 \\times 39 + 2201$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $884 \\times 28 + 2205$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $543 \\times 20 + 5234$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $482 \\times 76 + 7653$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $848 \\times 16 + 3108$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $815 \\times 16 + 8837$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $978 \\times 67 + 2945$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $764 \\times 60 + 7920$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $257 \\times 69 + 7405$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $255 \\times 31 + 9196$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $105 \\times 82 + 9563$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $685 \\times 89 + 2654$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $635 \\times 31 + 7377$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $353 \\times 42 + 3103$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $654 \\times 82 + 5634$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $417 \\times 88 + 9601$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $459 \\times 80 + 7842$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $935 \\times 77 + 4001$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $837 \\times 98 + 2571$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $562 \\times 79 + 9639$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $730 \\times 86 + 5107$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $281 \\times 54 + 6639$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $115 \\times 73 + 4461$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $204 \\times 93 + 8429$.": {
+    "natural": 0.25
+   },
+   "Compute the exact value of $539 \\times 14 + 2722$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $394 \\times 61 + 5741$.": {
+    "natural": 0.125
+   },
+   "Compute the exact value of $714 \\times 67 + 2300$.": {
+    "natural": 0.375
+   },
+   "Compute the exact value of $432 \\times 75 + 3536$.": {
+    "natural": 0.375
+   },
+   "Evaluate exactly: $(869373 \\times 2952 - 38783) \\times 387 + 168$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(983113 \\cdot 9687 - 40367) \\cdot 285 + 320$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(724680 \\times 2587 - 79823) \\times 672 + 367$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(740607 \\times 1927 - 40521) \\times 318 + 411$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(613450 \\times 7058 - 54846) \\times 907 + 275$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(772392 \\times 5368 - 72114) \\times 512 + 220$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(474312 \\times 9491 - 74238) \\times 625 + 624$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(812044 \\times 3026 - 61807) \\times 414 + 546$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $(806672 \\times 7039 - 74116) \\times 959 + 814$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(244878 \\times 1992 - 62723) \\times 211 + 673$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(239014 \\times 9605 - 34570) \\times 676 + 758$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(591696 \\times 7610 - 53062) \\times 528 + 164$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(266354 \\times 9524 - 58699) \\times 684 + 377$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(146880 \\times 9673 - 18772) \\times 444 + 248$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(448276 \\cdot 5500 - 45082) \\cdot 433 + 599$?": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(575723 \\times 5697 - 83559) \\times 140 + 356$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(353870 \\times 8933 - 57368) \\times 911 + 389$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(528744 \\times 8290 - 91618) \\times 900 + 885$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(787914 \\times 6901 - 62328) \\times 647 + 268$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(386955 \\times 1507 - 72873) \\times 526 + 749$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(218989 \\cdot 8260 - 32358) \\cdot 401 + 216$?": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(227192 \\times 6400 - 16009) \\times 142 + 126$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(665182 \\cdot 9511 - 52477) \\cdot 726 + 311$?": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(520208 \\times 3484 - 49443) \\times 327 + 777$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(953700 \\cdot 8335 - 68180) \\cdot 496 + 329$?": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(198779 \\cdot 1552 - 95280) \\cdot 130 + 397$?": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(854718 \\cdot 6292 - 40811) \\cdot 858 + 752$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(135143 \\times 1781 - 82383) \\times 182 + 637$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(828455 \\cdot 9792 - 51521) \\cdot 696 + 883$?": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(206629 \\cdot 4955 - 69853) \\cdot 694 + 457$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(456305 \\times 1841 - 65293) \\times 194 + 489$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(796381 \\times 5828 - 80895) \\times 541 + 655$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(646427 \\times 5926 - 32383) \\times 277 + 637$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $(348977 \\times 4884 - 35138) \\times 431 + 200$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(329546 \\cdot 9469 - 66185) \\cdot 616 + 465$?": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(910778 \\times 5807 - 44710) \\times 395 + 212$.": {
+    "natural": 0.375
+   },
+   "Evaluate exactly: $(725670 \\times 3480 - 84602) \\times 591 + 500$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(241982 \\cdot 1899 - 27373) \\cdot 688 + 642$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(493907 \\cdot 3518 - 63084) \\cdot 182 + 173$?": {
+    "natural": 0.625
+   },
+   "Evaluate exactly: $(744583 \\times 7892 - 57644) \\times 299 + 514$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(534202 \\cdot 1868 - 34836) \\cdot 447 + 104$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(768158 \\cdot 8401 - 70904) \\cdot 954 + 646$?": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(371273 \\times 8097 - 33236) \\times 238 + 561$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(565466 \\cdot 5220 - 77895) \\cdot 690 + 310$?": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(318480 \\times 3613 - 83869) \\times 385 + 166$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(275378 \\times 5492 - 72213) \\times 659 + 266$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(894441 \\times 9571 - 38067) \\times 592 + 715$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(536536 \\times 3899 - 54659) \\times 568 + 229$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(154421 \\times 4790 - 62840) \\times 388 + 363$.": {
+    "natural": 0.5
+   },
+   "What is the exact value of $(463137 \\cdot 4260 - 53515) \\cdot 931 + 692$?": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(816886 \\cdot 5298 - 37140) \\cdot 639 + 710$?": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(827686 \\times 6463 - 94699) \\times 556 + 160$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(450106 \\times 5493 - 30130) \\times 293 + 437$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(891407 \\times 5165 - 61302) \\times 475 + 362$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $(656365 \\times 8504 - 56105) \\times 205 + 170$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(536469 \\times 7046 - 35370) \\times 350 + 404$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(576450 \\times 5571 - 92547) \\times 257 + 392$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(953886 \\times 2412 - 53444) \\times 515 + 822$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(714897 \\cdot 6724 - 34731) \\cdot 702 + 602$?": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(145248 \\cdot 4204 - 48513) \\cdot 318 + 837$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(260891 \\cdot 2233 - 45432) \\cdot 240 + 607$?": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(835208 \\times 8518 - 68383) \\times 682 + 356$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(288517 \\times 6525 - 59297) \\times 339 + 249$.": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(526083 \\cdot 3578 - 83116) \\cdot 178 + 678$?": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(533538 \\times 5589 - 58162) \\times 601 + 150$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(572321 \\times 8340 - 88951) \\times 392 + 291$.": {
+    "natural": 0.5
+   },
+   "Evaluate exactly: $(689156 \\times 7515 - 64956) \\times 662 + 641$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(981787 \\times 6158 - 79173) \\times 884 + 423$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(717182 \\times 2054 - 76884) \\times 817 + 503$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(627781 \\times 6561 - 80210) \\times 934 + 274$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(618106 \\times 8555 - 80414) \\times 727 + 137$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(225954 \\times 5583 - 22973) \\times 262 + 894$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(264131 \\times 3316 - 82582) \\times 679 + 175$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(594118 \\times 6184 - 26984) \\times 372 + 789$.": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(636084 \\cdot 9503 - 30419) \\cdot 557 + 883$?": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(652410 \\cdot 7021 - 78008) \\cdot 762 + 781$?": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(132566 \\times 6025 - 33280) \\times 768 + 397$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(190261 \\times 8514 - 54189) \\times 953 + 322$.": {
+    "natural": 0.375
+   },
+   "What is the exact value of $(424397 \\cdot 2888 - 92633) \\cdot 501 + 872$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(615290 \\times 4605 - 58629) \\times 729 + 548$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(793494 \\cdot 2838 - 36367) \\cdot 764 + 841$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(647451 \\times 6244 - 67347) \\times 455 + 104$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(615185 \\times 7419 - 39519) \\times 216 + 599$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(735547 \\cdot 4602 - 74147) \\cdot 806 + 503$?": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(973678 \\cdot 7162 - 16887) \\cdot 149 + 423$?": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(256024 \\times 8550 - 80648) \\times 692 + 836$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(749086 \\times 4528 - 87955) \\times 643 + 790$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(532461 \\cdot 1765 - 74944) \\cdot 368 + 861$?": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(747634 \\cdot 8118 - 48184) \\cdot 499 + 518$?": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(936596 \\cdot 7033 - 92926) \\cdot 322 + 393$?": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(425309 \\cdot 4616 - 29406) \\cdot 826 + 751$?": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $(776074 \\times 7741 - 30544) \\times 555 + 230$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(246762 \\times 6650 - 77640) \\times 552 + 619$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(682827 \\cdot 2465 - 44494) \\cdot 527 + 898$?": {
+    "natural": 0.5
+   },
+   "What is the exact value of $(555889 \\cdot 4079 - 18996) \\cdot 877 + 898$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(957075 \\cdot 7936 - 83335) \\cdot 430 + 255$?": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(639069 \\times 8569 - 61531) \\times 888 + 272$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $(345930 \\times 9250 - 64678) \\times 853 + 535$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(483880 \\times 3484 - 26863) \\times 376 + 888$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $(963217 \\times 4631 - 68210) \\times 416 + 744$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(132522 \\times 7362 - 66344) \\times 231 + 126$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(738059 \\times 8049 - 47183) \\times 903 + 233$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(940466 \\times 5093 - 17442) \\times 350 + 181$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(983759 \\times 4773 - 33768) \\times 366 + 649$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(701297 \\times 9438 - 42555) \\times 540 + 380$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(198553 \\times 3991 - 47034) \\times 543 + 185$.": {
+    "natural": 0.25
+   },
+   "Compute the exact value of $(448357 \\times 5945 - 34825) \\times 222 + 601$.": {
+    "natural": 0.375
+   },
+   "Evaluate exactly: $(183107 \\times 4071 - 57824) \\times 558 + 719$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(323548 \\cdot 9266 - 25687) \\cdot 801 + 499$?": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(390300 \\times 3610 - 94896) \\times 392 + 470$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(448188 \\cdot 9311 - 74760) \\cdot 350 + 829$?": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(940720 \\cdot 3414 - 56445) \\cdot 559 + 318$?": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(310317 \\cdot 4272 - 93665) \\cdot 424 + 695$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(157964 \\cdot 2058 - 60073) \\cdot 631 + 672$?": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(588080 \\cdot 3952 - 83483) \\cdot 485 + 602$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(516652 \\cdot 6017 - 84117) \\cdot 379 + 828$?": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(680248 \\times 3072 - 72000) \\times 403 + 210$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(486948 \\times 3448 - 92087) \\times 318 + 330$.": {
+    "natural": 0.5
+   },
+   "What is the exact value of $(666038 \\cdot 5420 - 66605) \\cdot 881 + 649$?": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(128349 \\times 9641 - 54182) \\times 234 + 460$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(325407 \\times 3020 - 97747) \\times 725 + 189$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(400990 \\times 5457 - 96096) \\times 770 + 348$.": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(936277 \\cdot 3462 - 69760) \\cdot 489 + 417$?": {
+    "natural": 0.625
+   },
+   "Evaluate exactly: $(460681 \\times 7622 - 97646) \\times 195 + 299$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(653434 \\times 2946 - 54707) \\times 921 + 256$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(786865 \\times 5718 - 91297) \\times 431 + 313$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(405075 \\times 8452 - 56171) \\times 698 + 124$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(385804 \\cdot 2112 - 92865) \\cdot 565 + 524$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(477229 \\times 2529 - 89620) \\times 745 + 156$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $(976728 \\times 1541 - 41540) \\times 138 + 506$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(377790 \\times 6677 - 25231) \\times 677 + 726$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(763472 \\times 8966 - 59641) \\times 143 + 599$.": {
+    "natural": 0.625
+   },
+   "Evaluate exactly: $(699811 \\times 4565 - 35351) \\times 426 + 543$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(803241 \\times 2890 - 84461) \\times 815 + 529$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(891830 \\times 4941 - 82481) \\times 832 + 500$.": {
+    "natural": 0.625
+   },
+   "What is the exact value of $(451235 \\cdot 7688 - 73776) \\cdot 643 + 117$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(522900 \\times 2152 - 46210) \\times 440 + 852$.": {
+    "natural": 0.5
+   },
+   "What is the exact value of $(372175 \\cdot 3097 - 39025) \\cdot 855 + 797$?": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(213602 \\times 8450 - 38244) \\times 932 + 333$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(256589 \\times 5340 - 41611) \\times 321 + 172$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(645492 \\times 4813 - 91380) \\times 885 + 758$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(826192 \\times 3732 - 12843) \\times 952 + 448$.": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(258180 \\cdot 4994 - 76646) \\cdot 780 + 201$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(309917 \\times 4786 - 50484) \\times 877 + 182$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(311463 \\times 6458 - 78842) \\times 794 + 507$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(829485 \\cdot 4743 - 75448) \\cdot 940 + 885$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(550898 \\cdot 3922 - 86746) \\cdot 600 + 840$?": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(339376 \\cdot 7478 - 94785) \\cdot 973 + 278$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(522928 \\times 5773 - 86117) \\times 598 + 113$.": {
+    "natural": 0.625
+   },
+   "Evaluate exactly: $(668303 \\times 6204 - 17263) \\times 545 + 211$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(621568 \\cdot 8374 - 40690) \\cdot 395 + 429$?": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(841452 \\times 7246 - 60537) \\times 890 + 884$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(530375 \\cdot 9260 - 42541) \\cdot 641 + 128$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(350276 \\times 3691 - 26801) \\times 513 + 158$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(363869 \\times 1645 - 96417) \\times 837 + 806$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $(974637 \\times 5414 - 80042) \\times 568 + 293$.": {
+    "natural": 0.5
+   },
+   "Evaluate exactly: $(988751 \\times 3248 - 56682) \\times 237 + 729$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(503460 \\times 6549 - 57526) \\times 884 + 357$.": {
+    "natural": 0.375
+   },
+   "Evaluate exactly: $(532217 \\times 3257 - 77972) \\times 777 + 180$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(833964 \\cdot 5155 - 32833) \\cdot 881 + 205$?": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(471486 \\times 1807 - 48266) \\times 723 + 636$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(804866 \\times 7989 - 37019) \\times 282 + 327$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(542130 \\times 6236 - 72892) \\times 732 + 448$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(873680 \\cdot 9693 - 61712) \\cdot 143 + 224$?": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(785773 \\times 9703 - 30923) \\times 177 + 449$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(596331 \\times 7466 - 62663) \\times 211 + 536$.": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(142056 \\cdot 1704 - 94251) \\cdot 740 + 348$?": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $(319979 \\times 9733 - 81937) \\times 286 + 335$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(438636 \\times 8998 - 29480) \\times 566 + 441$.": {
+    "natural": 1.0
+   },
+   "Evaluate exactly: $(401942 \\times 6723 - 12560) \\times 969 + 804$.": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(467222 \\times 8706 - 90624) \\times 148 + 335$.": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(242057 \\cdot 1864 - 53117) \\cdot 552 + 844$?": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(292746 \\times 3829 - 31227) \\times 242 + 552$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(939885 \\times 7393 - 22046) \\times 704 + 663$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(246259 \\times 9199 - 46925) \\times 979 + 228$.": {
+    "natural": 0.625
+   },
+   "Evaluate exactly: $(745159 \\times 1622 - 69701) \\times 866 + 129$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(373538 \\cdot 9774 - 61789) \\cdot 609 + 851$?": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(200852 \\times 9543 - 34707) \\times 303 + 894$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(583086 \\times 2096 - 47242) \\times 646 + 277$.": {
+    "natural": 1.0
+   },
+   "What is the exact value of $(387278 \\cdot 2154 - 18824) \\cdot 968 + 900$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(880043 \\times 5714 - 77572) \\times 776 + 324$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(327804 \\times 7650 - 32065) \\times 303 + 337$.": {
+    "natural": 0.75
+   },
+   "What is the exact value of $(265001 \\cdot 3250 - 30152) \\cdot 385 + 383$?": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $(216136 \\times 7975 - 27086) \\times 965 + 140$.": {
+    "natural": 0.875
+   },
+   "Evaluate exactly: $(515551 \\times 2940 - 35706) \\times 823 + 714$.": {
+    "natural": 0.25
+   },
+   "What is the exact value of $(351873 \\cdot 3385 - 26779) \\cdot 309 + 884$?": {
+    "natural": 0.75
+   },
+   "Evaluate exactly: $(688315 \\times 7283 - 28400) \\times 848 + 114$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(678776 \\cdot 8882 - 86030) \\cdot 266 + 314$?": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(627221 \\times 7008 - 30965) \\times 545 + 251$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $(221774 \\times 7274 - 71530) \\times 391 + 868$.": {
+    "natural": 0.5
+   },
+   "What is the exact value of $(941126 \\cdot 9265 - 26823) \\cdot 783 + 486$?": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(709872 \\times 4231 - 78271) \\times 775 + 195$.": {
+    "natural": 0.75
+   },
+   "Compute the exact value of $(501439 \\times 4581 - 19081) \\times 207 + 839$.": {
+    "natural": 0.625
+   },
+   "Compute the exact value of $(881976 \\times 7453 - 56549) \\times 219 + 362$.": {
+    "natural": 0.625
+   },
+   "Evaluate exactly: $(667478 \\times 3328 - 68529) \\times 257 + 441$.": {
+    "natural": 1.0
+   },
+   "Compute the exact value of $(384999 \\times 4971 - 31340) \\times 367 + 265$.": {
+    "natural": 0.5
+   },
+   "Compute the exact value of $(286020 \\times 1833 - 70421) \\times 341 + 510$.": {
+    "natural": 0.5
+   },
+   "Evaluate exactly: $(967625 \\times 8934 - 25470) \\times 696 + 600$.": {
+    "natural": 0.875
+   },
+   "Compute the exact value of $(967554 \\times 6951 - 24222) \\times 947 + 517$.": {
+    "natural": 0.875
+   },
+   "What is the exact value of $(846208 \\cdot 7979 - 85395) \\cdot 731 + 507$?": {
+    "natural": 0.625
+   }
+  }
+ },
+ "overall": {
+  "natural": {
+   "em": 0.814,
+   "call": 0.456,
+   "grounded": 0.439
+  }
+ }
+}

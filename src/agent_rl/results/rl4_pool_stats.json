@@ -1,0 +1,28 @@
+{
+ "pool_r4": 800,
+ "by_source": {
+  "l13_train_front": 150,
+  "l45_train_front": 150,
+  "arith_train_guard": 60,
+  "gsm_train_front": 350,
+  "mid_synth_guard": 90
+ },
+ "seen": 290,
+ "probe_acc_a3_g8": {
+  "mid_synth": 0.8225,
+  "arith_train": 0.8013
+ },
+ "probe_mixed": {
+  "mid_synth": 191,
+  "arith_train": 155
+ },
+ "synth_chosen": 150,
+ "synth_pass_hist": {
+  "7/8": 71,
+  "4/8": 15,
+  "5/8": 25,
+  "6/8": 33,
+  "3/8": 3,
+  "1/8": 3
+ }
+}

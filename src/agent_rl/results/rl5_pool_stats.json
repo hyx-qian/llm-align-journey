@@ -1,0 +1,27 @@
+{
+ "pool_r5": 1600,
+ "by_source": {
+  "l45_train_front_low": 360,
+  "arith_train_guard": 90,
+  "gsm_train_front_near": 230,
+  "gsm_train_front_low": 330,
+  "l13_train_front_low": 200,
+  "l13_train_front_near": 120,
+  "mid_synth_guard": 132,
+  "l45_train_front_near": 120,
+  "gsm_train_front_fill": 11,
+  "l13_train_front_fill": 5,
+  "l45_train_front_fill": 2
+ },
+ "seen": 490,
+ "guard": 222,
+ "pass_hist": {
+  "2/8": 192,
+  "5/8": 153,
+  "7/8": 281,
+  "4/8": 297,
+  "1/8": 243,
+  "6/8": 220,
+  "3/8": 214
+ }
+}

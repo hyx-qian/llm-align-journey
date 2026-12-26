@@ -82,13 +82,19 @@ def resolve_model(model_or_adapter, base=BASE_DEFAULT, cache_dir=CACHE_DEFAULT,
         return os.path.abspath(p)
 
     # 优先用 adapter_config 里记录的 base（若路径存在）
+    b = None
     try:
         cfg = json.load(open(os.path.join(adapter, "adapter_config.json"), encoding="utf-8"))
         b = cfg.get("base_model_name_or_path")
-        if b and os.path.exists(b):
-            base = b
     except Exception:
-        pass
+        b = None
+    if b and os.path.exists(b):
+        base = b
+    elif b and "_merged_cache" in b:
+        # v17 guard: adapter trained on another merged adapter (e.g. RL on A3-merged).
+        # Silent fallback to the default base would drop the parent adapter's LoRA -> wrong eval.
+        # NOTE: raise MUST be outside try/except (12-26 bug: it was swallowed by except Exception).
+        raise RuntimeError(f"adapter base merged cache missing: {b}. Recreate it first: resolve_model(parent_adapter).")
 
     merged = os.path.join(cache_dir, _cache_name(adapter))
     if os.path.isfile(os.path.join(merged, "config.json")) and not force:
