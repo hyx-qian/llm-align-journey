@@ -10,3 +10,4 @@ PLAN*.md
 *.log
 results/*.log
 src/agent_rl/results/*.log
+src/results/gsm8kplus/*.jsonl

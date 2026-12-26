@@ -1,0 +1,20 @@
+{
+ "n_questions": 7473,
+ "k": 2,
+ "temp": 0.6,
+ "n_gen": 14946,
+ "n_correct_rollouts": 14051,
+ "n_correct_has_boxed": 14651,
+ "n_correct_no_boxed": 61,
+ "n_kept": 8784,
+ "coverage_questions": 7157,
+ "coverage_rate": 0.9577,
+ "mean_chars_kept": 967.7,
+ "teacher": "/home/huyx/models/qwen2.5-7b-instruct",
+ "sys": "You are a helpful math assistant. Solve the problem step by step, and put the final answer inside \\boxed{}.",
+ "scorer": "gsm8k_eval(new: math_em balanced boxed)",
+ "n_correct_new": 13990,
+ "n_kept_new": 8784,
+ "coverage_questions_new": 7157,
+ "coverage_rate_new": 0.9577
+}
