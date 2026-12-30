@@ -267,6 +267,8 @@ def main():
     ap.add_argument("--cost-calls", type=float, default=0.0, help="cost-only 基线：每次工具调用的成本惩罚 λ_c")
     ap.add_argument("--tv-eta", type=float, default=0.0, help="TV-GRPO：题级反事实价值 bonus 系数 η（仅 calls>0 轨迹）")
     ap.add_argument("--delta-q", default="", help="题级 delta_q jsonl（{question, delta_q}），TV-GRPO 用")
+    ap.add_argument("--tv-sym", action="store_true", help="TV v2：组内零和中心化(1[call]-mean) + margin 收缩 + 零方差组保留 TV 对比")
+    ap.add_argument("--tv-min-dq", type=float, default=0.25, help="TV v2：|Δq|<=此值不加位移（margin）")
     # ---- RL v4：replay/SFT anchor（合成护栏） ----
     ap.add_argument("--replay-data", default="", help="replay anchor jsonl（逗号分隔；字段 prompt/completion）")
     ap.add_argument("--replay-weight", type=float, default=0.0, help="anchor CE 权重 w（总 loss = RL + w*CE_replay）")
@@ -275,10 +277,14 @@ def main():
     ap.add_argument("--no-grad-ckpt", action="store_true", help="关闭 gradient checkpointing（快，但显存高）")
     ap.add_argument("--batch-logp", action="store_true", help="轨迹 padded 批量前向（仅 credit_estimator=traj）")
     ap.add_argument("--batch-logp-k", type=int, default=4, help="每批合并多少条轨迹（显存/速度平衡）")
+    ap.add_argument("--batch-logp-max-elems", type=int, default=2048, help="batch-logp 每批 B*L 上限（防 logits 峰值 OOM）")
+    ap.add_argument("--batch-logp-max-resp", type=int, default=768, help="batch-logp 每批 resp token 上限")
+    ap.add_argument("--ckpt-every", type=int, default=100, help="每 N iter 存 adapter ckpt（0=off）")
+    ap.add_argument("--empty-cache-every", type=int, default=1, help="每 N iter torch.cuda.empty_cache()")
     args = ap.parse_args()
-    from tool_rewards import cost_adjusted_reward, tv_advantage_shift, load_delta_q
+    from tool_rewards import cost_adjusted_reward, tv_advantage_shift, tv_shift_vector, load_delta_q
     delta_map = load_delta_q(args.delta_q) if args.delta_q else {}
-    print(f"[tv] cost_calls={args.cost_calls} tv_eta={args.tv_eta} delta_q={len(delta_map)}", flush=True)
+    print(f"[tv] cost_calls={args.cost_calls} tv_eta={args.tv_eta} delta_q={len(delta_map)} sym={args.tv_sym} min_dq={args.tv_min_dq}", flush=True)
     # --- v11: 支持直接传 LoRA adapter（exp/xxx/final）→ 按需 merge 缓存 ---
     from lora_resolve import resolve_model
     def _is_adapter_path(p):
@@ -331,7 +337,7 @@ def main():
         t_it = time.time(); t_sync = 0.0; t_roll = 0.0; t_rep = 0.0
         batch = rows[it * args.batch:(it + 1) * args.batch]
         opt.zero_grad()
-        stats = {"kept": 0, "filtered": 0, "trajs": 0, "rew_sum": 0.0, "rew_n": 0, "call_n": 0}
+        stats = {"kept": 0, "filtered": 0, "trajs": 0, "rew_sum": 0.0, "rew_n": 0, "call_n": 0, "tv_only": 0}
         loss_sum = 0.0
 
         for r in batch:
@@ -377,15 +383,25 @@ def main():
             stats["rew_sum"] += sum(rewards)
             stats["rew_n"] += len(rewards)
             stats["call_n"] += sum(1 for s in states if s.get("calls", 0) > 0)
-            adv = group_advantages(rewards, eps=args.min_std)
-            if adv is None:
-                stats["filtered"] += 1
-                continue
+            _tv_shift = None
             if args.tv_eta and delta_map:
                 _dq = delta_map.get(r["question"])
                 if _dq is not None:
-                    adv = [float(a) + tv_advantage_shift(_dq, s.get("calls", 0), args.tv_eta, args.cost_calls)
-                           for s, a in zip(states, adv)]
+                    _tv_shift = tv_shift_vector([s.get("calls", 0) for s in states], _dq,
+                                                eta=args.tv_eta, lam_c=args.cost_calls,
+                                                sym=args.tv_sym, min_dq=args.tv_min_dq)
+            adv = group_advantages(rewards, eps=args.min_std)
+            if adv is None:
+                if _tv_shift is not None and any(abs(x) > 0 for x in _tv_shift):
+                    adv = [0.0] * len(states)
+                    stats["tv_only"] += 1
+                else:
+                    stats["filtered"] += 1
+                    continue
+            else:
+                adv = [float(x) for x in adv]
+            if _tv_shift is not None:
+                adv = [float(a) + float(sh) for a, sh in zip(adv, _tv_shift)]
             stats["kept"] += 1
 
             if args.batch_logp and args.credit_estimator == "traj":
@@ -407,9 +423,13 @@ def main():
                             msgs.append({"role": "user" if role == "tool" else role, "content": txt})
                     if not _segs:
                         continue
-                    _pls = batched_logprob(policy, _segs, device="cuda:0")
+                    _pls = batched_logprob(policy, _segs, device="cuda:0",
+                                           max_elems=args.batch_logp_max_elems,
+                                           max_resp=args.batch_logp_max_resp)
                     with torch.no_grad():
-                        _rls = batched_logprob(ref, _segs, device="cuda:0")
+                        _rls = batched_logprob(ref, _segs, device="cuda:0",
+                                               max_elems=args.batch_logp_max_elems,
+                                               max_resp=args.batch_logp_max_resp)
                     _L = None
                     for _gi, _ti in enumerate(_grp):
                         _pl_sum, _rl_sum, _ntot = None, None, 0
@@ -510,18 +530,28 @@ def main():
             _grad = max(0.0, _tot - t_sync - t_roll - t_rep)
             print(f"[it {it}] loss={_ls} ce={_cs} kept={stats['kept']} "
                   f"filtered={stats['filtered']} trajs={stats['trajs']} "
-                  f"rew={_rm:.3f} call={_cf:.2f} "
-                  f"| t: sync={t_sync:.0f} roll={t_roll:.0f} grad={_grad:.0f} rep={t_rep:.0f} tot={_tot:.0f}s",
+                  f"rew={_rm:.3f} call={_cf:.2f} tv={stats['tv_only']} "
+                  f"| t: sync={t_sync:.0f} roll={t_roll:.0f} grad={_grad:.0f} rep={t_rep:.0f} tot={_tot:.0f}s "
+                  f"mem={torch.cuda.memory_reserved()/2**30:.1f}/{torch.cuda.memory_allocated()/2**30:.1f}G",
                   flush=True)
         else:
             print(f"[it {it}] 全部零方差/无有效轨迹，跳过 "
                   f"(t: sync={t_sync:.0f} roll={t_roll:.0f} rep={t_rep:.0f} tot={time.time()-t_it:.0f}s)", flush=True)
+        if args.empty_cache_every and (it + 1) % args.empty_cache_every == 0:
+            torch.cuda.empty_cache()
+        if args.ckpt_every and (it + 1) % args.ckpt_every == 0:
+            _ck = os.path.join(args.out, "ckpt_%d" % (it + 1))
+            os.makedirs(_ck, exist_ok=True)
+            policy.save_pretrained(_ck)
+            tok.save_pretrained(_ck)
+            print(f"[ckpt] -> {_ck}", flush=True)
 
     os.makedirs(args.out, exist_ok=True)
     with open(os.path.join(args.out, "run_meta.json"), "w", encoding="utf-8") as f:
         json.dump({"reward_mode": args.reward_mode,
                    "cost_calls": args.cost_calls,
                    "tv_eta": args.tv_eta,
+                   "tv_sym": args.tv_sym, "tv_min_dq": args.tv_min_dq,
                    "delta_q": args.delta_q,
                    "credit_estimator": args.credit_estimator,
                    "credit_gamma": args.credit_gamma,
@@ -532,6 +562,8 @@ def main():
                    "replay_batch": args.replay_batch, "replay_seed": args.replay_seed,
                    "no_grad_ckpt": args.no_grad_ckpt,
                    "batch_logp": args.batch_logp, "batch_logp_k": args.batch_logp_k,
+                   "batch_logp_max_elems": args.batch_logp_max_elems, "batch_logp_max_resp": args.batch_logp_max_resp,
+                   "ckpt_every": args.ckpt_every, "empty_cache_every": args.empty_cache_every,
                    "rewrite": "reward_ledger.py v1.0"}, f, ensure_ascii=False, indent=1)
     policy.save_pretrained(os.path.join(args.out, "final"))
     tok.save_pretrained(os.path.join(args.out, "final"))

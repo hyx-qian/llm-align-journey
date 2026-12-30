@@ -168,6 +168,9 @@ def main():
             if role == "assistant":
                 raw_final = txt
                 break
+        import re as _re
+        _rm = _re.search(r"<route>\s*(tool|mental)\s*</route>", traj_text)
+        route = _rm.group(1) if _rm else None
         em_old = score(tr["final_answer"], gold) if tr["final_answer"] else 0.0
         em = float(em_math(raw_final, gold))   # MATH 严格判定（主）
         # ---- 指标字段（供 compute_metrics 直接读取）----
@@ -189,7 +192,7 @@ def main():
         results.append({"raw_final": raw_final, "em_old": em_old,"tool_valid": tool_valid,"in_tokens": in_tok, "out_tokens": out_tok, "latency_ms": lat_ms,"idx": i, "q": q[:80], "turns": tr["turns_used"], "calls": tr["num_tool_calls"],
                         "usage": tr["tool_usage"], "ans": tr["final_answer"], "gold": gold[:40],
                         "em": em, "format": has_fmt, "exec": has_exec, "stop_reason": tr["stop_reason"],
-                        "in_tok": in_toks[-1], "out_tok": out_toks[-1], "latency_ms": _dt_ms, "tra": compute_tra(tr["trajectory"]), "trajectory": tr["trajectory"]})
+                        "in_tok": in_toks[-1], "out_tok": out_toks[-1], "latency_ms": _dt_ms, "tra": compute_tra(tr["trajectory"]), "trajectory": tr["trajectory"], "route": route})
         print(f"[{i}] calls={tr['num_tool_calls']}{tr['tool_usage']} fmt={has_fmt} exec={has_exec} "
               f"em={em:.0f} reason={tr['stop_reason']} ans={tr['final_answer']}")
 
@@ -199,6 +202,10 @@ def main():
     n_total = max(1, len(results))
     print(f"format_rate: {n_fmt/n_total*100:.0f}% | exec_rate: {n_exec/n_total*100:.0f}% | "
           f"EM: {n_ok/n_total*100:.1f}% | ans=None: {n_none/n_total*100:.0f}%")
+    _rc = {}
+    for _r in results:
+        _rc[_r.get("route")] = _rc.get(_r.get("route"), 0) + 1
+    print(f"route: {_rc}")
     tras = [_r.get("tra", 0) for _r in results if _r.get("calls", 0) > 0]
     print(f"tool_usage: {usage} | stop_reason: {reasons}")
     print(f"TRA（结果采纳率）: {sum(tras)/len(tras)*100:.0f}% （基于 {len(tras)} 条有调用的轨迹）" if tras else "TRA: N/A（无调用）")

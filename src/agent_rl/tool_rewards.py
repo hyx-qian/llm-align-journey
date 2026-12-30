@@ -27,6 +27,28 @@ def tv_advantage_shift(delta_q, calls, eta=0.0, lam_c=0.0):
     return float(eta) * (float(delta_q) - float(lam_c))
 
 
+def tv_shift_vector(calls_list, delta_q, eta=0.0, lam_c=0.0, sym=True, min_dq=0.0):
+    """TV v2：返回组内每条轨迹的 advantage 增量（与 calls_list 等长）。
+    sym=True（推荐）：
+      dq_eff = sign(dq) * max(0, |dq| - min_dq)            # margin 收缩：小 |dq| 不干预
+      shift_i = eta * dq_eff * (1[call_i] - mean(1[call]))  # 组内零和中心化
+    sym=False：旧版兼容（仅 calls>0 加 eta*(dq-lam_c)）。
+    """
+    calls_list = list(calls_list)
+    if eta == 0.0 or delta_q is None or not calls_list:
+        return [0.0] * len(calls_list)
+    c = [1.0 if int(x or 0) > 0 else 0.0 for x in calls_list]
+    if not sym:
+        return [float(eta) * (float(delta_q) - float(lam_c)) if ci > 0 else 0.0 for ci in c]
+    dqe = float(delta_q)
+    if min_dq and min_dq > 0:
+        dqe = (1.0 if dqe > 0 else -1.0) * max(0.0, abs(dqe) - float(min_dq))
+    if dqe == 0.0:
+        return [0.0] * len(c)
+    cm = sum(c) / len(c)
+    return [float(eta) * dqe * (ci - cm) for ci in c]
+
+
 def load_delta_q(path):
     """读取 {question: delta_q} jsonl。"""
     out = {}
