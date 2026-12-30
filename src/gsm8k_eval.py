@@ -13,7 +13,11 @@
 """
 import json
 import re
+import os
 import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "agent_rl"))
+from math_em import extract_boxed  # noqa: E402  （平衡花括号 boxed 抽取，全项目统一实现）
 
 from datasets import load_dataset
 
@@ -55,28 +59,24 @@ def do_infer(model_dir, n_samples):
 
 # ---------- C. 判分（TODO 在这里） ----------
 def extract_answer(text):
-    """TODO-1: 从文本里抽最终数字答案
-    优先级：
-      1) 找所有 r"\\boxed{...}"，取最后一个花括号内的内容（失败回答常把 \boxed 打错，取最后的兜底）
-      2) 兜底：找不到 \boxed 就取文本中最后一个数字 r"-?\d[\d,]*"
-    """
-    res = re.findall(r'\\boxed\{(.*?)\}', text)   # (.*?) 捕获组：直接拿到花括号里的内容
-    if res:                                        # 找到了 → 取最后一个
+    """最终答案抽取：用 agent_rl/math_em.extract_boxed（平衡花括号扫描，支持嵌套/多 \boxed，取最后一个）；
+    没有 \boxed 时兜底取文本中最后一个数字。"""
+    res = extract_boxed(text)
+    if res:
         return res[-1]
-    res = re.findall(r'-?\d[\d,]*', text)          # 兜底：最后一个数字
+    res = re.findall(r'-?\d[\d,]*(?:\.\d+)?', text or '')
     if res:
         return res[-1]
     return None
-    # raise NotImplementedError("TODO-1")
 
 
 def normalize(s):
-    """TODO-2: 归一化——去千分位逗号、空格、$ 符号、结尾的 .0；转 float 失败就返回原字符串"""
+    """归一化：去千分位逗号/空格/$ 后转 float；转不了就返回去空白后的字符串。"""
+    t = re.sub(r'[,\s$]', '', str(s if s is not None else ''))
     try:
-        return float(re.sub(r'[,\s$]|\.0$', '', s))
+        return float(t)
     except (ValueError, TypeError):
-        return s
-    # raise NotImplementedError("TODO-2")
+        return t
 
 
 def score(pred_text, gold_text):

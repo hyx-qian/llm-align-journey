@@ -23,3 +23,6 @@ src/agent_rl/results/archive_v8/
 # 历史归档 / 内部运维脚本（留在服务器，不入库）
 src/agent_rl/archive_*/
 src/agent_rl/reserve_*.py
+
+# GSM8K-plus 逐题结果（main 分支产物）
+src/results/gsm8kplus/*.jsonl
