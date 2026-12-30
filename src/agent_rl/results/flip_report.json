@@ -1,0 +1,110 @@
+{
+ "probe_n": 1700,
+ "base_n": 1700,
+ "arms": {
+  "rl3_r0": {
+   "n": 1700,
+   "dEM": -0.11588235294117646,
+   "gains": {
+    "mental": 53,
+    "drop": 20,
+    "kept": 5
+   },
+   "losses": {
+    "noCallNow": 164,
+    "other": 111
+   },
+   "n_gain": 78,
+   "n_loss": 275,
+   "mcnemar_p": 7.141616070494732e-27
+  },
+  "rl3_cost": {
+   "n": 1700,
+   "dEM": -0.07235294117647059,
+   "gains": {
+    "mental": 32,
+    "kept": 3,
+    "drop": 26
+   },
+   "losses": {
+    "noCallNow": 145,
+    "other": 39
+   },
+   "n_gain": 61,
+   "n_loss": 184,
+   "mcnemar_p": 1.5999451823983637e-15
+  },
+  "rl4_r0_replay": {
+   "n": 1700,
+   "dEM": -0.001176470588235294,
+   "gains": {
+    "addNo": 1,
+    "kept": 9,
+    "mental": 22,
+    "drop": 7
+   },
+   "losses": {
+    "noCallNow": 3,
+    "other": 33,
+    "newCallBad": 5
+   },
+   "n_gain": 39,
+   "n_loss": 41,
+   "mcnemar_p": 0.9110721212260928
+  },
+  "rl4_cost_replay": {
+   "n": 1700,
+   "dEM": 0.000588235294117647,
+   "gains": {
+    "drop": 13,
+    "mental": 23,
+    "kept": 8
+   },
+   "losses": {
+    "other": 34,
+    "noCallNow": 4,
+    "newCallBad": 5
+   },
+   "n_gain": 44,
+   "n_loss": 43,
+   "mcnemar_p": 1.0
+  },
+  "rl5_r0": {
+   "n": 1700,
+   "dEM": 0.011176470588235295,
+   "gains": {
+    "drop": 10,
+    "mental": 35,
+    "addNo": 4,
+    "kept": 10,
+    "addOk": 1
+   },
+   "losses": {
+    "other": 33,
+    "noCallNow": 2,
+    "newCallBad": 6
+   },
+   "n_gain": 60,
+   "n_loss": 41,
+   "mcnemar_p": 0.07275700687752419
+  },
+  "rl6_tv": {
+   "n": 1700,
+   "dEM": 0.01,
+   "gains": {
+    "mental": 40,
+    "drop": 11,
+    "addNo": 4,
+    "kept": 11
+   },
+   "losses": {
+    "other": 41,
+    "noCallNow": 3,
+    "newCallBad": 5
+   },
+   "n_gain": 66,
+   "n_loss": 49,
+   "mcnemar_p": 0.13535040983481547
+  }
+ }
+}

@@ -23,7 +23,7 @@
 | `sample_modes.py` | 三模式轨迹采样 `none / natural / forced`（`--g/--temp/--max-turns/--doc/--max-model-len`），输出 trajectory + em/calls/bridge_ok + 每题统计 |
 | `build_sft_data.py` | v15 三臂构数据：`pick_tool / pick_mental` → `T1/T2/T3.jsonl`（789 ep，manifest/overlap） |
 | `build_gate1_sft.py` | v16 两臂：`T2e / T3e`（同格式 easy 心算负样本替换跨域心算） |
-| `raft_select.py` / `raft_select_v11.py` | `to_episode`（轨迹→SFT episode，被 `build_sft_data.py` 使用）；mental 过滤 `pick_mental` 在 build_sft_data 内 |
+| `raft_select.py` | `to_episode`（轨迹→SFT episode，被 `build_sft_data.py` 使用）；mental 过滤 `pick_mental` 在 build_sft_data 内 |
 
 ### 训练 / 评测
 | 文件 | 职责 |
@@ -40,6 +40,19 @@
 | `grpo_multiturn.py` | 多轮 GRPO：`--doc`、`--reward-mode R0_outcome`、组内优势、vLLM on-policy 同步、`--cost-calls λ`（cost-aware）、`--tv-eta η --delta-q`（TV 奖励对照）；每轮 `rew=/call=` 日志，`run_meta.json` |
 | `tool_rewards.py` | 纯函数：`cost_adjusted_reward(r, calls, λc)`、`tv_advantage_shift(Δq, calls, η, λc)`、`load_delta_q`（带 self-test） |
 | `build_rl_mixed_pool.py` | RL 混合池：`--parts "arith:path:N,easy:path:N,l13:path:N"`（打乱、去重、不含 test） |
+| `build_pool_r4.py` / `build_pool_r5.py` | v4/v5 RL 池：frontier + 合成护栏（r4，800）；难度配额 low65%/near35% + 护栏（r5，1600） |
+
+### 路由与信用分配（v7）
+| 文件 | 职责 |
+|---|---|
+| `grpo_route.py` | route-first GRPO：混合组 `--route-mix 4,2,2`（自然/强制 tool/强制 mental）；分段信用（route→A_route，pre/post→A_res，call→A_res+w_code·z(call_q)）；v7b 修复开关：`--seg-norm --w-dec 0.3`（分段归一，route 权重 3%→30%，KL 只算非 route）、`--cf-route`（强制分支 route token 也给 A_route，反事实路由信用）、`--call-q grounded|exec`（调用质量信号）、`--cons-penalty`（route/动作不一致惩罚）；`--ddp` |
+| `route_sft.py` | route-first SFT：从 A3 adapter 续训（route 插在 assistant 首行）→ `exp/route_start_a3/final` |
+| `route_probe.py` | route-first 强制分支探针（前缀 `<route>tool/mental</route>\n`；mental 全程禁 `<tool_call>`），出 clean 的 vt/vm/Δ 标签 |
+| `route_report.py` | 用 clean 探针标签算各臂 action 率、should_tool/should_mental 子集 EM、rAcc/F1、oracleGap（`--arms` 追加臂） |
+| `build_route_data_start.py` / `build_route_data.py` | mixA3 → route-first / route-after 路由 SFT 数据（3089 条：tool 1894 / mental 1195） |
+| `build_probe_sets.py` / `make_delta_q.py` / `routing_report.py` / `flip_analysis.py` | eval_all1700 组装、Δq（prompt 探针）标签、路由翻转分析 |
+| `branch_probe.py` / `branch_smoke.py` | 分支/信用相关探针与冒烟脚本 |
+| `p0_analysis.py` | P0-2 分析：7 域 EM 表、成对 McNemar（总/子集/路由决策）、错误类型、CoT 长度、pass@k → `results/P0_ANALYSIS.md` |
 
 ### 运行脚本（示例配置，路径可移植：`PY=${PY:-python}` + `cd "$(dirname "$0")"`）
 | 文件 | 职责 |
@@ -50,6 +63,8 @@
 | `run_v15_retention.sh` | v15 保持/路由评测（gsm500/l13/pre/l45/easy） |
 | `run_v16_gate1.sh` | **v16 Gate1 全链**：easy800 none 采样 → T2e/T3e → 4 SFT → 5 套评测 |
 | `run_v16_retention.sh` | v16 保持补测（gsm500/pre/l45 + arith-none） |
+| `run_route_ddp.sh` | v7 两卡 DDP 启动（`DDP_TAG=<tag> bash run_route_ddp.sh <args>`；两进程各 1 卡，rank0 写快照、rank1 共用） |
+| `eval_arm7.sh` | 一个 arm 的 7 域评测 + route_report 一键（`bash eval_arm7.sh rl7b`） |
 
 ## 二、目录
 
@@ -61,18 +76,20 @@
 | `exp/` | LoRA adapter / merged 缓存 | ❌ |
 | `archive_*/`、`reserve_*.py` | 历史归档代码、实验室 GPU 预约脚本 | ❌（留在服务器） |
 
-## 三、当前状态（v16.3，2026-12-24）
+## 三、当前状态（v17/v7，2026-12-29）
 
-**协议**：V3 = full-python（`math_py_full`，含 sympy/numpy）；1.5B base + `exp/qwen1.5b_untied` LoRA SFT。
-**测试床**：`data/tooltasks_v3/`（arith_chain：train 800 / dev 200 / test 200 / probe 60；easy/mid/hard 各 200 + easy_train800）。
+**协议**：V3 = full-python（`math_py_full`，含 sympy/numpy）；1.5B base + `exp/qwen1.5b_untied` LoRA SFT；评测 7 域 1700 题（gsm500/l13/l45/mid/hard/easy/arith），greedy。
 
-**阶段结论（详见 `results/RESULTS_v16_SFT.md`）**
-1. v14 探针：仅 arith_chain PASS（none 0 → forced 49%）；enum 0.06 FAIL；lin 心算 79% 非必需。
-2. v15 三臂冷启动（T1/T2/T3，各 789 ep）：arith test tool-on 97–100%（none 0%）；T1 灾难遗忘（L13 −16 / L45 −12pp）；T2/T3 保持、call 2–12%。
-3. 过度调用：T2/T3 在同格式 easy 上 call 98%（EM 100）→ R0 奖励无“不调”信号。
-4. v16 Gate1（T2e/T3e）：easy **call 0%、EM 100%**；arith/hard EM 100%；mid 心算 89–93%；**跨域保持有代价**（T2e：GSM500 62.2/65.8 vs base 68.4、L13 71.5/78.0 vs base 74.0、Pre 68.5/66.0、L45 65.5/59.0；GSM 上白调用 21–30%）。
+**SFT（v15–v17）**：A3（多教师离线蒸馏，3089 ep，tool 61.3%）7 域 EM **83.47 / 84.41**（s101/s202）；详见 `results/RESULTS_v16_SFT.md`、`results/RESULTS_v17_SFT2.md`。
 
-**下一步**：RL 两臂（rl_cost_r1 / rl_r0_r1，A3 起点，pool_r1）结果与评测；然后 D3 打包（README/结果总表）。更详细见 `results/RESULTS_v17_SFT2.md`。
+**RL（v3–v7）**：
+1. v3（无 replay）合成域遗忘 71.88 → v4 replay 锚 + 护栏 83.5 → **v5 (rl5_r0) 84.59 当前最佳**（gsm 73.2 / l13 81.0 / l45 63.0 / mid 92.0 / hard·easy·arith 100；需 replay 锚防遗忘）。
+2. v6 TV 路由奖励 84.47（无增益，Δq 与自然行为矛盾）。
+3. v7a route-first（`route_start` 起点）：83.94；clean 路由（should_tool 681/should_mental 326/neutral 693）should_tool 80.6% / should_mental 误调 54.6% / rAcc 69.2 / F1 78.0（相对 route_start 65.1 回升）。误调根因 = route-SFT 教师行为标签（gsm 67.6% tool）+ 决策信用稀释 ~30× / 强制 route 掩码 / exec_ok 空转。
+4. v7b 修复（`--seg-norm --w-dec 0.3 --cf-route --call-q grounded --cons-penalty 0.05`）已入代码（CPU 单测过），结果待跑/待补。
+5. 显著性/误差分析：`results/P0_ANALYSIS.md`（rl5 vs A3 +1.12pp, McNemar p=0.073；rl5 vs A3s202 +0.18pp p=0.87；routing acc：rl5 vs route_start +8.31pp p=0.0005）。
+
+详情：`results/RESULTS_v18_v7_credit.md`、`results/P0_ANALYSIS.md`。
 
 ## 四、整理规则
 - 新脚本命名带版本/用途；一次性脚本不留顶层；备份 `*.bak_*`（gitignore）；

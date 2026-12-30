@@ -1,8 +1,8 @@
 # Qwen2.5-1.5B 工具集成推理（TIR）：工具必要性路由与成本感知 RL
 
-> 关键词：工具集成推理（TIR）· 工具必要性 · 过度调用（over-calling）· 冷启动 SFT · 多教师离线蒸馏（TIR-SFT）· cost-aware GRPO · 可验证奖励
-> 分支说明：本分支 `agent-rl-tir` 是多轮工具 Agent 项目（SFT 阶段已完成：冷启动 → 路由 → 多教师离线蒸馏；RL 阶段进行中）；`main` 分支保留单轮 RLVR（GSM8K）项目。
-> 数据格式：[`src/agent_rl/data/README_数据索引.md`](src/agent_rl/data/README_数据索引.md) ｜ 阶段结果：[`RESULTS_v16_SFT.md`](src/agent_rl/results/RESULTS_v16_SFT.md) · [`RESULTS_v17_SFT2.md`](src/agent_rl/results/RESULTS_v17_SFT2.md) ｜ 代码索引：[`src/agent_rl/README_代码索引.md`](src/agent_rl/README_代码索引.md)
+> 关键词：工具集成推理（TIR）· 工具必要性路由 · 过度调用（over-calling）· 冷启动 SFT · 多教师离线蒸馏（TIR-SFT）· 分组相对策略优化（GRPO）· 分段信用分配
+> 分支说明：本分支 `agent-rl-tir` 是多轮工具 Agent 项目（SFT：冷启动 → 路由 → 多教师离线蒸馏；RL：replay 锚 + 合成护栏 → 路由优先 + 反事实信用）；`main` 分支保留单轮 RLVR（GSM8K）项目。
+> 数据格式：[`src/agent_rl/data/README_数据索引.md`](src/agent_rl/data/README_数据索引.md) ｜ 阶段结果：[`RESULTS_v16_SFT.md`](src/agent_rl/results/RESULTS_v16_SFT.md) · [`RESULTS_v17_SFT2.md`](src/agent_rl/results/RESULTS_v17_SFT2.md) · [`RESULTS_v18_v7_credit.md`](src/agent_rl/results/RESULTS_v18_v7_credit.md) ｜ 显著性/误差分析：[`P0_ANALYSIS.md`](src/agent_rl/results/P0_ANALYSIS.md) ｜ 代码索引：[`src/agent_rl/README_代码索引.md`](src/agent_rl/README_代码索引.md)
 
 ## TL;DR
 
@@ -12,6 +12,11 @@
   1. 同格式 easy 负样本 → easy call **98% → 0%**（EM 100%）、arith/hard 100%、mid 纯心算 89–93%；代价是跨域回落（GSM 64 / L45 62 / L13 75）。
   2. **多教师离线蒸馏（A3，3089 ep）** 把代价补回来并让工具在 GSM 上有益：**gsm500 72.0**（`calls≥1` EM 75.2 > `calls=0` 70.7）、**l13 75.5**、**l45 62.5**、mid 91.5（不调）、**easy 100 / 0% 调用**、arith/hard 100%。
   3. AIME：教师上限 ~25%、1.5B 0–2.4% → 不进 SFT/RL/评测。
+- **RL 阶段结论（v5–v7，7 域 1700 题贪心评测）**：
+  1. A3 起点 83.47 → **rl5_r0 84.59（当前最佳；gsm 73.2 / l13 81.0 / l45 63.0 / mid 92.0 / hard·easy·arith 100）**；v4 的 replay 锚 + 合成护栏修复了 v3 的合成域遗忘（v3 71.88 → v4 83.5+）。
+  2. 路由（route-first，clean 强制分支标签 1700 题：should_tool 681 / should_mental 326 / neutral 693）：A3 起点 should_tool 调用 69% / should_mental 误调 18.7% / rAcc 73.2；rl7a（route-first + 分段信用）should_tool 81% / should_mental 54.6% / rAcc 69.2；route_start 68.3；rl7b 74.6。
+  3. 误调根因是 route-SFT 标签：标签=「教师是否调用」（mixA3 tool 61.3%，gsm 67.6%），不是「该不该调」；自检另发现决策梯度被 n_tok 稀释 ~30×、强制分支 route token 被掩码、`exec_ok` 空转 → v7b 修复（`--seg-norm --w-dec 0.3 --cf-route --call-q grounded --cons-penalty 0.05`）。
+  4. **v7b 结果**：rAcc **74.6**（全场最高）、should_mental 误调 54.6%→**12.0%**、should_tool 68.1%、总 EM 83.12；但学到的是域级门控（应用题→mental、合成算术→tool；mid 全 route=tool 仅 23% 真调用、EM 85.5），EM 未超 rl5。
 
 ## 0. 版本演进（每一步由上一步暴露的问题驱动）
 
@@ -23,7 +28,10 @@
 | v15 | 冷启动三臂 SFT（T1/T2/T3，789 ep） | arith test 0% → 97–100%；T1 遗忘；T2/T3 保持但 easy call 98% | 暴露“过度调用”（同格式 easy 也调 98%）→ 需要负样本学路由 |
 | v16 | 同格式 easy 心算负样本（T2e/T3e） | easy call 98% → 0%、EM 100%、mid 心算 89–93%；跨域 −4pp | 路由学会但跨域回落、GSM 白调；边界探针：自然域弱题上工具不赚 |
 | v17 | 多教师离线蒸馏（TIR-SFT）：7B+fs 工具轨迹 + Math-7B mental + T2e → A3 3089 ep | gsm 72.0（+9.8；calls≥1 75.2 > calls=0 70.7）、l13 75.5、l45 62.5、easy 0% 调用 | 进入 RL：A3 起点 + frontier pool（700 题）+ cost-aware GRPO（进行中） |
-| RL（进行中） | grpo_multiturn：λ=0 vs 0.05 | — | — |
+| RL v3–v5 | `grpo_multiturn` + replay 锚 + 合成护栏 + batched logp | v3 71.88 → v4 83.5 → **rl5 84.59** | 采样变长 OOM → 长轨迹压力测试/ckpt；TV 负结果 |
+| RL v6（TV） | 路由 TV 奖励（Δq 探针） | 84.47（无增益） | Δq 与自然行为矛盾、信号弱 → 改 route-first 显式路由 |
+| RL v7a（route-first） | 显式 `<route>` + 混合组 4/2/2 + 分段信用 | 83.94；should_tool 80.6 / should_mental 54.6 / rAcc 69.2 | 决策梯度稀释 ~30×、强制 route 掩码、exec_ok 空转 → v7b 修复 |
+| RL v7b（信用修复） | seg-norm + cf-route + grounded + cons | 83.12；should_tool 68.1 / should_mental 12.0 / rAcc **74.6** | 误调修好但退化为域级门控、EM 未超 rl5 |
 
 > 每条都对应可追溯文件：`LOG.md`（本地日志）、`RESULTS_v16_SFT.md`（v14–v16）、`RESULTS_v17_SFT2.md`（v17）、`results/*_stats.json`（采样统计）。
 
@@ -159,14 +167,41 @@
 5. **教师协议合规是瓶颈，不是参数量**：7B 加一段 few-shot 文本协议示例就可用（valid 19→55%），32B-AWQ 反而不写标签；Math-7B 只做 mental 教师。
 6. 工具必要性存在中间梯队：`mid` 心算 89–93%；AIME 对 1.5B 无信号（教师上限也仅 ~25%）。
 
-## 6. RL 阶段（进行中）
+## 6. RL 阶段（v3–v7：replay 锚 → 路由信用）
 
-- **起点**：A3（`exp/a3_tir_s101/final`）。
-- **池**：`data/rl_v17/pool_r1.jsonl`（700 题，见 §4.5）。
-- **训练**：`grpo_multiturn.py --iters 100 --batch 1 --g 8 --lr 2e-6 --beta 0.04 --sync-every 1 --reward-mode R0_outcome --doc math_py_full`。
-- **两臂**：`rl_cost_r1`（`--cost-calls 0.05`，r' = r − 0.05·calls）vs `rl_r0_r1`（`--cost-calls 0`）。
-- **评测**（固定 7 套，同 SFT）：gsm500 / l13 / l45 / mid / hard / easy(strict) / arith。
-- 更早的 D2a 冒烟（T2e 起点 + 混合池 800）出现“全部零方差跳过”——T2e 在 arith/easy 饱和无梯度，这是改用 frontier 池的原因。
+**设置**：起点 A3（`exp/a3_tir_s101/final`），池 `pool_r5.jsonl`（1600 题：难度配额 + 护栏，见 §4.5），7 套评测同 SFT（gsm500 / l13 / l45 / mid / hard / easy / arith），贪心解码，同一协议。
+
+| 实验臂 | 训练要点 | 7 域总 EM | gsm500 | l13 | l45 | mid |
+|---|---|---|---|---|---|---|
+| base 1.5B（exp/qwen1.5b_untied） | 无 SFT（同一 math_py_full 协议） | 38.53 | 60.8 | 77.0 | 63.5 | 21.5 |
+| A3 s101（起点） | 多教师离线蒸馏 | 83.47 | 72.0 | 75.5 | 62.5 | 91.5 |
+| A3 s202 | 同配方换 seed | 84.41 | 73.2 | 77.0 | 66.5 | 91.0 |
+| rl3 r0 / cost | GRPO 首轮（无 replay） | 71.88 / 76.24 | 合成域遗忘（hard 37.5–58.5, arith 61.5） | — | — | — |
+| rl4_r0_replay | SFT 锚 replay（w=0.3）+ 合成护栏 | 83.35 | — | — | — | — |
+| rl4_cost_replay | 同上 + 调用成本 λ | 83.53 | 71.0 | 80.5 | 62.0 | 90.0 |
+| **rl5_r0** | replay w=0.2 + 难度配额池 | **84.59** | 73.2 | **81.0** | 63.0 | **92.0** |
+| rl6_tv | + TV 路由奖励（Δq 探针） | 84.47 | 73.0 | 78.5 | 65.0 | 92.0 |
+| rl7a | route-first SFT 起点 + 混合组（4 自然/2 强制 tool/2 强制 mental）+ 四段信用 | 83.94 | 73.4 | 76.5 | 63.5 | 90.0 |
+| rl7b | v7a + 分段归一/反事实 route 信用/grounded/一致性惩罚 | 83.12 | 72.2 | 76.5 | 64.0 | 85.5 |
+| route_start | route-first SFT 起点（7 域全测） | 83.94 | 72.4 | 77.0 | 63.0 | 92.5 |
+
+硬域（hard / easy / arith）除 rl3 崩外全部 100；rl3 的合成域遗忘由 v4 replay 锚 + 合成护栏修复（v3→v4 总 EM +11.6pp）。
+
+**显式路由（v7a，clean 标签 = A3 强制分支 G=4 的 Δ=vt−vm，`|Δ|≥0.25`；1700 题：should_tool 681 / should_mental 326 / neutral 693）**：
+
+| 臂 | 总 EM | should_tool 调用 | should_mental 误调 | rAcc | F1 |
+|---|---|---|---|---|---|
+| A3s101 | 83.5 | 69.3% | 18.7% | 73.2 | 77.8 |
+| rl5_r0 | 84.6 | 69.3% | 16.6% | 73.9 | 78.2 |
+| route_start | 83.9 | 81.5% | 59.2% | 68.3 | 77.7 |
+| rl7a | 83.9 | 80.6% | 54.6% | 69.2 | 78.0 |
+| rl7b | 83.1 | 68.1% | 12.0% | 74.6 | 78.4 |
+
+- 误调率跳变在 route-SFT（教师行为标签，mixA3 tool 61.3%；gsm 67.6%），不是 RL 信用代码；实际误调（calls>0）：route_start 33.7% → rl7a 29% → rl7b 6%（A3 18.7% / rl5 16.6%）。
+- 自检发现三个设计级问题（非崩溃 bug）：① route 段 7 token / 轨迹 ~235 token → 决策梯度被 n_tok 稀释 ~30×；② 强制分支 route token 被掩码 → 决策梯度只来自自然采样（SFT 先验下 mental 正样本稀缺）；③ `exec_ok` 仅 6% 为 0 → 调用内容信用空转。
+- **v7b 修复**（`grpo_route.py`：`--seg-norm --w-dec 0.3 --cf-route --call-q grounded --cons-penalty 0.05`，默认参数保持 v7a）：分段归一 + 反事实 route 信用 + grounded 调用质量 + 路由一致性惩罚。结果：rAcc 74.6（最高），should_mental 误调 12.0%（实际 calls 6%），但 should_tool 68.1%、mid EM 85.5；学到域级门控而非逐题判断（gsm/l13/l45 route=mental 94–99%，mid/easy/hard/arith route=tool 100%；mid 仅 23% 真调用）。
+
+详见 [`RESULTS_v18_v7_credit.md`](src/agent_rl/results/RESULTS_v18_v7_credit.md)、显著性/误差分析 [`P0_ANALYSIS.md`](src/agent_rl/results/P0_ANALYSIS.md)。
 
 ## 7. 仓库结构
 
@@ -180,10 +215,15 @@
     │   ├── gen_tool_tasks.py / gen_gate1.py / sample_modes.py
     │   ├── build_sft_data.py / build_gate1_sft.py / train_sft.py / eval_doc_baseline.py
     │   ├── grpo_multiturn.py / tool_rewards.py / build_rl_mixed_pool.py
+    │   ├── grpo_route.py / route_probe.py / route_sft.py / route_report.py / routing_report.py / flip_analysis.py
+    │   ├── build_probe_sets.py / make_delta_q.py / build_route_data_start.py / build_route_data.py
+    │   ├── p0_analysis.py                              # P0-2 显著性/误差/长度/pass@k 分析
     │   ├── lora_resolve.py / math_em.py / reward_ledger.py / compute_metrics.py / summarize_results.py / raft_select.py
     │   ├── data/README_数据索引.md                # 数据格式与构建
     │   ├── results/RESULTS_v16_SFT.md             # 阶段一/二详细结果
     │   ├── results/RESULTS_v17_SFT2.md            # 阶段三（多教师离线蒸馏）详细结果 + RL 池
+    │   ├── results/RESULTS_v18_v7_credit.md       # RL v3–v7 结果、路由诊断、v7b 信用修复
+    │   ├── results/P0_ANALYSIS.md                 # McNemar / 误差类型 / CoT 长度 / pass@k
     │   ├── results/*.json                         # 采样/探针统计（可追溯）
     │   └── run_v1*.sh                             # 实验链示例（PY=${PY:-python}，相对路径）
     └── (W1–W4 单轮 GSM8K 的脚本仍保留在 src/ 顶层，见 main 分支说明)
@@ -215,4 +255,4 @@ python eval_doc_baseline.py --model exp/a3_tir_s101/final --doc math_py_full --d
 
 ## 10. 前期工作（`main` 分支，单轮 RLVR / GSM8K）
 
-同一仓库的 `main` 分支是第一阶段工作：Qwen2.5-1.5B-Instruct 在 GSM8K 上的单轮后训练（naive SFT 60.58% → RFT 73.46% → GRPO 70.28% → GRPO v2 **75.21%**，base 68.16%），附 merge-bug 诊断等排障档案，见 `results/RESULTS.md` 与 `results/FAILURE_ANALYSIS.md`。
+同一仓库的 `main` 分支是第一阶段工作：Qwen2.5-1.5B-Instruct 在 GSM8K 上的单轮后训练，最终链为 **base 70.89 → naive SFT 60.35 → RFT 74.68 → teacher-RFT（离线蒸馏/TSFT）75.29 → strict GKD（reverse KL）76.72 → GRPO from GKD 77.10**（同一评测协议：test 1319、贪心、`\boxed{}` 严格判分），全表与排障档案见 `main` 的 `src/results/RESULTS_gsm8k_plus.md` 与 `src/results/opd_stats.json`。

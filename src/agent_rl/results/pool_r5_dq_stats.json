@@ -1,0 +1,78 @@
+{
+ "n_questions": 1600,
+ "mean_delta_q": -0.0253,
+ "n_positive": 438,
+ "n_negative": 626,
+ "n_zero": 536,
+ "helpful(>=0.25)": 438,
+ "harmful(<=-0.25)": 626,
+ "neutral": 536,
+ "by_source": {
+  "arith_train_guard": {
+   "n": 90,
+   "mean": 0.856,
+   "n>=0.25": 90,
+   "n<=-0.25": 0
+  },
+  "gsm_train_front_fill": {
+   "n": 11,
+   "mean": 0.023,
+   "n>=0.25": 3,
+   "n<=-0.25": 3
+  },
+  "gsm_train_front_low": {
+   "n": 330,
+   "mean": -0.142,
+   "n>=0.25": 68,
+   "n<=-0.25": 166
+  },
+  "gsm_train_front_near": {
+   "n": 230,
+   "mean": -0.072,
+   "n>=0.25": 36,
+   "n<=-0.25": 83
+  },
+  "l13_train_front_fill": {
+   "n": 5,
+   "mean": -0.15,
+   "n>=0.25": 1,
+   "n<=-0.25": 3
+  },
+  "l13_train_front_low": {
+   "n": 200,
+   "mean": -0.12,
+   "n>=0.25": 45,
+   "n<=-0.25": 97
+  },
+  "l13_train_front_near": {
+   "n": 120,
+   "mean": -0.096,
+   "n>=0.25": 19,
+   "n<=-0.25": 51
+  },
+  "l45_train_front_fill": {
+   "n": 2,
+   "mean": 0.625,
+   "n>=0.25": 2,
+   "n<=-0.25": 0
+  },
+  "l45_train_front_low": {
+   "n": 360,
+   "mean": -0.049,
+   "n>=0.25": 93,
+   "n<=-0.25": 140
+  },
+  "l45_train_front_near": {
+   "n": 120,
+   "mean": -0.131,
+   "n>=0.25": 18,
+   "n<=-0.25": 59
+  },
+  "mid_synth_guard": {
+   "n": 132,
+   "mean": 0.104,
+   "n>=0.25": 63,
+   "n<=-0.25": 24
+  }
+ }
+}

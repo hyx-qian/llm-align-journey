@@ -1,0 +1,91 @@
+{
+ "n_rows": 64,
+ "branches": [
+  "call",
+  "nocall"
+ ],
+ "overall": {
+  "call": {
+   "n": 32,
+   "em": 0.3125,
+   "call_rate": 1.0
+  },
+  "nocall": {
+   "n": 32,
+   "em": 0.5625,
+   "call_rate": 0.0
+  }
+ },
+ "per_question": {
+  "How many integers, $x$, satisfy $|5x - 3| \\le 7$?": {
+   "branch_call": 0.0,
+   "branch_nocall": 0.0
+  },
+  "What is the exact value of $(735547 \\cdot 4602 - 74147) \\cdot 806 + 503$?": {
+   "branch_call": 1.0,
+   "branch_nocall": 0.0
+  },
+  "Youngsville had a population of 684 people.  The town had a growth spurt and the population increased by 25% then they witnessed that 40% of the population moved away.  What is the current population?": {
+   "branch_call": 1.0,
+   "branch_nocall": 0.5
+  },
+  "In a northwestern town, it rained 4 inches per day during the first 15 days of November.  For the remainder of the month, the average daily rainfall was twice the amount observed during the first 15 days.  What is the total amount of rainfall for this town in November, in inches?": {
+   "branch_call": 0.0,
+   "branch_nocall": 1.0
+  },
+  "The letters of the alphabet are each assigned a random integer value, and $H=10$. The value of a word comes from the sum of its letters' values. If $MATH$ is 35 points, $TEAM$ is 42 points and $MEET$ is 38 points, what is the value of $A$?": {
+   "branch_call": 0.0,
+   "branch_nocall": 0.0
+  },
+  "Cody was reading through his favorite book series.  The series was 54 books in total.  If Cody read 6 books the first week, and 3 books the second week and then 9 books every week after that.  How many weeks did it take Cody to read his series?": {
+   "branch_call": 0.0,
+   "branch_nocall": 1.0
+  },
+  "When the product $(3x+2y+1)(x+4y+5)$ is expanded, what is the sum of the coefficients of the terms which contain a nonzero power of $y$?": {
+   "branch_call": 0.0,
+   "branch_nocall": 1.0
+  },
+  "Let $f(x)$ be an odd function.  Is $f(f(f(x)))$ even, odd, or neither?\n\nEnter \"odd\", \"even\", or \"neither\".": {
+   "branch_call": 0.5,
+   "branch_nocall": 1.0
+  },
+  "Evaluate $x^2y^3z$ if $x = \\frac13$, $y = \\frac23$, and $z = -9$.": {
+   "branch_call": 0.0,
+   "branch_nocall": 0.5
+  },
+  "Let $a,$ $b,$ $c,$ be nonzero real numbers such that $a + b + c = 0.$  Find all possible values of\n\\[\\frac{a^2 b^2}{(a^2 - bc)(b^2 - ac)} + \\frac{a^2 c^2}{(a^2 - bc)(c^2 - ab)} + \\frac{b^2 c^2}{(b^2 - ac)(c^2 - ab)}.\\]Enter all possible values, separated by commas.": {
+   "branch_call": 0.0,
+   "branch_nocall": 0.5
+  },
+  "The quantity $\\sqrt{45} - 2\\sqrt{5} + \\frac{\\sqrt{360}}{\\sqrt{2}}$ can be expressed as $\\sqrt{N}$, where $N$ is an integer. Find $N$.": {
+   "branch_call": 0.0,
+   "branch_nocall": 0.5
+  },
+  "Evaluate exactly: $(536469 \\times 7046 - 35370) \\times 350 + 404$.": {
+   "branch_call": 1.0,
+   "branch_nocall": 0.0
+  },
+  "Let \\[f(x) =\n\\begin{cases}\nx^2+2 &\\text{if } x<n, \\\\\n2x+5 &\\text{if }x\\ge{n}.\n\\end{cases}\n\\]If the graph $y=f(x)$ is continuous, find the sum of all possible values of $n$.": {
+   "branch_call": 0.0,
+   "branch_nocall": 0.5
+  },
+  "Let \\[f(x) = \\left\\{\n\\begin{array}{cl}\n\\sqrt{x} &\\text{ if }x>4, \\\\\nx^2 &\\text{ if }x \\le 4.\n\\end{array}\n\\right.\\]Find $f(f(f(2)))$.": {
+   "branch_call": 0.0,
+   "branch_nocall": 1.0
+  },
+  "Trip wanted to watch the new action movie in theaters.  An evening ticket cost $10 and a large popcorn & drink combo would cost him an additional $10.  He noticed on their website, they had a special offer.  From 12 noon to 3 pm, save 20% off tickets and 50% off any food combos.  How much money could Trip save by going to the earlier movie?": {
+   "branch_call": 0.5,
+   "branch_nocall": 0.5
+  },
+  "Compute the exact value of $414 \\times 83 + 4002$.": {
+   "branch_call": 1.0,
+   "branch_nocall": 1.0
+  }
+ },
+ "delta_call_minus_nocall": {
+  "n": 16,
+  "mean": -0.25,
+  "pos": 3,
+  "neg": 9
+ }
+}
