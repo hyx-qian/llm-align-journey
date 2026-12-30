@@ -3,8 +3,8 @@
 教师对 GSM8K train 7473 生成 CoT，按正确性过滤后 SFT。
 
 用法（align 环境，src/ 下或任意目录，脚本自行 chdir 到 src/）：
-  python gsm8k_plus/opd_teacher_gen.py --n 16 --k 1 --out data/gsm8k_opd_raw.jsonl --keep-out data/gsm8k_opd.jsonl
-  python gsm8k_plus/opd_teacher_gen.py --n 7473 --k 2 --temp 0.6 --out data/gsm8k_opd_raw.jsonl --keep-out data/gsm8k_opd.jsonl
+  python tdistill_data.py --n 16 --k 1 --out data/gsm8k_opd_raw.jsonl --keep-out data/gsm8k_opd.jsonl
+  python tdistill_data.py --n 7473 --k 2 --temp 0.6 --out data/gsm8k_opd_raw.jsonl --keep-out data/gsm8k_opd.jsonl
 
 过滤规则（与 RFT 对齐）：score(pred, gold) 正确 且 含 \\boxed{}；每题去重（前 50 字符相同算重复）最多保留 MAX_KEEP 条。
 """

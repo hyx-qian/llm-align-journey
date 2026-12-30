@@ -2,11 +2,11 @@
 """GSM8K-plus / 统一评测：GSM8K test 1319，vLLM 贪心，\\boxed{} 判分。
 
 模型可以是：(a) 完整模型目录（base 或 merged），(b) LoRA adapter（exp/.../final 或 checkpoint-xxx），
-adapter 会自动 merge 到缓存（agent_rl/lora_resolve.py，untied 基座），不手工 merge。
+adapter 会自动 merge 到缓存（lora_resolve.py，untied 基座），不手工 merge。
 
 用法（align 环境）：
-  python gsm8k_plus/eval_gsm.py --model exp/gsm8kplus_opd_s42/final --out results/gsm8kplus/eval_opd_s42.jsonl
-  python gsm8k_plus/eval_gsm.py --model Qwen/Qwen2.5-1.5B-Instruct --n 200 --out /tmp/quick.jsonl
+  python eval_gsm.py --model exp/gsm8kplus_opd_s42/final --out results/gsm8kplus/eval_opd_s42.jsonl
+  python eval_gsm.py --model Qwen/Qwen2.5-1.5B-Instruct --n 200 --out /tmp/quick.jsonl
 """
 import argparse
 import json

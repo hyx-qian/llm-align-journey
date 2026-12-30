@@ -17,7 +17,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--model", default="agent_rl/exp/qwen1.5b_untied")
+    ap.add_argument("--model", default="exp/qwen1.5b_untied")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--epochs", type=float, default=3)
     ap.add_argument("--lr", type=float, default=1e-4)

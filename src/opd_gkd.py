@@ -43,8 +43,8 @@ def sample_student(student_path, rows, k, temp, max_tokens, gpu_mem, cache, sys_
         os.path.isfile(os.path.join(student_path, "final", "adapter_config.json"))
     if is_ad:
         from lora_resolve import resolve_model
-        student_path = resolve_model(student_path, base=os.path.join(HERE, "agent_rl/exp/qwen1.5b_untied"),
-                                     cache_dir=os.path.join(HERE, "agent_rl/exp/_merged_cache"))
+        student_path = resolve_model(student_path, base=os.path.join(HERE, "exp/qwen1.5b_untied"),
+                                     cache_dir=os.path.join(HERE, "exp/_merged_cache"))
     llm = LLM(model=student_path, dtype="bfloat16", gpu_memory_utilization=gpu_mem,
               max_model_len=4096, enforce_eager=True, disable_log_stats=True)
     sp = SamplingParams(n=k, temperature=temp, max_tokens=max_tokens)
@@ -75,7 +75,7 @@ def main():
     ap.add_argument("--k", type=int, default=1)
     ap.add_argument("--temp", type=float, default=1.0)
     ap.add_argument("--max-tokens", type=int, default=512)
-    ap.add_argument("--student", default="agent_rl/exp/qwen1.5b_untied")
+    ap.add_argument("--student", default="exp/qwen1.5b_untied")
     ap.add_argument("--teacher", default="/home/huyx/models/qwen2.5-7b-instruct")
     ap.add_argument("--out", default="exp/gsm_gkd_r1")
     ap.add_argument("--lr", type=float, default=5e-5)
@@ -108,7 +108,7 @@ def main():
     for p in teacher.parameters():
         p.requires_grad = False
     # student: base + LoRA
-    base = AutoModelForCausalLM.from_pretrained("agent_rl/exp/qwen1.5b_untied",
+    base = AutoModelForCausalLM.from_pretrained("exp/qwen1.5b_untied",
                                                 torch_dtype=torch.bfloat16).cuda()
     lcfg = LoraConfig(r=8, lora_alpha=16, lora_dropout=0.0,
                       target_modules=["q_proj", "k_proj", "v_proj", "o_proj"], task_type="CAUSAL_LM")
@@ -191,7 +191,7 @@ def main():
     # copy tokenizer files (lora_resolve/eval needs tokenizer in adapter dir)
     import shutil
     for fn in ["tokenizer.json", "tokenizer_config.json", "chat_template.jinja", "generation_config.json"]:
-        src_f = os.path.join("agent_rl/exp/qwen1.5b_untied", fn)
+        src_f = os.path.join("exp/qwen1.5b_untied", fn)
         if os.path.exists(src_f):
             shutil.copy(src_f, os.path.join(fin, fn))
     maybe_tok = getattr(student, "tokenizer", None)

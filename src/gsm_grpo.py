@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """GSM8K 补强：GRPO（旧 grpo_smoke_v2 的参数化版）。
 
-- 起点：任意 SFT adapter（--init exp/gsm_rft_s42/final）；基座 = agent_rl/exp/qwen1.5b_untied（untied）
+- 起点：任意 SFT adapter（--init exp/gsm_rft_s42/final）；基座 = exp/qwen1.5b_untied（untied）
 - 数据：data/gsm8k_grpo_train_4k.jsonl（prompt + gold_answer；不存在自动生成）
 - 奖励：reward_correct(1.0) + reward_format(0.1)（旧 v2 设置）
 - 训练：GRPOTrainer + colocate vLLM，num_generations=8, beta=0.04, lr 1e-5, epochs 2
@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 sys.path.insert(0, HERE)
 
-BASE = "agent_rl/exp/qwen1.5b_untied"
+BASE = "exp/qwen1.5b_untied"
 
 
 def build_dataset(n, path):

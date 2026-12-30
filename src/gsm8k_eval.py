@@ -59,7 +59,7 @@ def do_infer(model_dir, n_samples):
 
 # ---------- C. 判分（TODO 在这里） ----------
 def extract_answer(text):
-    """最终答案抽取：用 agent_rl/math_em.extract_boxed（平衡花括号扫描，支持嵌套/多 \boxed，取最后一个）；
+    """最终答案抽取：用 math_em.extract_boxed（平衡花括号扫描，支持嵌套/多 \boxed，取最后一个）；
     没有 \boxed 时兜底取文本中最后一个数字。"""
     res = extract_boxed(text)
     if res:
