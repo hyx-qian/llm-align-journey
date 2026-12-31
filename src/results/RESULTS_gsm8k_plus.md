@@ -82,11 +82,11 @@ python gsm_grpo.py --init exp/gsm_gkd_inst/final --out exp/gsm_grpo_gkd_s42 --se
 - McNemar 配对检验（trft vs rft、gkd_inst vs trft、grpo_gkd vs gkd_inst）与误差类型细分（CoT 长度、pass@k）；
 - 如果继续：gkd_inst 2ep / lr5e-5 小迭代、grpo_gkd 第 2 seed；
 - 现有结论足够支撑简历叙事：**「侵蚀 → RFT 修复 → 教师蒸馏 → on-policy GKD（发现并修协议 bug）→ GRPO」** 主线。
-## 7. 补充统计：配对 McNemar / 误差类型 / CoT 长度（CPU，2026-12-31）
+## 8. 补充统计：配对 McNemar / 误差类型 / CoT 长度（CPU，2026-12-31）
 
 > 数据：`src/results/gsm8kplus/eval_*.jsonl`（GSM8K test 1319，贪心，`\boxed{}` 严格判分，按题号 idx 配对）。`trft_s42` = `eval_opd_s42.jsonl`（旧名 legacy）。pass@k 需多次采样，本协议只有贪心单条，未算。
 
-### 7.1 配对 McNemar（exact binomial，双侧）
+### 8.1 配对 McNemar（exact binomial，双侧）
 
 | A vs B | n | A EM | B EM | Δ(pp) | A胜/B胜 | p |
 |---|---|---|---|---|---|---|
@@ -102,7 +102,7 @@ python gsm_grpo.py --init exp/gsm_gkd_inst/final --out exp/gsm_grpo_gkd_s42 --se
 | grpo_gkd vs gkd_inst | 1319 | 77.10 | 76.72 | +0.38 | 53/48 | 0.6908 |
 | grpo_gkd vs base | 1319 | 77.10 | 70.89 | +6.22 | 145/63 | 1.277e-08 |
 
-### 7.2 误差类型（错题中无 `\boxed{}` 比例）与 CoT 长度（预测字符数）
+### 8.2 误差类型（错题中无 `\boxed{}` 比例）与 CoT 长度（预测字符数）
 
 | arm | n | EM% | 错题数 | 错题无boxed% | 均值字符 | 正确均值 | 错误均值 |
 |---|---|---|---|---|---|---|---|
